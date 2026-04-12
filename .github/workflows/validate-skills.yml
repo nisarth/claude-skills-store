@@ -1,0 +1,39 @@
+name: Validate Skills
+
+on:
+  push:
+    paths:
+      - 'skills/**'
+  pull_request:
+    paths:
+      - 'skills/**'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Validate all skills
+        run: python scripts/validate.py
+
+      - name: Check SKILL.md structure
+        run: |
+          # Ensure every skill directory has a SKILL.md
+          errors=0
+          for dir in skills/*/*/; do
+            if [ ! -f "${dir}SKILL.md" ]; then
+              echo "ERROR: Missing SKILL.md in $dir"
+              errors=$((errors + 1))
+            fi
+          done
+          if [ $errors -gt 0 ]; then
+            echo "$errors skill directories are missing SKILL.md"
+            exit 1
+          fi
+          echo "All skill directories have SKILL.md files"

@@ -1,0 +1,29 @@
+name: Bug Report
+description: Report a broken or incorrect skill
+labels: ["bug"]
+body:
+  - type: input
+    id: skill-name
+    attributes:
+      label: Skill Name
+      description: Which skill has the issue?
+      placeholder: code-review
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What's Wrong
+      description: Describe the issue with the skill
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What should the skill do instead?
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt Used
+      description: What prompt did you use when the issue occurred?

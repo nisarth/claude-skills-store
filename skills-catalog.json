@@ -1,0 +1,1327 @@
+{
+  "version": "1.0.0",
+  "totalSkills": 165,
+  "categories": 18,
+  "skills": [
+    {
+      "name": "instrument-data-to-allotrope",
+      "category": "bio-research",
+      "path": "skills/bio-research/instrument-data-to-allotrope/SKILL.md",
+      "description": "Instrument type hint: plate-reader, hplc, mass-spec, qpcr, spectrophotometer, flow-cytometer, or auto-detect",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "literature-review",
+      "category": "bio-research",
+      "path": "skills/bio-research/literature-review/SKILL.md",
+      "description": "Databases to search: pubmed, biorxiv, medrxiv, or all",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "nextflow-development",
+      "category": "bio-research",
+      "path": "skills/bio-research/nextflow-development/SKILL.md",
+      "description": "Reference genome: GRCh38, GRCh37, GRCm39, GRCm38, or path to custom genome",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "scientific-problem-selection",
+      "category": "bio-research",
+      "path": "skills/bio-research/scientific-problem-selection/SKILL.md",
+      "description": "Scientific field or subfield for context (e.g., structural biology, cancer immunology, plant genetics)",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "scvi-tools",
+      "category": "bio-research",
+      "path": "skills/bio-research/scvi-tools/SKILL.md",
+      "description": "scvi-tools model: scVI, scANVI, totalVI, PeakVI, MULTIVI, SOLO, or DestVI",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "single-cell-rna-qc",
+      "category": "bio-research",
+      "path": "skills/bio-research/single-cell-rna-qc/SKILL.md",
+      "description": "Species for mitochondrial gene detection: human, mouse, or custom prefix",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "discover-brand",
+      "category": "brand-voice",
+      "path": "skills/brand-voice/discover-brand/SKILL.md",
+      "description": "Specific sources to search: docs, website, social, transcripts, design, or all",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "enforce-voice",
+      "category": "brand-voice",
+      "path": "skills/brand-voice/enforce-voice/SKILL.md",
+      "description": "Brand guidelines source: file path, URL, or 'default' for stored guidelines",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "generate-guidelines",
+      "category": "brand-voice",
+      "path": "skills/brand-voice/generate-guidelines/SKILL.md",
+      "description": "Output format: full guide, quick reference, or both",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "csat-report",
+      "category": "customer-support",
+      "path": "skills/customer-support/csat-report/SKILL.md",
+      "description": "Optional segment: by team, product area, customer tier, channel",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "customer-escalation",
+      "category": "customer-support",
+      "path": "skills/customer-support/customer-escalation/SKILL.md",
+      "description": "Target team: engineering, product, leadership, or auto-detect",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "customer-research",
+      "category": "customer-support",
+      "path": "skills/customer-support/customer-research/SKILL.md",
+      "description": "Customer account name or ID for account-specific research",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "draft-response",
+      "category": "customer-support",
+      "path": "skills/customer-support/draft-response/SKILL.md",
+      "description": "Desired tone: empathetic, formal, casual, urgent, or auto-detect",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "kb-article",
+      "category": "customer-support",
+      "path": "skills/customer-support/kb-article/SKILL.md",
+      "description": "Target audience: customers, internal agents, or both",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "sentiment-analysis",
+      "category": "customer-support",
+      "path": "skills/customer-support/sentiment-analysis/SKILL.md",
+      "description": "Time period to analyze: last 7 days, last month, Q1 2025, etc.",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "ticket-triage",
+      "category": "customer-support",
+      "path": "skills/customer-support/ticket-triage/SKILL.md",
+      "description": "Current queue or team context for routing decisions",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "analyze",
+      "category": "data",
+      "path": "skills/data/analyze/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "build-dashboard",
+      "category": "data",
+      "path": "skills/data/build-dashboard/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "create-viz",
+      "category": "data",
+      "path": "skills/data/create-viz/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "data-context-extractor",
+      "category": "data",
+      "path": "skills/data/data-context-extractor/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "data-modeling",
+      "category": "data",
+      "path": "skills/data/data-modeling/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "data-pipeline",
+      "category": "data",
+      "path": "skills/data/data-pipeline/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "etl-design",
+      "category": "data",
+      "path": "skills/data/etl-design/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "explore-data",
+      "category": "data",
+      "path": "skills/data/explore-data/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "sql-queries",
+      "category": "data",
+      "path": "skills/data/sql-queries/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "statistical-analysis",
+      "category": "data",
+      "path": "skills/data/statistical-analysis/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "validate-data",
+      "category": "data",
+      "path": "skills/data/validate-data/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "write-query",
+      "category": "data",
+      "path": "skills/data/write-query/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "accessibility-review",
+      "category": "design",
+      "path": "skills/design/accessibility-review/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "component-library",
+      "category": "design",
+      "path": "skills/design/component-library/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "design-critique",
+      "category": "design",
+      "path": "skills/design/design-critique/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "design-handoff",
+      "category": "design",
+      "path": "skills/design/design-handoff/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "design-system",
+      "category": "design",
+      "path": "skills/design/design-system/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "frontend-design",
+      "category": "design",
+      "path": "skills/design/frontend-design/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "research-synthesis",
+      "category": "design",
+      "path": "skills/design/research-synthesis/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "user-research",
+      "category": "design",
+      "path": "skills/design/user-research/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "ux-copy",
+      "category": "design",
+      "path": "skills/design/ux-copy/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "wireframing",
+      "category": "design",
+      "path": "skills/design/wireframing/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Agent Development",
+      "category": "devtools",
+      "path": "skills/devtools/agent-development/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "CLAUDE.md Management",
+      "category": "devtools",
+      "path": "skills/devtools/claude-md-management/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "MCP Server Builder",
+      "category": "devtools",
+      "path": "skills/devtools/mcp-server-builder/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Plugin Development",
+      "category": "devtools",
+      "path": "skills/devtools/plugin-development/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Prompt Engineering",
+      "category": "devtools",
+      "path": "skills/devtools/prompt-engineering/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Skill Creator",
+      "category": "devtools",
+      "path": "skills/devtools/skill-creator/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "curriculum-design",
+      "category": "education",
+      "path": "skills/education/curriculum-design/SKILL.md",
+      "description": "Standards framework to align to: Common Core, NGSS, state standards, or custom competencies",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "lesson-planning",
+      "category": "education",
+      "path": "skills/education/lesson-planning/SKILL.md",
+      "description": "Subject area: math, science, ELA, social studies, CS, arts, world languages",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "quiz-generator",
+      "category": "education",
+      "path": "skills/education/quiz-generator/SKILL.md",
+      "description": "Number of questions to generate (default: 10)",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "study-guide",
+      "category": "education",
+      "path": "skills/education/study-guide/SKILL.md",
+      "description": "Days until the exam for scheduling review sessions",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "tutoring",
+      "category": "education",
+      "path": "skills/education/tutoring/SKILL.md",
+      "description": "Teaching style: socratic, explain-first, example-driven, or visual (default: socratic)",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "api-design",
+      "category": "engineering",
+      "path": "skills/engineering/api-design/SKILL.md",
+      "description": "What to help with: design, review, document, migrate, or versioning",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "architecture",
+      "category": "engineering",
+      "path": "skills/engineering/architecture/SKILL.md",
+      "description": "create' to write a new ADR, 'evaluate' to review an existing one",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "ci-cd-pipeline",
+      "category": "engineering",
+      "path": "skills/engineering/ci-cd-pipeline/SKILL.md",
+      "description": "What to help with: create, debug, optimize, migrate, or review",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "code-review",
+      "category": "engineering",
+      "path": "skills/engineering/code-review/SKILL.md",
+      "description": "Optional focus area: security, performance, correctness, style, or all",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "database-migration",
+      "category": "engineering",
+      "path": "skills/engineering/database-migration/SKILL.md",
+      "description": "Migration tool: prisma, knex, sequelize, alembic, flyway, rails, django, typeorm, drizzle, or auto-detect",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "debug",
+      "category": "engineering",
+      "path": "skills/engineering/debug/SKILL.md",
+      "description": "When it started, what changed, environment details",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "dependency-audit",
+      "category": "engineering",
+      "path": "skills/engineering/dependency-audit/SKILL.md",
+      "description": "Package ecosystem: npm, pip, cargo, go, maven, or auto-detect",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "deploy-checklist",
+      "category": "engineering",
+      "path": "skills/engineering/deploy-checklist/SKILL.md",
+      "description": "Deployment type: regular, hotfix, migration, infrastructure",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "documentation",
+      "category": "engineering",
+      "path": "skills/engineering/documentation/SKILL.md",
+      "description": "Who will read this: new hires, external developers, ops team, etc.",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "error-handling",
+      "category": "engineering",
+      "path": "skills/engineering/error-handling/SKILL.md",
+      "description": "Focus area: hierarchy, retry, circuit-breaker, degradation, reporting, or full-design",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "git-workflow",
+      "category": "engineering",
+      "path": "skills/engineering/git-workflow/SKILL.md",
+      "description": "Optional context: repo URL, branch names, conflict details, or current branching model",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "incident-response",
+      "category": "engineering",
+      "path": "skills/engineering/incident-response/SKILL.md",
+      "description": "Description of the incident, alert, or symptom",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "monorepo-management",
+      "category": "engineering",
+      "path": "skills/engineering/monorepo-management/SKILL.md",
+      "description": "What to help with: setup, add-package, dependencies, build-config, code-ownership, or migrate",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "performance-optimization",
+      "category": "engineering",
+      "path": "skills/engineering/performance-optimization/SKILL.md",
+      "description": "Performance area: cpu, memory, io, database, rendering, bundle-size, or auto-detect",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "refactoring",
+      "category": "engineering",
+      "path": "skills/engineering/refactoring/SKILL.md",
+      "description": "Refactoring goal: readability, testability, performance, modularity, or general cleanup",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "security-audit",
+      "category": "engineering",
+      "path": "skills/engineering/security-audit/SKILL.md",
+      "description": "Focus area: owasp-top-10, secrets, auth, input-validation, dependencies, or all",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "standup",
+      "category": "engineering",
+      "path": "skills/engineering/standup/SKILL.md",
+      "description": "short' for a quick update, 'detailed' for more context",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "system-design",
+      "category": "engineering",
+      "path": "skills/engineering/system-design/SKILL.md",
+      "description": "full' for end-to-end design, 'api' for API design, 'data' for data modeling, 'service' for service boundaries",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "tech-debt",
+      "category": "engineering",
+      "path": "skills/engineering/tech-debt/SKILL.md",
+      "description": "Focus area: dependencies, complexity, patterns, testing, security, or all",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "testing-strategy",
+      "category": "engineering",
+      "path": "skills/engineering/testing-strategy/SKILL.md",
+      "description": "Test framework in use: jest, pytest, vitest, playwright, cypress, etc.",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "audit-support",
+      "category": "finance",
+      "path": "skills/finance/audit-support/SKILL.md",
+      "description": "Testing period in YYYY-QN format (e.g., 2026-Q1)",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "budget-planning",
+      "category": "finance",
+      "path": "skills/finance/budget-planning/SKILL.md",
+      "description": "Budgeting approach: top-down, bottom-up, zero-based, or rolling",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "close-management",
+      "category": "finance",
+      "path": "skills/finance/close-management/SKILL.md",
+      "description": "Business day of close (e.g., 1, 2, 3) to filter tasks",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "financial-modeling",
+      "category": "finance",
+      "path": "skills/finance/financial-modeling/SKILL.md",
+      "description": "Purpose: valuation, investment-decision, fundraising, or strategic-planning",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "financial-statements",
+      "category": "finance",
+      "path": "skills/finance/financial-statements/SKILL.md",
+      "description": "Comparison basis: prior-period, prior-year, budget, forecast, or none",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "journal-entry",
+      "category": "finance",
+      "path": "skills/finance/journal-entry/SKILL.md",
+      "description": "Dollar amount of the entry",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "reconciliation",
+      "category": "finance",
+      "path": "skills/finance/reconciliation/SKILL.md",
+      "description": "Reconciliation type: bank, subledger, intercompany, or third-party",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "sox-testing",
+      "category": "finance",
+      "path": "skills/finance/sox-testing/SKILL.md",
+      "description": "Business cycle: revenue, procure-to-pay, payroll, close, ITGC, or entity-level",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "variance-analysis",
+      "category": "finance",
+      "path": "skills/finance/variance-analysis/SKILL.md",
+      "description": "Materiality threshold for flagging variances (e.g., 10% or $50K)",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "comp-analysis",
+      "category": "human-resources",
+      "path": "skills/human-resources/comp-analysis/SKILL.md",
+      "description": "Path to compensation data file (CSV/XLSX) for analysis",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "draft-offer",
+      "category": "human-resources",
+      "path": "skills/human-resources/draft-offer/SKILL.md",
+      "description": "Offer letter template to use: standard, executive, contractor, intern",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "interview-prep",
+      "category": "human-resources",
+      "path": "skills/human-resources/interview-prep/SKILL.md",
+      "description": "Specific competencies to assess (comma-separated)",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "job-description",
+      "category": "human-resources",
+      "path": "skills/human-resources/job-description/SKILL.md",
+      "description": "Output format: full-posting, internal-req, linkedin, short-form",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "onboarding",
+      "category": "human-resources",
+      "path": "skills/human-resources/onboarding/SKILL.md",
+      "description": "Employment type: full-time, contractor, intern, executive",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "org-planning",
+      "category": "human-resources",
+      "path": "skills/human-resources/org-planning/SKILL.md",
+      "description": "Path to org data file (CSV/XLSX) with current headcount",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "people-report",
+      "category": "human-resources",
+      "path": "skills/human-resources/people-report/SKILL.md",
+      "description": "Path to HR data file (CSV/XLSX) for analysis",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "performance-review",
+      "category": "human-resources",
+      "path": "skills/human-resources/performance-review/SKILL.md",
+      "description": "Review period: H1, H2, annual, quarterly",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "policy-lookup",
+      "category": "human-resources",
+      "path": "skills/human-resources/policy-lookup/SKILL.md",
+      "description": "Additional context about the employee's situation for specific guidance",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "recruiting-pipeline",
+      "category": "human-resources",
+      "path": "skills/human-resources/recruiting-pipeline/SKILL.md",
+      "description": "Path to ATS export or pipeline data file (CSV/XLSX)",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "brief",
+      "category": "legal",
+      "path": "skills/legal/brief/SKILL.md",
+      "description": "Specific topic, question, or incident to brief on",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "compliance-check",
+      "category": "legal",
+      "path": "skills/legal/compliance-check/SKILL.md",
+      "description": "Regulatory domain: privacy, securities, employment, advertising, health, financial",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "ip-review",
+      "category": "legal",
+      "path": "skills/legal/ip-review/SKILL.md",
+      "description": "Product, feature, technology, or brand name to review",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "legal-response",
+      "category": "legal",
+      "path": "skills/legal/legal-response/SKILL.md",
+      "description": "The incoming inquiry or request to respond to",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "legal-risk-assessment",
+      "category": "legal",
+      "path": "skills/legal/legal-risk-assessment/SKILL.md",
+      "description": "Category: contract, litigation, regulatory, ip, employment, data-privacy",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "meeting-briefing",
+      "category": "legal",
+      "path": "skills/legal/meeting-briefing/SKILL.md",
+      "description": "Primary topic or matter for the meeting",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "review-contract",
+      "category": "legal",
+      "path": "skills/legal/review-contract/SKILL.md",
+      "description": "Name of the counterparty",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "signature-request",
+      "category": "legal",
+      "path": "skills/legal/signature-request/SKILL.md",
+      "description": "List of signers with names and roles",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "triage-nda",
+      "category": "legal",
+      "path": "skills/legal/triage-nda/SKILL.md",
+      "description": "Name of the counterparty",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "vendor-check",
+      "category": "legal",
+      "path": "skills/legal/vendor-check/SKILL.md",
+      "description": "Scope: agreements-only, full-diligence, renewal-check",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "A/B Testing",
+      "category": "marketing",
+      "path": "skills/marketing/ab-testing/SKILL.md",
+      "description": ">",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Brand Review",
+      "category": "marketing",
+      "path": "skills/marketing/brand-review/SKILL.md",
+      "description": ">",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Campaign Plan",
+      "category": "marketing",
+      "path": "skills/marketing/campaign-plan/SKILL.md",
+      "description": ">",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Competitive Brief",
+      "category": "marketing",
+      "path": "skills/marketing/competitive-brief/SKILL.md",
+      "description": ">",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Content Calendar",
+      "category": "marketing",
+      "path": "skills/marketing/content-calendar/SKILL.md",
+      "description": ">",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Content Creation",
+      "category": "marketing",
+      "path": "skills/marketing/content-creation/SKILL.md",
+      "description": ">",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Copywriting",
+      "category": "marketing",
+      "path": "skills/marketing/copywriting/SKILL.md",
+      "description": ">",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Draft Content",
+      "category": "marketing",
+      "path": "skills/marketing/draft-content/SKILL.md",
+      "description": ">",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Email Sequence",
+      "category": "marketing",
+      "path": "skills/marketing/email-sequence/SKILL.md",
+      "description": ">",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Influencer Outreach",
+      "category": "marketing",
+      "path": "skills/marketing/influencer-outreach/SKILL.md",
+      "description": ">",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Performance Report",
+      "category": "marketing",
+      "path": "skills/marketing/performance-report/SKILL.md",
+      "description": ">",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Social Media Strategy",
+      "category": "marketing",
+      "path": "skills/marketing/social-media-strategy/SKILL.md",
+      "description": ">",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "capacity-plan",
+      "category": "operations",
+      "path": "skills/operations/capacity-plan/SKILL.md",
+      "description": "Scenario: current-state, with-hiring, with-attrition, stress-test",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "change-request",
+      "category": "operations",
+      "path": "skills/operations/change-request/SKILL.md",
+      "description": "System(s) affected",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "compliance-tracking",
+      "category": "operations",
+      "path": "skills/operations/compliance-tracking/SKILL.md",
+      "description": "Scope: full-assessment, gap-analysis, evidence-collection, audit-prep",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "incident-postmortem",
+      "category": "operations",
+      "path": "skills/operations/incident-postmortem/SKILL.md",
+      "description": "Severity: sev1, sev2, sev3, sev4",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "process-doc",
+      "category": "operations",
+      "path": "skills/operations/process-doc/SKILL.md",
+      "description": "Format: sop, raci, flowchart, full (all formats)",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "process-optimization",
+      "category": "operations",
+      "path": "skills/operations/process-optimization/SKILL.md",
+      "description": "Goal: speed, cost, quality, consistency, scalability",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "risk-assessment",
+      "category": "operations",
+      "path": "skills/operations/risk-assessment/SKILL.md",
+      "description": "Category: operational, financial, technical, strategic, compliance, reputational",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "runbook",
+      "category": "operations",
+      "path": "skills/operations/runbook/SKILL.md",
+      "description": "System(s) involved",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "sla-monitoring",
+      "category": "operations",
+      "path": "skills/operations/sla-monitoring/SKILL.md",
+      "description": "Period: last-24h, last-7d, last-30d, last-quarter, custom",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "status-report",
+      "category": "operations",
+      "path": "skills/operations/status-report/SKILL.md",
+      "description": "Audience: executive, manager, team, board",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "vendor-review",
+      "category": "operations",
+      "path": "skills/operations/vendor-review/SKILL.md",
+      "description": "Category: saas, infrastructure, consulting, staffing, hardware",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "brainstorm",
+      "category": "product-management",
+      "path": "skills/product-management/brainstorm/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "competitive-brief",
+      "category": "product-management",
+      "path": "skills/product-management/competitive-brief/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "feature-prioritization",
+      "category": "product-management",
+      "path": "skills/product-management/feature-prioritization/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "metrics-review",
+      "category": "product-management",
+      "path": "skills/product-management/metrics-review/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "okr-planning",
+      "category": "product-management",
+      "path": "skills/product-management/okr-planning/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "product-brainstorming",
+      "category": "product-management",
+      "path": "skills/product-management/product-brainstorming/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "roadmap-update",
+      "category": "product-management",
+      "path": "skills/product-management/roadmap-update/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "sprint-planning",
+      "category": "product-management",
+      "path": "skills/product-management/sprint-planning/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "stakeholder-update",
+      "category": "product-management",
+      "path": "skills/product-management/stakeholder-update/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "synthesize-research",
+      "category": "product-management",
+      "path": "skills/product-management/synthesize-research/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "user-story-mapping",
+      "category": "product-management",
+      "path": "skills/product-management/user-story-mapping/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "write-spec",
+      "category": "product-management",
+      "path": "skills/product-management/write-spec/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Daily Planner",
+      "category": "productivity",
+      "path": "skills/productivity/daily-planner/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Email Drafting",
+      "category": "productivity",
+      "path": "skills/productivity/email-drafting/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Focus Mode",
+      "category": "productivity",
+      "path": "skills/productivity/focus-mode/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Meeting Notes Processor",
+      "category": "productivity",
+      "path": "skills/productivity/meeting-notes/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Memory Management",
+      "category": "productivity",
+      "path": "skills/productivity/memory-management/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Task Management",
+      "category": "productivity",
+      "path": "skills/productivity/task-management/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Time Tracking",
+      "category": "productivity",
+      "path": "skills/productivity/time-tracking/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Weekly Review",
+      "category": "productivity",
+      "path": "skills/productivity/weekly-review/SKILL.md",
+      "description": "|",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Account Research",
+      "category": "sales",
+      "path": "skills/sales/account-research/SKILL.md",
+      "description": ">",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Call Prep",
+      "category": "sales",
+      "path": "skills/sales/call-prep/SKILL.md",
+      "description": ">",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Call Summary",
+      "category": "sales",
+      "path": "skills/sales/call-summary/SKILL.md",
+      "description": ">",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Competitive Intelligence",
+      "category": "sales",
+      "path": "skills/sales/competitive-intelligence/SKILL.md",
+      "description": ">",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Create a Sales Asset",
+      "category": "sales",
+      "path": "skills/sales/create-an-asset/SKILL.md",
+      "description": ">",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Daily Briefing",
+      "category": "sales",
+      "path": "skills/sales/daily-briefing/SKILL.md",
+      "description": ">",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Draft Outreach",
+      "category": "sales",
+      "path": "skills/sales/draft-outreach/SKILL.md",
+      "description": ">",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Sales Forecast",
+      "category": "sales",
+      "path": "skills/sales/forecast/SKILL.md",
+      "description": ">",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Objection Handling",
+      "category": "sales",
+      "path": "skills/sales/objection-handling/SKILL.md",
+      "description": ">",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Pipeline Review",
+      "category": "sales",
+      "path": "skills/sales/pipeline-review/SKILL.md",
+      "description": ">",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "Proposal Generator",
+      "category": "sales",
+      "path": "skills/sales/proposal-generator/SKILL.md",
+      "description": ">",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "link-building",
+      "category": "seo",
+      "path": "skills/seo/link-building/SKILL.md",
+      "description": "Industry or niche for prospect targeting",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "seo-audit",
+      "category": "seo",
+      "path": "skills/seo/seo-audit/SKILL.md",
+      "description": "Focus area: technical, content, on-page, speed, or full",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "seo-content-brief",
+      "category": "seo",
+      "path": "skills/seo/seo-content-brief/SKILL.md",
+      "description": "Optional target URL if updating an existing page",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "seo-keywords",
+      "category": "seo",
+      "path": "skills/seo/seo-keywords/SKILL.md",
+      "description": "Competitor domains to analyze for keyword gaps",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "seo-report",
+      "category": "seo",
+      "path": "skills/seo/seo-report/SKILL.md",
+      "description": "Client name or domain for the report",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "technical-seo",
+      "category": "seo",
+      "path": "skills/seo/technical-seo/SKILL.md",
+      "description": "Focus area: speed, crawl, indexation, structured-data, or full",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "academic-paper",
+      "category": "writing",
+      "path": "skills/writing/academic-paper/SKILL.md",
+      "description": "Academic discipline: STEM, social sciences, humanities, business",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "blog-post",
+      "category": "writing",
+      "path": "skills/writing/blog-post/SKILL.md",
+      "description": "Target word count (default: 1200-1500)",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "creative-writing",
+      "category": "writing",
+      "path": "skills/writing/creative-writing/SKILL.md",
+      "description": "Specific task: draft, outline, character-sheet, world-build, dialogue, or critique",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "editing",
+      "category": "writing",
+      "path": "skills/writing/editing/SKILL.md",
+      "description": "Target style guide: AP, Chicago, APA, brand-specific, or casual",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "newsletter",
+      "category": "writing",
+      "path": "skills/writing/newsletter/SKILL.md",
+      "description": "Subscriber persona: developers, executives, customers, general public",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "resume-cover-letter",
+      "category": "writing",
+      "path": "skills/writing/resume-cover-letter/SKILL.md",
+      "description": "Experience level: entry, mid, senior, executive (default: mid)",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    },
+    {
+      "name": "technical-writing",
+      "category": "writing",
+      "path": "skills/writing/technical-writing/SKILL.md",
+      "description": "Target reader: internal engineers, external developers, end users (default: external developers)",
+      "quality": "verified",
+      "addedDate": "2026-04-12"
+    }
+  ]
+}

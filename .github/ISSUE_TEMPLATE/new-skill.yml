@@ -1,0 +1,52 @@
+name: New Skill Proposal
+description: Propose a new skill to add to the collection
+labels: ["new-skill"]
+body:
+  - type: input
+    id: skill-name
+    attributes:
+      label: Skill Name
+      description: Kebab-case name for the skill (e.g., code-review)
+      placeholder: my-skill-name
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - engineering
+        - data
+        - product-management
+        - design
+        - marketing
+        - sales
+        - finance
+        - customer-support
+        - human-resources
+        - legal
+        - operations
+        - seo
+        - productivity
+        - devtools
+        - bio-research
+        - brand-voice
+        - writing
+        - education
+        - other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What does this skill do? When should it trigger?
+    validations:
+      required: true
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Proposed Workflow
+      description: What steps should the skill follow?
+    validations:
+      required: true
