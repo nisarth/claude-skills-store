@@ -2,7 +2,7 @@
 
 AI image generation and editing, infographics, optimization, GIFs
 
-15 skills.
+17 skills.
 
 <!-- skills-index:start -->
 | Skill | What it does | Source |
@@ -22,3 +22,5 @@ AI image generation and editing, infographics, optimization, GIFs
 | [image-processing](image-processing/SKILL.md) | Process images for web development - resize, crop, trim whitespace, convert formats (PNG/WebP/JPG), optimise file size, generate thumbnails, create OG card i... | jezweb/claude-skills |
 | [qwen-edit](qwen-edit/SKILL.md) | AI image editing prompting patterns for Qwen-Image (Qwen-Image-Edit-2511 by default, Qwen-Image-2.1 as a non-commercial Modal opt-in). Use when editing photo... | digitalsamba/claude-code-video-toolkit |
 | [slack-gif-creator](slack-gif-creator/SKILL.md) | Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users reques... | anthropics/skills |
+| [social-preview](social-preview/SKILL.md) | Generate Open Graph social preview images (1280x640) for GitHub repositories. Creates branded OG images that display when repos are shared on Twitter, Linked... | thatrebeccarae/claude-marketing |
+| [tech-diagram](tech-diagram/SKILL.md) | Generate technical architecture diagrams, pipeline flows, layer/stack diagrams, and system illustrations as standalone HTML files. Uses a dark-mode design sy... | thatrebeccarae/claude-marketing |

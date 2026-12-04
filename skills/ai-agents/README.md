@@ -2,7 +2,7 @@
 
 Agent orchestration, context engineering, multi-agent patterns, memory, evaluation
 
-27 skills.
+33 skills.
 
 <!-- skills-index:start -->
 | Skill | What it does | Source |
@@ -27,10 +27,16 @@ Agent orchestration, context engineering, multi-agent patterns, memory, evaluati
 | [long-horizon-prompting](long-horizon-prompting/SKILL.md) | This skill should be used when writing, enhancing, or evaluating the launch prompt for a long-running autonomous agent or a parallel multi-agent orchestratio... | muratcankoylan/Agent-Skills-for-Context-Engineering |
 | [memory-systems](memory-systems/SKILL.md) | This skill should be used for persistent semantic memory in agent systems: cross-session knowledge retention, entity tracking, temporal validity, graph or ve... | muratcankoylan/Agent-Skills-for-Context-Engineering |
 | [multi-agent-patterns](multi-agent-patterns/SKILL.md) | This skill should be used when designing multi-agent systems that need context isolation, supervisor or swarm coordination, explicit handoffs, parallel execu... | muratcankoylan/Agent-Skills-for-Context-Engineering |
+| [multi-reviewer-patterns](multi-reviewer-patterns/SKILL.md) | Coordinate parallel code reviews across multiple quality dimensions with finding deduplication, severity calibration, and consolidated reporting. Use this sk... | wshobson/agents |
+| [parallel-debugging](parallel-debugging/SKILL.md) | Debug complex issues using competing hypotheses with parallel investigation, evidence collection, and root cause arbitration. Use this skill when debugging b... | wshobson/agents |
+| [parallel-feature-development](parallel-feature-development/SKILL.md) | Coordinate parallel feature development with file ownership strategies, conflict avoidance rules, and integration patterns for multi-agent implementation. Us... | wshobson/agents |
 | [project-development](project-development/SKILL.md) | This skill should be used for project-level decisions about LLM-powered systems: whether an LLM is the right primitive for the task at hand, the shape of a m... | muratcankoylan/Agent-Skills-for-Context-Engineering |
 | [run-without-you](run-without-you/SKILL.md) | Use when a graded managed agent should run on a schedule, on an event trigger or on demand ('run it every morning'). Validates cron with cron_validator.py an... | alirezarezvani/claude-skills |
 | [self-improvement-loops](self-improvement-loops/SKILL.md) | This skill should be used when the harness, scaffold, workflow, or optimizer itself is the optimization target: recursive self-improvement (RSI) loops, meta-... | muratcankoylan/Agent-Skills-for-Context-Engineering |
 | [self-managed-context](self-managed-context/SKILL.md) | This skill should be used when a model gets read-write control over its own live context window instead of a harness-scheduled compaction policy: the context... | muratcankoylan/Agent-Skills-for-Context-Engineering |
 | [stage-launch](stage-launch/SKILL.md) | Use when a managed-agent build sheet is ready to launch ('launch it', 'deploy the agent'). Generates and validates API payloads with payload_generator.py and... | alirezarezvani/claude-skills |
+| [task-coordination-strategies](task-coordination-strategies/SKILL.md) | Decompose complex tasks, design dependency graphs, and coordinate multi-agent work with proper task descriptions and workload balancing. Use this skill when ... | wshobson/agents |
+| [team-communication-protocols](team-communication-protocols/SKILL.md) | Structured messaging protocols for agent team communication including message type selection, plan approval, shutdown procedures, and anti-patterns to avoid.... | wshobson/agents |
+| [team-composition-patterns](team-composition-patterns/SKILL.md) | Design optimal agent team compositions with sizing heuristics, preset configurations, and agent type selection. Use this skill when deciding how many agents ... | wshobson/agents |
 | [tool-design](tool-design/SKILL.md) | This skill should be used for the tool-interface layer of an agent system specifically: writing tool descriptions agents can route on, designing tool schemas... | muratcankoylan/Agent-Skills-for-Context-Engineering |
 | [wrap-up](wrap-up/SKILL.md) | Use when closing out a launched managed agent ('wrap up', 'what do I own now'). Inventories primitives with primitives_inventory.py, regenerates the overview... | alirezarezvani/claude-skills |

@@ -30,12 +30,13 @@ cp skills/design/accessibility-review/SKILL.md ~/.claude/commands/accessibility-
 ```
 
 <!-- skills-index:start -->
-## Full Skill Index (109)
+## Full Skill Index (118)
 
 | Skill | What it does | Source |
 |---|---|---|
 | [a-b-test-design](a-b-test-design/SKILL.md) | Design rigorous A/B tests with hypotheses, variants, metrics, and sample size calculations. | infrasity-labs/dev-gtm-claude-skills |
 | [accessibility-audit](accessibility-audit/SKILL.md) | Conduct a comprehensive accessibility audit against WCAG guidelines with severity ratings and remediation steps. | infrasity-labs/dev-gtm-claude-skills |
+| [accessibility-compliance](accessibility-compliance/SKILL.md) | Implement WCAG 2.2 compliant interfaces with mobile accessibility, inclusive design patterns, and assistive technology support. Use when auditing accessibili... | wshobson/agents |
 | [accessibility-review](accessibility-review/SKILL.md) | Run a WCAG 2.1 AA accessibility audit on a design or page. Trigger with "audit accessibility", "check a11y", "is this accessible?", or when reviewing a desig... | store original |
 | [accessibility-test-plan](accessibility-test-plan/SKILL.md) | Create accessibility testing plans covering assistive technologies and WCAG criteria. | infrasity-labs/dev-gtm-claude-skills |
 | [aesthetic-usability](aesthetic-usability/SKILL.md) | Apply the Aesthetic-Usability Effect - visually consistent, polished interfaces are perceived as more usable. | infrasity-labs/dev-gtm-claude-skills |
@@ -75,6 +76,7 @@ cp skills/design/accessibility-review/SKILL.md ~/.claude/commands/accessibility-
 | [design-system](design-system/SKILL.md) | Audit, document, or extend your design system. Use when checking for naming inconsistencies or hardcoded values across components, writing documentation for ... | store original |
 | [design-system-adoption](design-system-adoption/SKILL.md) | Create adoption strategies and materials to drive design system usage across teams. | infrasity-labs/dev-gtm-claude-skills |
 | [design-system-governance](design-system-governance/SKILL.md) | Define how a design system evolves - contribution models, versioning, change management, and deprecation. | infrasity-labs/dev-gtm-claude-skills |
+| [design-system-patterns](design-system-patterns/SKILL.md) | Build scalable design systems with design tokens, theming infrastructure, and component architecture patterns. Use when creating design tokens, implementing ... | wshobson/agents |
 | [design-token](design-token/SKILL.md) | Define and organize design tokens (color, spacing, typography, elevation) with naming conventions and usage guidance. | infrasity-labs/dev-gtm-claude-skills |
 | [design-token-audit](design-token-audit/SKILL.md) | Audit design token usage across a product for consistency and coverage. | infrasity-labs/dev-gtm-claude-skills |
 | [diary-study-plan](diary-study-plan/SKILL.md) | Design a diary study plan with prompts, duration, participant criteria, and analysis framework. Use when you need to understand user behavior over time in na... | infrasity-labs/dev-gtm-claude-skills |
@@ -94,6 +96,7 @@ cp skills/design/accessibility-review/SKILL.md ~/.claude/commands/accessibility-
 | [icon-system](icon-system/SKILL.md) | Create an icon system specification covering grid, sizing, naming, categories, and implementation guidance. | infrasity-labs/dev-gtm-claude-skills |
 | [illustration-style](illustration-style/SKILL.md) | Define an illustration style guide with visual language, color usage, and application rules. | infrasity-labs/dev-gtm-claude-skills |
 | [information-architecture](information-architecture/SKILL.md) | Design the structure, hierarchy, and navigation model for a product's content and features. | infrasity-labs/dev-gtm-claude-skills |
+| [interaction-design](interaction-design/SKILL.md) | Design and implement microinteractions, motion design, transitions, and user feedback patterns. Use when adding polish to UI interactions, implementing loadi... | wshobson/agents |
 | [interface-design](interface-design/SKILL.md) | Craft-first interface design for dashboards, admin panels, SaaS apps, tools, settings pages, data interfaces, and interactive products. Use when designing, b... | infrasity-labs/dev-gtm-claude-skills |
 | [interfaces-that-feel](interfaces-that-feel/SKILL.md) | Apply an emotional resonance lens to any UI. Use when a design is technically correct but flat - to identify what's missing and prescribe specific changes at... | infrasity-labs/dev-gtm-claude-skills |
 | [interview-script](interview-script/SKILL.md) | Create a structured user interview script with warm-up, core exploration, and wrap-up sections. Use when preparing for user research interviews to ensure con... | infrasity-labs/dev-gtm-claude-skills |
@@ -107,6 +110,8 @@ cp skills/design/accessibility-review/SKILL.md ~/.claude/commands/accessibility-
 | [metrics-definition](metrics-definition/SKILL.md) | Define UX metrics and KPIs that connect design decisions to measurable business and user outcomes. | infrasity-labs/dev-gtm-claude-skills |
 | [micro-interaction-spec](micro-interaction-spec/SKILL.md) | Specify micro-interactions with trigger, rules, feedback, and loop/mode definitions. | infrasity-labs/dev-gtm-claude-skills |
 | [millers-law](millers-law/SKILL.md) | Apply Miller's Law - chunk information into groups of ~4 to work within working memory limits. | infrasity-labs/dev-gtm-claude-skills |
+| [mobile-android-design](mobile-android-design/SKILL.md) | Master Material Design 3 and Jetpack Compose patterns for building native Android apps. Use when designing Android interfaces, implementing Compose UI, or fo... | wshobson/agents |
+| [mobile-ios-design](mobile-ios-design/SKILL.md) | Master iOS Human Interface Guidelines and SwiftUI patterns for building native iOS apps. Use when designing iOS interfaces, implementing SwiftUI views, or en... | wshobson/agents |
 | [motion-system](motion-system/SKILL.md) | Define a motion system with duration tokens, easing vocabulary, and reduced-motion handling for consistent animation across a product. | infrasity-labs/dev-gtm-claude-skills |
 | [naming-convention](naming-convention/SKILL.md) | Establish a naming convention system for design elements, components, and tokens with clear rules and examples. | infrasity-labs/dev-gtm-claude-skills |
 | [navigation-patterns](navigation-patterns/SKILL.md) | Select and design navigation patterns that match product structure, user tasks, and platform conventions. | infrasity-labs/dev-gtm-claude-skills |
@@ -116,10 +121,12 @@ cp skills/design/accessibility-review/SKILL.md ~/.claude/commands/accessibility-
 | [pattern-library](pattern-library/SKILL.md) | Structure a pattern library entry with problem context, solution pattern, usage examples, and related patterns. | infrasity-labs/dev-gtm-claude-skills |
 | [presentation-deck](presentation-deck/SKILL.md) | Structure compelling design presentations for stakeholders, reviews, and showcases. | infrasity-labs/dev-gtm-claude-skills |
 | [prototype-strategy](prototype-strategy/SKILL.md) | Choose the right prototyping fidelity and method for the design question. | infrasity-labs/dev-gtm-claude-skills |
+| [react-native-design](react-native-design/SKILL.md) | Master React Native styling, navigation, and Reanimated animations for cross-platform mobile development. Use when building React Native apps, implementing n... | wshobson/agents |
 | [readable-measure](readable-measure/SKILL.md) | Set optimal line lengths for readability across typography scales and responsive layouts. | infrasity-labs/dev-gtm-claude-skills |
 | [research-repository](research-repository/SKILL.md) | Build and maintain a research repository that makes findings findable, reusable, and cumulative across the organization. | infrasity-labs/dev-gtm-claude-skills |
 | [research-synthesis](research-synthesis/SKILL.md) | Synthesize user research into themes, insights, and recommendations. Use when you have interview transcripts, survey results, usability test notes, support t... | store original |
 | [responsive-design](responsive-design/SKILL.md) | Design adaptive layouts and interactions that work across all screen sizes and input methods. | infrasity-labs/dev-gtm-claude-skills |
+| [responsive-design-wsh](responsive-design-wsh/SKILL.md) | Implement modern responsive layouts using container queries, fluid typography, CSS Grid, and mobile-first breakpoint strategies. Use when building adaptive i... | wshobson/agents |
 | [search-ux](search-ux/SKILL.md) | Design search experiences that help users find what they need, recover from failure, and refine results. | infrasity-labs/dev-gtm-claude-skills |
 | [service-blueprint](service-blueprint/SKILL.md) | Map the end-to-end service delivery system including frontstage actions, backstage processes, and supporting infrastructure. | infrasity-labs/dev-gtm-claude-skills |
 | [spacing-system](spacing-system/SKILL.md) | Create a consistent spacing system based on a base unit with contextual application rules. | infrasity-labs/dev-gtm-claude-skills |
@@ -139,7 +146,9 @@ cp skills/design/accessibility-review/SKILL.md ~/.claude/commands/accessibility-
 | [ux-researcher-designer](ux-researcher-designer/SKILL.md) | UX research and design toolkit for Senior UX Designer/Researcher including data-driven persona generation, journey mapping, usability testing frameworks, and... | infrasity-labs/dev-gtm-claude-skills |
 | [ux-writing-infra](ux-writing-infra/SKILL.md) | Write effective UI copy including microcopy, error messages, empty states, and CTAs. | infrasity-labs/dev-gtm-claude-skills |
 | [version-control-strategy](version-control-strategy/SKILL.md) | Define version control strategies for design files, components, and libraries. | infrasity-labs/dev-gtm-claude-skills |
+| [visual-design-foundations](visual-design-foundations/SKILL.md) | Apply typography, color theory, spacing systems, and iconography principles to create cohesive visual designs. Use when establishing design tokens, building ... | wshobson/agents |
 | [visual-hierarchy](visual-hierarchy/SKILL.md) | Establish clear visual hierarchy through size, weight, color, spacing, and positioning. | infrasity-labs/dev-gtm-claude-skills |
 | [von-restorff-effect](von-restorff-effect/SKILL.md) | Apply the Von Restorff Effect to make the most important element distinctly different from its surroundings. | infrasity-labs/dev-gtm-claude-skills |
+| [web-component-design](web-component-design/SKILL.md) | Master React, Vue, and Svelte component patterns including CSS-in-JS, composition strategies, and reusable component architecture. Use when building UI compo... | wshobson/agents |
 | [wireframe-spec](wireframe-spec/SKILL.md) | Specify wireframe layouts with content priority, component placement, and annotation. | infrasity-labs/dev-gtm-claude-skills |
 | [wireframing](wireframing/SKILL.md) | Create wireframes and low-fidelity mockups. Information architecture, layout patterns, user flows, and content hierarchy. Use when exploring layout options b... | store original |

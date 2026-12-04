@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.1.0] - 2026-12-04
+
+### Added
+- 386 more imported skills from 10 more repos: Shopify, Stripe, Firebase, Supabase, Cloudflare, Expo, Google Stitch (official), plus thatrebeccarae/claude-marketing, nexscope-ai/ecommerce-skills, wshobson/agents, mattpocock/skills, getsentry/skills, callstackincubator/agent-skills
+- 3 new categories: ecommerce, app-platforms, mobile-apps
+- New playbook skill: ecommerce-growth-playbook; skills-router covers the new areas
+- use-skills presets: ecommerce, apps
+
+### Changed
+- Importer adds a description to upstream skills that lack one (so Claude can auto-load them) and supports nested skill folders
+
 ## [2.0.0] - 2026-12-04
 
 ### Added

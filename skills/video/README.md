@@ -2,7 +2,7 @@
 
 Remotion, FFmpeg, AI voice and video, video strategy and production pipeline
 
-23 skills.
+24 skills.
 
 <!-- skills-index:start -->
 | Skill | What it does | Source |
@@ -18,6 +18,7 @@ Remotion, FFmpeg, AI voice and video, video strategy and production pipeline
 | [playwright-recording](playwright-recording/SKILL.md) | Record browser interactions as video using Playwright. Use for capturing demo videos, app walkthroughs, and UI flows for Remotion videos. Triggers include re... | digitalsamba/claude-code-video-toolkit |
 | [remotion](remotion/SKILL.md) | Toolkit-specific Remotion patterns - custom transitions, shared components, and project conventions. For core Remotion framework knowledge (hooks, animations... | digitalsamba/claude-code-video-toolkit |
 | [remotion-official](remotion-official/SKILL.md) | Router for all Remotion skills | digitalsamba/claude-code-video-toolkit |
+| [remotion-video](remotion-video/SKILL.md) | Remotion video production best practices - spring animations, interpolation patterns, SVG draw-on effects, scene transitions, chart animations, audio integra... | thatrebeccarae/claude-marketing |
 | [runpod](runpod/SKILL.md) | Cloud GPU processing via RunPod serverless. Use when setting up RunPod endpoints, deploying Docker images, managing GPU resources, troubleshooting endpoint i... | digitalsamba/claude-code-video-toolkit |
 | [synthetic-ui-demo](synthetic-ui-demo/SKILL.md) | Product demo and release-notes videos with no screen recording. Rebuild the app's screens as static React from its source code, then drive them in Remotion w... | digitalsamba/claude-code-video-toolkit |
 | [video](video/SKILL.md) | When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to mak... | coreyhaines31/marketingskills |

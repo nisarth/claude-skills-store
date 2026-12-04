@@ -60,6 +60,9 @@ CATEGORY_INFO = {
     "video": "Remotion, FFmpeg, AI voice and video generation, video strategy",
     "research": "Deep web research, market and product research, literature reviews, dossiers",
     "ai-agents": "Context engineering, multi-agent patterns, memory, evaluation, agent launch",
+    "ecommerce": "Shopify, Etsy, eBay, Amazon, WooCommerce-style store growth, pricing, payments (Stripe)",
+    "app-platforms": "Firebase, Supabase, Cloudflare Workers and other app backends",
+    "mobile-apps": "Expo and React Native apps",
 }
 
 
@@ -107,6 +110,25 @@ def get_description(text: str) -> str:
                 val = " ".join(parts)
             return val.strip("'\"").replace(EM, "-")[:300]
     return ""
+
+
+def ensure_description(text: str, name: str) -> str:
+    """Add a top-level description (needed for Claude to auto-load the skill) when upstream lacks one."""
+    m = frontmatter(text)
+    if not m or re.search(r"^description:", m.group(1), re.MULTILINE):
+        return text
+    body = text[m.end():]
+    para = ""
+    for block in re.split(r"\n\s*\n", body):
+        block = block.strip()
+        if block and not block.startswith(("#", "```", "|", "-", "*", ">")):
+            para = " ".join(block.split())
+            break
+    para = para.replace('"', "'")[:240]
+    topic = name.replace("-", " ")
+    desc = f"{para} Use when the user asks for {topic} or '{topic}' help.".strip()
+    fm = m.group(1) + f'\ndescription: "{desc}"'
+    return "---\n" + fm + "\n---\n" + body
 
 
 def set_name(text: str, name: str) -> str:
@@ -188,7 +210,8 @@ def main() -> int:
             print(f"SKIP {repo}: not cloned (run with --clone)")
             continue
         base = rpath / src["base"] if src["base"] else rpath
-        candidates = [(p.parent.name, resolve_symlink_dir(p.parent)) for p in sorted(base.glob("*/SKILL.md"))]
+        pattern = "**/SKILL.md" if src.get("recursive") else "*/SKILL.md"
+        candidates = [(p.parent.name, resolve_symlink_dir(p.parent)) for p in sorted(base.glob(pattern))]
         sha = commit_of(rpath)
         lic_file = upstream_license(rpath)
         for orig, skill_dir in candidates:
@@ -215,7 +238,7 @@ def main() -> int:
             strip_em_dashes(dest)
             skill_md = dest / "SKILL.md"
             text = skill_md.read_text(encoding="utf-8")
-            skill_md.write_text(set_name(text, name), encoding="utf-8", newline="")
+            skill_md.write_text(ensure_description(set_name(text, name), name), encoding="utf-8", newline="")
             if lic_file and not any(dest.glob("LICENSE*")):
                 shutil.copyfile(lic_file, dest / "LICENSE.txt")
             renamed = f"\n- Renamed from `{orig}` to `{name}` to avoid a name clash." if name != orig.lower() else ""

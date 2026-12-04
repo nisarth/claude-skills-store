@@ -729,6 +729,387 @@
    "include": [
     "*"
    ]
+  },
+  {
+   "id": "rm",
+   "repo": "thatrebeccarae/claude-marketing",
+   "license": "MIT",
+   "tier": "community",
+   "category": "seo",
+   "base": "skills",
+   "include": [
+    "technical-seo-audit",
+    "schema-markup-generator",
+    "llms-txt",
+    "seo-content-writer",
+    "programmatic-seo",
+    "aeo-geo-optimizer"
+   ]
+  },
+  {
+   "id": "rm",
+   "repo": "thatrebeccarae/claude-marketing",
+   "license": "MIT",
+   "tier": "community",
+   "category": "video",
+   "base": "skills",
+   "include": [
+    "remotion-video"
+   ]
+  },
+  {
+   "id": "rm",
+   "repo": "thatrebeccarae/claude-marketing",
+   "license": "MIT",
+   "tier": "community",
+   "category": "web-development",
+   "base": "skills",
+   "include": [
+    "frontend-design"
+   ]
+  },
+  {
+   "id": "rm",
+   "repo": "thatrebeccarae/claude-marketing",
+   "license": "MIT",
+   "tier": "community",
+   "category": "images",
+   "base": "skills",
+   "include": [
+    "tech-diagram",
+    "social-preview"
+   ]
+  },
+  {
+   "id": "rm",
+   "repo": "thatrebeccarae/claude-marketing",
+   "license": "MIT",
+   "tier": "community",
+   "category": "marketing",
+   "base": "skills",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    "technical-seo-audit",
+    "schema-markup-generator",
+    "llms-txt",
+    "seo-content-writer",
+    "programmatic-seo",
+    "aeo-geo-optimizer",
+    "dep-audit",
+    "github-readme",
+    "repo-health",
+    "repo-scaffold",
+    "safe-push",
+    "sync-repos",
+    "release-notes",
+    "remotion-video",
+    "frontend-design",
+    "tech-diagram",
+    "social-preview",
+    "shopify"
+   ]
+  },
+  {
+   "id": "rm",
+   "repo": "thatrebeccarae/claude-marketing",
+   "license": "MIT",
+   "tier": "community",
+   "category": "ecommerce",
+   "base": "skills",
+   "include": [
+    "shopify"
+   ]
+  },
+  {
+   "id": "shopify",
+   "repo": "Shopify/shopify-ai-toolkit",
+   "license": "MIT",
+   "tier": "official",
+   "category": "ecommerce",
+   "base": "skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "stripe",
+   "repo": "stripe/ai",
+   "license": "MIT",
+   "tier": "official",
+   "category": "ecommerce",
+   "base": "providers/claude/plugin/skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "nexscope",
+   "repo": "nexscope-ai/ecommerce-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "ecommerce",
+   "base": "",
+   "include": [
+    "*"
+   ],
+   "recursive": true
+  },
+  {
+   "id": "wsh",
+   "repo": "wshobson/agents",
+   "license": "MIT",
+   "tier": "community",
+   "category": "ecommerce",
+   "base": "plugins/payment-processing/skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "firebase",
+   "repo": "firebase/agent-skills",
+   "license": "Apache-2.0",
+   "tier": "official",
+   "category": "app-platforms",
+   "base": "skills",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    "xcode-project-setup"
+   ]
+  },
+  {
+   "id": "supabase",
+   "repo": "supabase/agent-skills",
+   "license": "MIT",
+   "tier": "official",
+   "category": "app-platforms",
+   "base": "skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "cloudflare",
+   "repo": "cloudflare/skills",
+   "license": "Apache-2.0",
+   "tier": "official",
+   "category": "app-platforms",
+   "base": "skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "expo",
+   "repo": "expo/skills",
+   "license": "MIT",
+   "tier": "official",
+   "category": "mobile-apps",
+   "base": "plugins/expo/skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "callstack",
+   "repo": "callstackincubator/agent-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "mobile-apps",
+   "base": "skills",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    "writing-user-docs",
+    "github-actions"
+   ]
+  },
+  {
+   "id": "stitch",
+   "repo": "google-labs-code/stitch-skills",
+   "license": "Apache-2.0",
+   "tier": "official",
+   "category": "web-development",
+   "base": "plugins/stitch-utilities/skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "stitch",
+   "repo": "google-labs-code/stitch-skills",
+   "license": "Apache-2.0",
+   "tier": "official",
+   "category": "web-development",
+   "base": "plugins/stitch-design/skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "stitch",
+   "repo": "google-labs-code/stitch-skills",
+   "license": "Apache-2.0",
+   "tier": "official",
+   "category": "web-development",
+   "base": "plugins/stitch-build/skills",
+   "include": [
+    "react-components",
+    "react-vite-dashboard",
+    "shadcn-ui"
+   ]
+  },
+  {
+   "id": "wsh",
+   "repo": "wshobson/agents",
+   "license": "MIT",
+   "tier": "community",
+   "category": "design",
+   "base": "plugins/ui-design/skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "wsh",
+   "repo": "wshobson/agents",
+   "license": "MIT",
+   "tier": "community",
+   "category": "web-development",
+   "base": "plugins/accessibility-compliance/skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "wsh",
+   "repo": "wshobson/agents",
+   "license": "MIT",
+   "tier": "community",
+   "category": "web-development",
+   "base": "plugins/frontend-mobile-development/skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "wsh",
+   "repo": "wshobson/agents",
+   "license": "MIT",
+   "tier": "community",
+   "category": "ai-agents",
+   "base": "plugins/agent-teams/skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "wsh",
+   "repo": "wshobson/agents",
+   "license": "MIT",
+   "tier": "community",
+   "category": "ai-automation",
+   "base": "plugins/llm-application-dev/skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "wsh",
+   "repo": "wshobson/agents",
+   "license": "MIT",
+   "tier": "community",
+   "category": "marketing",
+   "base": "plugins/content-marketing/skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "wsh",
+   "repo": "wshobson/agents",
+   "license": "MIT",
+   "tier": "community",
+   "category": "web-development",
+   "base": "plugins/brand-landingpage/skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "wsh",
+   "repo": "wshobson/agents",
+   "license": "MIT",
+   "tier": "community",
+   "category": "research",
+   "base": "plugins/startup-business-analyst/skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "mp",
+   "repo": "mattpocock/skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "ai-coding-workflow",
+   "base": "skills/engineering",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    "setup-matt-pocock-skills",
+    "ask-matt"
+   ]
+  },
+  {
+   "id": "mp",
+   "repo": "mattpocock/skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "productivity",
+   "base": "skills/productivity",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "sentry",
+   "repo": "getsentry/skills",
+   "license": "Apache-2.0",
+   "tier": "community",
+   "category": "ai-coding-workflow",
+   "base": "skills",
+   "include": [
+    "find-bugs",
+    "security-review",
+    "code-simplifier",
+    "pr-writer",
+    "commit",
+    "skill-scanner",
+    "skill-writer",
+    "prompt-optimizer",
+    "agents-md",
+    "claude-settings-audit",
+    "iterate-pr",
+    "gha-security-review"
+   ]
+  },
+  {
+   "id": "sentry",
+   "repo": "getsentry/skills",
+   "license": "Apache-2.0",
+   "tier": "community",
+   "category": "writing",
+   "base": "skills",
+   "include": [
+    "blog-writing-guide"
+   ]
   }
  ]
 }

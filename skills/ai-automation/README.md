@@ -2,12 +2,16 @@
 
 n8n workflows, MCP servers, Claude API and automation
 
-32 skills.
+40 skills.
 
 <!-- skills-index:start -->
 | Skill | What it does | Source |
 |---|---|---|
 | [claude-api](claude-api/SKILL.md) | Reference for the Claude API / Anthropic SDK - model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGE... | anthropics/skills |
+| [embedding-strategies](embedding-strategies/SKILL.md) | Select and optimize embedding models for semantic search and RAG applications. Use when choosing embedding models, implementing chunking strategies, or optim... | wshobson/agents |
+| [hybrid-search-implementation](hybrid-search-implementation/SKILL.md) | Combine vector and keyword search for improved retrieval. Use when implementing RAG systems, building search engines, or when neither approach alone provides... | wshobson/agents |
+| [langchain-architecture](langchain-architecture/SKILL.md) | Design LLM applications using LangChain 1.x and LangGraph for agents, memory, and tool integration. Use when building LangChain applications, implementing AI... | wshobson/agents |
+| [llm-evaluation](llm-evaluation/SKILL.md) | Implement comprehensive evaluation strategies for LLM applications using automated metrics, human feedback, and benchmarking. Use when testing LLM performanc... | wshobson/agents |
 | [mcp-builder](mcp-builder/SKILL.md) | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use whe... | anthropics/skills |
 | [n8n-agents](n8n-agents/SKILL.md) | Design n8n AI agents the right way. Use when building or editing any @n8n/n8n-nodes-langchain.* AI node - an AI Agent, LLM chain, Text Classifier, or Informa... | czlonkowski/n8n-skills |
 | [n8n-agents-official](n8n-agents-official/SKILL.md) | Use when the user wants an agent, assistant, or bot in n8n, or is building, editing, testing, publishing, or debugging a first-class n8n Agent. Covers choosi... | n8n-io/skills |
@@ -37,5 +41,9 @@ n8n workflows, MCP servers, Claude API and automation
 | [n8n-validation-expert](n8n-validation-expert/SKILL.md) | Interpret validation errors and guide fixing them. Use when encountering validation errors, validation warnings, false positives, operator structure issues, ... | czlonkowski/n8n-skills |
 | [n8n-workflow-lifecycle-official](n8n-workflow-lifecycle-official/SKILL.md) | Use when starting, designing, organizing, finishing, or shipping an n8n workflow. Covers visual layout (sticky notes), descriptions that capture the *why*, n... | n8n-io/skills |
 | [n8n-workflow-patterns](n8n-workflow-patterns/SKILL.md) | Proven workflow architectural patterns from real n8n workflows. Use when building new workflows, designing workflow structure, choosing workflow patterns, pl... | czlonkowski/n8n-skills |
+| [prompt-engineering-patterns](prompt-engineering-patterns/SKILL.md) | This skill should be used when the user asks to "optimize a prompt", "improve prompt performance", "design a prompt template", "write better prompts", "debug... | wshobson/agents |
+| [rag-implementation](rag-implementation/SKILL.md) | Build Retrieval-Augmented Generation (RAG) systems for LLM applications with vector databases and semantic search. Use when implementing knowledge-grounded A... | wshobson/agents |
+| [similarity-search-patterns](similarity-search-patterns/SKILL.md) | Implement efficient similarity search with vector databases. Use when building semantic search, implementing nearest neighbor queries, or optimizing retrieva... | wshobson/agents |
 | [using-n8n-mcp-skills](using-n8n-mcp-skills/SKILL.md) | Use when building, editing, validating, testing, or debugging an n8n workflow through the n8n-mcp MCP server - designing a flow, configuring a node, writing ... | czlonkowski/n8n-skills |
 | [using-n8n-skills-official](using-n8n-skills-official/SKILL.md) | Use when working with n8n workflows in any capacity. The always-on protocol for the n8n-skills plugin, loaded by the SessionStart hook every session. Routes ... | n8n-io/skills |
+| [vector-index-tuning](vector-index-tuning/SKILL.md) | Optimize vector index performance for latency, recall, and memory. Use when tuning HNSW parameters, selecting quantization strategies, or scaling vector sear... | wshobson/agents |

@@ -28,15 +28,22 @@ cp skills/productivity/task-management/SKILL.md ~/.claude/commands/task-manageme
 ```
 
 <!-- skills-index:start -->
-## Full Skill Index (8)
+## Full Skill Index (15)
 
 | Skill | What it does | Source |
 |---|---|---|
 | [daily-planner](daily-planner/SKILL.md) | Plan your day with structured morning routines. Review calendar, prioritize tasks, allocate time blocks, set daily goals, and identify your top priorities. T... | store original |
 | [email-drafting](email-drafting/SKILL.md) | Draft professional emails for various scenarios: responses, cold outreach, follow-ups, announcements, and escalations. Adjust tone, formality level, and leng... | store original |
 | [focus-mode](focus-mode/SKILL.md) | Enter a structured focused work session. Break a task into sub-tasks, set a timebox, minimize distractions, track progress through the session, and conduct a... | store original |
+| [grill-me](grill-me/SKILL.md) | A relentless interview to sharpen a plan or design. | mattpocock/skills |
+| [grilling](grilling/SKILL.md) | Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases. | mattpocock/skills |
+| [handoff](handoff/SKILL.md) | Compact the current conversation into a handoff document for another agent to pick up. | mattpocock/skills |
 | [meeting-notes](meeting-notes/SKILL.md) | Process raw meeting notes into structured summaries. Extract action items, key decisions, follow-ups, and open questions. Format into shareable documents wit... | store original |
 | [memory-management](memory-management/SKILL.md) | Manage Claude Code's memory system. Save, update, search, and delete memories organized by type: user preferences, project context, feedback, and reference m... | store original |
 | [task-management](task-management/SKILL.md) | Track tasks using a shared TASKS.md file. Add, complete, prioritize, and organize tasks with deadlines, tags, and status tracking. Generate progress summarie... | store original |
+| [teach](teach/SKILL.md) | Teach the user a new skill or concept, within this workspace. | mattpocock/skills |
 | [time-tracking](time-tracking/SKILL.md) | Track time spent on tasks and projects. Log work sessions, generate timesheet summaries, analyze productivity patterns, and identify time sinks. Trigger phra... | store original |
+| [to-questionnaire](to-questionnaire/SKILL.md) | Turn a decision you can't fully answer into a questionnaire for someone else to fill in. | mattpocock/skills |
+| [wait-what](wait-what/SKILL.md) | Stop. That last message did not land: re-pitch it. | mattpocock/skills |
 | [weekly-review](weekly-review/SKILL.md) | Run a structured weekly review session. Assess completed work, evaluate goal progress, carry forward incomplete items, set priorities for next week, and cond... | store original |
+| [writing-for-agents](writing-for-agents/SKILL.md) | Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md. | mattpocock/skills |

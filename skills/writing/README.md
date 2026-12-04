@@ -27,7 +27,7 @@ cp skills/writing/blog-post/SKILL.md ~/.claude/commands/blog-post.md
 ```
 
 <!-- skills-index:start -->
-## Full Skill Index (43)
+## Full Skill Index (44)
 
 | Skill | What it does | Source |
 |---|---|---|
@@ -64,6 +64,7 @@ cp skills/writing/blog-post/SKILL.md ~/.claude/commands/blog-post.md
 | [blog-taxonomy](blog-taxonomy/SKILL.md) | Extract, suggest, and sync tags and categories for blog posts across all major CMS platforms. Supports WordPress REST API, Shopify GraphQL, Ghost Content API... | infrasity-labs/dev-gtm-claude-skills |
 | [blog-translate](blog-translate/SKILL.md) | Translate existing blog posts into one or more target languages with SEO-optimized localization. Produces native-quality translations that preserve markdown ... | infrasity-labs/dev-gtm-claude-skills |
 | [blog-write](blog-write/SKILL.md) | Write new blog articles from scratch optimized for Google rankings and AI citations. Generates full articles with template selection, answer-first formatting... | infrasity-labs/dev-gtm-claude-skills |
+| [blog-writing-guide](blog-writing-guide/SKILL.md) | Write, review, and improve blog posts for the Sentry engineering blog following Sentry's specific writing standards, voice, and quality bar. Use this skill w... | getsentry/skills |
 | [creative-writing](creative-writing/SKILL.md) | Creative writing assistance for stories, scripts, dialogue, world-building, character development, and narrative structure. Trigger with "write a story", "he... | store original |
 | [editing](editing/SKILL.md) | Edit and proofread text for grammar, clarity, structure, tone, and readability. Trigger with "edit this", "proofread", "review my writing", "improve this dra... | store original |
 | [newsletter](newsletter/SKILL.md) | Write email newsletters with curated content, summaries, formatted sections, compelling subject lines, and preview text. Trigger with "write a newsletter", "... | store original |

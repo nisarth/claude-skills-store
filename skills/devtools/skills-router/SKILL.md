@@ -2,8 +2,9 @@
 name: skills-router
 description: >-
   Find and load the best skills from this Claude Skills Store for any task. Searches the
-  full skill index (700+ skills across WordPress, web dev, AI agents, automation, research,
-  SEO, marketing, branding, design, images, video and more) and proposes a skill chain.
+  full skill index (1100+ skills across WordPress, web dev, app platforms, mobile, AI agents,
+  automation, research, SEO, marketing, ecommerce, branding, design, images, video and more)
+  and proposes a skill chain.
   Use when the user says "which skill should I use", "find a skill for", "what skills do
   you have for", "use the best skills for this", or at the start of a large multi-step task.
 version: 1.0.0
@@ -32,7 +33,12 @@ Name the domain(s) and the deliverable. Big tasks usually span several domains (
 | Video | `video-production-pipeline` |
 | Images and graphics | `image-asset-pipeline` |
 | n8n or workflow automation | `using-n8n-skills-official`, `n8n-workflow-patterns` |
-| Coding discipline (plans, TDD, debugging) | `using-superpowers`, `writing-plans`, `systematic-debugging` |
+| LLM apps, RAG, embeddings | `rag-implementation`, `prompt-engineering-patterns`, `llm-evaluation` |
+| Online store (Shopify, Etsy, eBay, Amazon) | `ecommerce-growth-playbook` |
+| Payments | `stripe-best-practices`, `stripe-integration` |
+| App backend (Firebase, Supabase, Cloudflare) | `firebase-basics`, `supabase`, `cloudflare` |
+| Mobile app | `expo-overview`, `react-native-best-practices` |
+| Coding discipline (plans, TDD, debugging) | `using-superpowers`, `writing-plans`, `systematic-debugging`, `tdd` |
 
 ### Step 3: Search the index
 `REFERENCE.md` next to this file lists every skill as `category/name: description`. Search it with keywords from the task (for example grep for `woocommerce`, `schema`, `remotion`). If this store is cloned locally, `skills-catalog.json` at the repo root has the same data plus source and license.

@@ -4,8 +4,8 @@
 </p>
 
 <p align="center">
-  <a href="#categories"><img src="https://img.shields.io/badge/skills-739%2B-blue" alt="Skills"></a>
-  <a href="#categories"><img src="https://img.shields.io/badge/categories-28-green" alt="Categories"></a>
+  <a href="#categories"><img src="https://img.shields.io/badge/skills-1126%2B-blue" alt="Skills"></a>
+  <a href="#categories"><img src="https://img.shields.io/badge/categories-31-green" alt="Categories"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-yellow" alt="License"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs Welcome"></a>
 </p>
@@ -65,31 +65,34 @@ Skills live in `~/.claude/commands/` (global) or `.claude/commands/` (project-sp
 | [Engineering](skills/engineering/) | 20 | Code review, architecture, debugging, CI/CD, security, testing |
 | [Data](skills/data/) | 12 | Analysis, dashboards, SQL, visualization, statistics, ETL |
 | [Product Management](skills/product-management/) | 12 | Specs, roadmaps, sprints, brainstorming, metrics, research |
-| [Design](skills/design/) | 109 | UX copy, accessibility, design systems, critique, handoff |
-| [Marketing](skills/marketing/) | 76 | Campaigns, content, email sequences, SEO, competitive analysis |
+| [Design](skills/design/) | 118 | UX copy, accessibility, design systems, critique, handoff |
+| [Marketing](skills/marketing/) | 115 | Campaigns, content, email sequences, SEO, competitive analysis |
 | [Sales](skills/sales/) | 11 | Outreach, pipeline, forecasting, call prep, competitive intel |
 | [Finance](skills/finance/) | 9 | Statements, journal entries, reconciliation, SOX, variance |
 | [Customer Support](skills/customer-support/) | 7 | Triage, escalation, KB articles, response drafting |
 | [Human Resources](skills/human-resources/) | 10 | Hiring, onboarding, comp analysis, performance reviews |
 | [Legal](skills/legal/) | 10 | Contract review, compliance, NDA triage, risk assessment |
 | [Operations](skills/operations/) | 11 | Runbooks, process docs, capacity planning, risk, vendor review |
-| [SEO](skills/seo/) | 50 | Audits, keyword research, content briefs, technical SEO |
-| [Productivity](skills/productivity/) | 8 | Task management, meeting notes, daily planning, focus mode |
+| [SEO](skills/seo/) | 56 | Audits, keyword research, content briefs, technical SEO |
+| [Productivity](skills/productivity/) | 15 | Task management, meeting notes, daily planning, focus mode |
 | [DevTools](skills/devtools/) | 7 | Skill creation, MCP servers, prompt engineering, agents |
 | [Bio-Research](skills/bio-research/) | 6 | Single-cell RNA, Nextflow, scientific problem selection |
 | [Brand Voice](skills/brand-voice/) | 3 | Brand discovery, voice enforcement, guideline generation |
-| [Writing](skills/writing/) | 43 | Blog posts, technical writing, newsletters, academic papers |
+| [Writing](skills/writing/) | 44 | Blog posts, technical writing, newsletters, academic papers |
 | [Education](skills/education/) | 5 | Lesson planning, quizzes, tutoring, curriculum design |
 | [WordPress](skills/wordpress/) | 80 | Themes, plugins, blocks, WP-CLI, REST, WooCommerce, security, website build playbook |
 | [WordPress Page Builders](skills/wordpress-page-builders/) | 55 | Elementor, Bricks, Divi, Oxygen, Breakdance builds and migrations |
-| [Web Development](skills/web-development/) | 35 | Frontend design, UI/UX, React, Next.js, testing, accessibility, deploy |
-| [AI Agents](skills/ai-agents/) | 27 | Agent orchestration, context engineering, multi-agent patterns, memory, evals |
-| [AI Automation](skills/ai-automation/) | 32 | n8n workflows, MCP servers, Claude API |
-| [AI Coding Workflow](skills/ai-coding-workflow/) | 35 | Plans, TDD, debugging, code review, worktrees |
-| [Research](skills/research/) | 15 | Deep web research, market and product research, dossiers, transcripts |
+| [Web Development](skills/web-development/) | 57 | Frontend design, UI/UX, React, Next.js, testing, accessibility, deploy |
+| [AI Agents](skills/ai-agents/) | 33 | Agent orchestration, context engineering, multi-agent patterns, memory, evals |
+| [AI Automation](skills/ai-automation/) | 40 | n8n workflows, MCP servers, Claude API |
+| [AI Coding Workflow](skills/ai-coding-workflow/) | 65 | Plans, TDD, debugging, code review, worktrees |
+| [Research](skills/research/) | 20 | Deep web research, market and product research, dossiers, transcripts |
 | [Branding & Design](skills/branding-design/) | 13 | Logo design, brand identity kits, palettes, themes, icons, banners |
-| [Images](skills/images/) | 15 | AI image generation and editing, infographics, optimization, GIFs |
-| [Video](skills/video/) | 23 | Remotion, FFmpeg, AI voice, video strategy, production pipeline |
+| [Images](skills/images/) | 17 | AI image generation and editing, infographics, optimization, GIFs |
+| [Video](skills/video/) | 24 | Remotion, FFmpeg, AI voice, video strategy, production pipeline |
+| [Ecommerce](skills/ecommerce/) | 181 | Shopify, Etsy, eBay, Amazon, TikTok Shop growth, pricing, Stripe payments |
+| [App Platforms](skills/app-platforms/) | 40 | Firebase, Supabase, Cloudflare Workers |
+| [Mobile Apps](skills/mobile-apps/) | 30 | Expo and React Native |
 
 ---
 
@@ -108,6 +111,7 @@ Original orchestration skills that chain the specialist skills into complete wor
 | [agent-team-orchestration](skills/ai-agents/agent-team-orchestration/) | Splitting work across AI agents, briefs, verification |
 | [video-production-pipeline](skills/video/video-production-pipeline/) | Script to finished video with Remotion and FFmpeg |
 | [image-asset-pipeline](skills/images/image-asset-pipeline/) | Generate, size, compress and alt-text every image |
+| [ecommerce-growth-playbook](skills/ecommerce/ecommerce-growth-playbook/) | Launch and grow a Shopify, WooCommerce, Etsy or marketplace store |
 
 ## Use These Skills in Any Other Folder
 
@@ -120,7 +124,7 @@ Claude Code loads skills from `<project>/.claude/skills/` and `~/.claude/skills/
 .\scripts\use-skills.ps1 -User -Preset core -Link
 ```
 
-Presets: `core` (playbooks + router), `website`, `marketing`, `creative`, `agents`, `all`. With `-Link` the target gets directory junctions, so updates made here show up everywhere. Existing folders in the target are never overwritten. Linux/macOS: `scripts/use-skills.sh`.
+Presets: `core` (playbooks + router), `website`, `marketing`, `ecommerce`, `apps`, `creative`, `agents`, `all`. With `-Link` the target gets directory junctions, so updates made here show up everywhere. Existing folders in the target are never overwritten. Linux/macOS: `scripts/use-skills.sh`.
 
 Tip: link only the categories a project needs. Every installed skill adds its description to Claude's context.
 
@@ -183,6 +187,7 @@ This collection curates skills from across the Claude ecosystem:
 | Anthropic | Official | [anthropics/skills](https://github.com/anthropics/skills) (Apache-2.0) |
 | Vercel | Official | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 | n8n | Official | [n8n-io/skills](https://github.com/n8n-io/skills) (Apache-2.0) |
+| Shopify, Stripe, Firebase, Supabase, Cloudflare, Expo, Google Stitch | Official | See [docs/SOURCING.md](docs/SOURCING.md) |
 | More (20+ repos) | Community | See [docs/SOURCING.md](docs/SOURCING.md) and [sources/manifest.json](sources/manifest.json) |
 
 All skills are attributed to their original source. See [docs/SOURCING.md](docs/SOURCING.md) for full attribution.

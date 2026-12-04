@@ -29,18 +29,24 @@ This repository curates Claude skills from across the ecosystem. We credit all o
 - Skills may be adapted or improved from their original form
 - If you are an original author and want your skill removed, please open an issue
 
-## Imported Skill Sources (2026-12 import)
+## Imported Skill Sources
 
 These skills were copied in by `scripts/import_skills.py` from [sources/manifest.json](../sources/manifest.json). Every imported skill folder has a `SOURCE.md` (upstream path, commit, license) and the upstream `LICENSE.txt`. Changes made on import: em dashes replaced with hyphens, frontmatter `name` normalized, a `-<source>` suffix added when a name was already taken.
 
 | Repository | License | Skills | Categories |
 |-----------|---------|--------|-----------|
+| [nexscope-ai/ecommerce-skills](https://github.com/nexscope-ai/ecommerce-skills) | MIT | 162 | ecommerce |
 | [infrasity-labs/dev-gtm-claude-skills](https://github.com/infrasity-labs/dev-gtm-claude-skills) | MIT | 143 | design, seo, writing |
 | [respira-press/agent-skills-wordpress](https://github.com/respira-press/agent-skills-wordpress) | MIT | 56 | wordpress, wordpress-page-builders |
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | 53 | images, marketing, seo, video |
+| [thatrebeccarae/claude-marketing](https://github.com/thatrebeccarae/claude-marketing) | MIT | 49 | ecommerce, images, marketing, seo, video, web-development |
+| [wshobson/agents](https://github.com/wshobson/agents) | MIT | 40 | ai-agents, ai-automation, design, ecommerce, marketing, research, web-development |
 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | MIT | 36 | ai-agents, branding-design, marketing, research, video |
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | MIT | 29 | seo |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | 26 | ai-coding-workflow, web-development |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | 25 | ai-coding-workflow, productivity |
+| [cloudflare/skills](https://github.com/cloudflare/skills) | Apache-2.0 | 24 | app-platforms |
+| [expo/skills](https://github.com/expo/skills) | MIT | 23 | mobile-apps |
 | [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) | MIT | 20 | ai-agents |
 | [WordPress/agent-skills](https://github.com/WordPress/agent-skills) | GPL-2.0-or-later | 20 | wordpress |
 | [mralaminahamed/wp-dev-skills](https://github.com/mralaminahamed/wp-dev-skills) | MIT | 19 | wordpress |
@@ -50,13 +56,20 @@ These skills were copied in by `scripts/import_skills.py` from [sources/manifest
 | [czlonkowski/n8n-skills](https://github.com/czlonkowski/n8n-skills) | MIT | 15 | ai-automation |
 | [n8n-io/skills](https://github.com/n8n-io/skills) | Apache-2.0 | 15 | ai-automation |
 | [obra/superpowers](https://github.com/obra/superpowers) | MIT | 14 | ai-coding-workflow |
+| [firebase/agent-skills](https://github.com/firebase/agent-skills) | Apache-2.0 | 14 | app-platforms |
+| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Apache-2.0 | 14 | web-development |
 | [crazyswami/wordpress-dev-skills](https://github.com/crazyswami/wordpress-dev-skills) | MIT | 14 | wordpress |
+| [getsentry/skills](https://github.com/getsentry/skills) | Apache-2.0 | 13 | ai-coding-workflow, writing |
 | [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) | MIT | 12 | images, research |
+| [stripe/ai](https://github.com/stripe/ai) | MIT | 11 | ecommerce |
 | [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 | 10 | ai-automation, branding-design, images, web-development |
 | [samber/cc-skills](https://github.com/samber/cc-skills) | MIT | 8 | marketing, research, web-development |
 | [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) | MIT | 8 | web-development, wordpress |
+| [callstackincubator/agent-skills](https://github.com/callstackincubator/agent-skills) | MIT | 7 | mobile-apps |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT | 6 | branding-design, web-development |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | MIT | 6 | web-development |
+| [supabase/agent-skills](https://github.com/supabase/agent-skills) | MIT | 2 | app-platforms |
+| [Shopify/shopify-ai-toolkit](https://github.com/Shopify/shopify-ai-toolkit) | MIT | 2 | ecommerce |
 | [jordanrendric/claude-video-vision](https://github.com/jordanrendric/claude-video-vision) | MIT | 1 | video |
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0 | 1 | web-development |
 | [Automattic/claude-code-wordpress.com](https://github.com/Automattic/claude-code-wordpress.com) | GPL-2.0 | 1 | wordpress |
@@ -71,6 +84,9 @@ GPL-licensed skills (WordPress/agent-skills, Automattic) stay under GPL inside t
 | [199-biotechnologies/claude-deep-research-skill](https://github.com/199-biotechnologies/claude-deep-research-skill) | No license file in repo | Install from the repo directly |
 | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | Plugin marketplace, no repo-wide license | `/plugin` in Claude Code (feature-dev, plugin-dev, hookify, ralph-loop, claude-code-setup) |
 | [Automattic "Build with WordPress"](https://claude.com/marketplace/plugins/build-with-wordpress) | Best used as a plugin (commands + connectors) | Install from the Claude marketplace |
+| [trailofbits/skills](https://github.com/trailofbits/skills) | CC BY-SA 4.0, mostly smart-contract and low-level security | Install from the repo |
+| [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code) | 1000+ mixed skills, heavy overlap with what is here | Browse and cherry-pick |
+| [microsoft/skills](https://github.com/microsoft/skills), [hashicorp/agent-skills](https://github.com/hashicorp/agent-skills) | Azure SDK and Terraform focus (MPL-2.0 for HashiCorp) | Install from the repos if you use those stacks |
 | [wilwaldon/Claude-Code-Video-Toolkit](https://github.com/wilwaldon/Claude-Code-Video-Toolkit) | No SKILL.md files, no license file | Read as a reference |
 
 ### Research sources used to find these

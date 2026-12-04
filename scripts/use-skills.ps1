@@ -19,7 +19,7 @@ param(
     [switch]$User,
     [string[]]$Category = @(),
     [string[]]$Skill = @(),
-    [ValidateSet("", "core", "website", "marketing", "creative", "agents", "all")]
+    [ValidateSet("", "core", "website", "marketing", "ecommerce", "apps", "creative", "agents", "all")]
     [string]$Preset = "",
     [switch]$Link,
     [switch]$List,
@@ -30,9 +30,11 @@ $RepoDir = Split-Path -Parent (Split-Path -Parent $MyInvocation.MyCommand.Path)
 $SkillsDir = Join-Path $RepoDir "skills"
 
 $Presets = @{
-    "core"      = @{ Skill = @("skills-router", "website-build-playbook", "brand-identity-kit", "logo-design", "deep-web-research", "agent-team-orchestration", "digital-marketing-playbook", "video-production-pipeline", "image-asset-pipeline"); Category = @() }
+    "core"      = @{ Skill = @("skills-router", "website-build-playbook", "brand-identity-kit", "logo-design", "deep-web-research", "agent-team-orchestration", "digital-marketing-playbook", "video-production-pipeline", "image-asset-pipeline", "ecommerce-growth-playbook"); Category = @() }
     "website"   = @{ Skill = @("skills-router", "brand-identity-kit", "logo-design", "image-asset-pipeline"); Category = @("wordpress", "web-development", "seo") }
     "marketing" = @{ Skill = @("skills-router", "deep-web-research"); Category = @("marketing", "seo", "writing", "brand-voice") }
+    "ecommerce" = @{ Skill = @("skills-router", "image-asset-pipeline", "digital-marketing-playbook"); Category = @("ecommerce") }
+    "apps"      = @{ Skill = @("skills-router"); Category = @("web-development", "app-platforms", "mobile-apps", "ai-coding-workflow") }
     "creative"  = @{ Skill = @("skills-router"); Category = @("branding-design", "design", "images", "video") }
     "agents"    = @{ Skill = @("skills-router", "deep-web-research"); Category = @("ai-agents", "ai-automation", "ai-coding-workflow", "research") }
     "all"       = @{ Skill = @(); Category = @(Get-ChildItem $SkillsDir -Directory | ForEach-Object Name) }
@@ -46,7 +48,7 @@ $all = Get-ChildItem -Path $SkillsDir -Directory | ForEach-Object {
 
 if ($List) {
     $all | Group-Object Category | Sort-Object Name | ForEach-Object { "{0,-26} {1,4} skills" -f $_.Name, $_.Count }
-    "`nTotal: $($all.Count) skills. Presets: core, website, marketing, creative, agents, all"
+    "`nTotal: $($all.Count) skills. Presets: core, website, marketing, ecommerce, apps, creative, agents, all"
     exit 0
 }
 
