@@ -26,3 +26,17 @@ Or install individual skills:
 ```bash
 cp skills/productivity/task-management/SKILL.md ~/.claude/commands/task-management.md
 ```
+
+<!-- skills-index:start -->
+## Full Skill Index (8)
+
+| Skill | What it does | Source |
+|---|---|---|
+| [daily-planner](daily-planner/SKILL.md) | Plan your day with structured morning routines. Review calendar, prioritize tasks, allocate time blocks, set daily goals, and identify your top priorities. T... | store original |
+| [email-drafting](email-drafting/SKILL.md) | Draft professional emails for various scenarios: responses, cold outreach, follow-ups, announcements, and escalations. Adjust tone, formality level, and leng... | store original |
+| [focus-mode](focus-mode/SKILL.md) | Enter a structured focused work session. Break a task into sub-tasks, set a timebox, minimize distractions, track progress through the session, and conduct a... | store original |
+| [meeting-notes](meeting-notes/SKILL.md) | Process raw meeting notes into structured summaries. Extract action items, key decisions, follow-ups, and open questions. Format into shareable documents wit... | store original |
+| [memory-management](memory-management/SKILL.md) | Manage Claude Code's memory system. Save, update, search, and delete memories organized by type: user preferences, project context, feedback, and reference m... | store original |
+| [task-management](task-management/SKILL.md) | Track tasks using a shared TASKS.md file. Add, complete, prioritize, and organize tasks with deadlines, tags, and status tracking. Generate progress summarie... | store original |
+| [time-tracking](time-tracking/SKILL.md) | Track time spent on tasks and projects. Log work sessions, generate timesheet summaries, analyze productivity patterns, and identify time sinks. Trigger phra... | store original |
+| [weekly-review](weekly-review/SKILL.md) | Run a structured weekly review session. Assess completed work, evaluate goal progress, carry forward incomplete items, set priorities for next week, and cond... | store original |

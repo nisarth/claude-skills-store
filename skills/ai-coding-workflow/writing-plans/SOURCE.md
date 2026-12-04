@@ -1,0 +1,7 @@
+# Source
+
+- Upstream: https://github.com/obra/superpowers/tree/HEAD/skills/writing-plans
+- Commit: 22f0b46
+- License: MIT (see LICENSE.txt)
+- Imported: 2026-12-04 by scripts/import_skills.py
+- Changes: em dashes replaced with hyphens, frontmatter name normalized.

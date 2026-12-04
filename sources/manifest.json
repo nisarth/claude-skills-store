@@ -1,0 +1,734 @@
+{
+ "_comment": "Upstream skill sources imported by scripts/import_skills.py. Order matters: earlier entries keep the plain skill name, later entries get a -<suffix> on name clashes.",
+ "sources": [
+  {
+   "id": "wporg",
+   "repo": "WordPress/agent-skills",
+   "license": "GPL-2.0-or-later",
+   "tier": "official",
+   "category": "wordpress",
+   "base": "skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "automattic",
+   "repo": "Automattic/claude-code-wordpress.com",
+   "license": "GPL-2.0",
+   "tier": "official",
+   "category": "wordpress",
+   "base": "skills",
+   "include": [
+    "site-specification"
+   ]
+  },
+  {
+   "id": "jr",
+   "repo": "jorgerosal/wordpress-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "wordpress",
+   "base": "claude-skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "cs",
+   "repo": "crazyswami/wordpress-dev-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "wordpress",
+   "base": "skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "wpd",
+   "repo": "mralaminahamed/wp-dev-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "wordpress",
+   "base": "skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "jez",
+   "repo": "jezweb/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "wordpress",
+   "base": "plugins/wordpress/skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "ja",
+   "repo": "Jeffallan/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "wordpress",
+   "base": "plugin/skills",
+   "include": [
+    "wordpress-pro",
+    "php-pro"
+   ]
+  },
+  {
+   "id": "elvis",
+   "repo": "elvismdev/claude-wordpress-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "wordpress",
+   "base": "skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "respira",
+   "repo": "respira-press/agent-skills-wordpress",
+   "license": "MIT",
+   "tier": "community",
+   "category": "wordpress-page-builders",
+   "base": "skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "respira",
+   "repo": "respira-press/agent-skills-wordpress",
+   "license": "MIT",
+   "tier": "community",
+   "category": "wordpress",
+   "base": "",
+   "include": [
+    "wordpress-mcp-dev"
+   ]
+  },
+  {
+   "id": "anthropic",
+   "repo": "anthropics/skills",
+   "license": "Apache-2.0",
+   "tier": "official",
+   "category": "web-development",
+   "base": "skills",
+   "include": [
+    "frontend-design",
+    "webapp-testing",
+    "web-artifacts-builder"
+   ]
+  },
+  {
+   "id": "vercel",
+   "repo": "vercel-labs/agent-skills",
+   "license": "MIT",
+   "tier": "official",
+   "category": "web-development",
+   "base": "skills",
+   "include": [
+    "web-design-guidelines",
+    "react-best-practices",
+    "composition-patterns",
+    "react-view-transitions",
+    "vercel-optimize",
+    "deploy-to-vercel"
+   ]
+  },
+  {
+   "id": "impeccable",
+   "repo": "pbakaus/impeccable",
+   "license": "Apache-2.0",
+   "tier": "community",
+   "category": "web-development",
+   "base": ".claude/skills",
+   "include": [
+    "impeccable"
+   ]
+  },
+  {
+   "id": "addy",
+   "repo": "addyosmani/agent-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "web-development",
+   "base": "skills",
+   "include": [
+    "frontend-ui-engineering",
+    "accessibility-engineering",
+    "browser-testing-with-devtools",
+    "performance-optimization",
+    "api-and-interface-design"
+   ]
+  },
+  {
+   "id": "jez",
+   "repo": "jezweb/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "web-development",
+   "base": "plugins/frontend/skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "ja",
+   "repo": "Jeffallan/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "web-development",
+   "base": "plugin/skills",
+   "include": [
+    "nextjs-developer",
+    "react-expert",
+    "playwright-expert",
+    "api-designer",
+    "websocket-engineer",
+    "test-master"
+   ]
+  },
+  {
+   "id": "superpowers",
+   "repo": "obra/superpowers",
+   "license": "MIT",
+   "tier": "community",
+   "category": "ai-coding-workflow",
+   "base": "skills",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    "diagnosing-superpowers"
+   ]
+  },
+  {
+   "id": "addy",
+   "repo": "addyosmani/agent-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "ai-coding-workflow",
+   "base": "skills",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    "frontend-ui-engineering",
+    "accessibility-engineering",
+    "browser-testing-with-devtools",
+    "performance-optimization",
+    "api-and-interface-design"
+   ]
+  },
+  {
+   "id": "n8n",
+   "repo": "n8n-io/skills",
+   "license": "Apache-2.0",
+   "tier": "official",
+   "category": "ai-automation",
+   "base": "skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "czl",
+   "repo": "czlonkowski/n8n-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "ai-automation",
+   "base": "skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "anthropic",
+   "repo": "anthropics/skills",
+   "license": "Apache-2.0",
+   "tier": "official",
+   "category": "ai-automation",
+   "base": "skills",
+   "include": [
+    "mcp-builder",
+    "claude-api"
+   ]
+  },
+  {
+   "id": "agseo",
+   "repo": "AgriciDaniel/claude-seo",
+   "license": "MIT",
+   "tier": "community",
+   "category": "seo",
+   "base": "skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch",
+   "repo": "coreyhaines31/marketingskills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "seo",
+   "base": "skills",
+   "include": [
+    "ai-seo",
+    "programmatic-seo",
+    "schema",
+    "seo-audit",
+    "site-architecture",
+    "link-building",
+    "directory-submissions"
+   ]
+  },
+  {
+   "id": "infra",
+   "repo": "infrasity-labs/dev-gtm-claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "seo",
+   "base": ".claude/skills",
+   "include": [
+    "geo-optimizer",
+    "llms-txt-checker",
+    "keyword-clustering",
+    "orphan-pages-internal-linking-opportunities",
+    "no-outlinks-audit",
+    "landing-page-auditor",
+    "docs-auditor",
+    "sdk-docs-auditor"
+   ]
+  },
+  {
+   "id": "ch",
+   "repo": "coreyhaines31/marketingskills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "marketing",
+   "base": "skills",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    "ai-seo",
+    "programmatic-seo",
+    "schema",
+    "seo-audit",
+    "site-architecture",
+    "link-building",
+    "directory-submissions",
+    "image",
+    "video"
+   ]
+  },
+  {
+   "id": "ar",
+   "repo": "alirezarezvani/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "marketing",
+   "base": "marketing-skill/skills",
+   "include": [
+    "aeo",
+    "business-name-fit",
+    "campaign-analytics",
+    "content-humanizer",
+    "content-production",
+    "local-seo-manager",
+    "marketing-ops",
+    "social-media-analyzer",
+    "social-media-manager",
+    "webinar-marketing",
+    "x-twitter-growth",
+    "youtube-full",
+    "marketing-context",
+    "marketing-strategy-pmm"
+   ]
+  },
+  {
+   "id": "infra",
+   "repo": "infrasity-labs/dev-gtm-claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "writing",
+   "base": ".claude/skills",
+   "include": [
+    "blog*",
+    "ogilvy-copywriting",
+    "stop-slop",
+    "social-media-posts",
+    "reddit-comments",
+    "ux-writing"
+   ]
+  },
+  {
+   "id": "anthropic",
+   "repo": "anthropics/skills",
+   "license": "Apache-2.0",
+   "tier": "official",
+   "category": "branding-design",
+   "base": "skills",
+   "include": [
+    "brand-guidelines",
+    "canvas-design",
+    "theme-factory",
+    "algorithmic-art"
+   ]
+  },
+  {
+   "id": "jez",
+   "repo": "jezweb/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "branding-design",
+   "base": "plugins/design-assets/skills",
+   "include": [
+    "color-palette",
+    "favicon-gen",
+    "icon-set-generator"
+   ]
+  },
+  {
+   "id": "ar",
+   "repo": "alirezarezvani/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "branding-design",
+   "base": "marketing-skill/skills",
+   "include": [
+    "brand-guidelines"
+   ]
+  },
+  {
+   "id": "infra",
+   "repo": "infrasity-labs/dev-gtm-claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "design",
+   "base": "product-designers",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "jez",
+   "repo": "jezweb/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "images",
+   "base": "plugins/design-assets/skills",
+   "include": [
+    "ai-image-generator",
+    "image-processing"
+   ]
+  },
+  {
+   "id": "ch",
+   "repo": "coreyhaines31/marketingskills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "images",
+   "base": "skills",
+   "include": [
+    "image"
+   ]
+  },
+  {
+   "id": "ds",
+   "repo": "digitalsamba/claude-code-video-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "images",
+   "base": ".claude/skills",
+   "include": [
+    "ideogram4",
+    "qwen-edit"
+   ]
+  },
+  {
+   "id": "anthropic",
+   "repo": "anthropics/skills",
+   "license": "Apache-2.0",
+   "tier": "official",
+   "category": "images",
+   "base": "skills",
+   "include": [
+    "slack-gif-creator"
+   ]
+  },
+  {
+   "id": "ds",
+   "repo": "digitalsamba/claude-code-video-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "video",
+   "base": ".claude/skills",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    "ideogram4",
+    "qwen-edit"
+   ]
+  },
+  {
+   "id": "ar",
+   "repo": "alirezarezvani/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "video",
+   "base": "video/skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "ar",
+   "repo": "alirezarezvani/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "video",
+   "base": "marketing-skill/skills",
+   "include": [
+    "cinematic-shot-prompting"
+   ]
+  },
+  {
+   "id": "ar",
+   "repo": "alirezarezvani/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "video",
+   "base": "marketing-skill/video-content-strategist/skills",
+   "include": [
+    "video-content-strategist"
+   ]
+  },
+  {
+   "id": "ch",
+   "repo": "coreyhaines31/marketingskills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "video",
+   "base": "skills",
+   "include": [
+    "video"
+   ]
+  },
+  {
+   "id": "samber",
+   "repo": "samber/cc-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "research",
+   "base": "skills",
+   "include": [
+    "deep-research"
+   ]
+  },
+  {
+   "id": "ar",
+   "repo": "alirezarezvani/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "research",
+   "base": "research",
+   "include": [
+    "deepread"
+   ]
+  },
+  {
+   "id": "ar",
+   "repo": "alirezarezvani/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "research",
+   "base": "research/research/skills",
+   "include": [
+    "research"
+   ]
+  },
+  {
+   "id": "ar",
+   "repo": "alirezarezvani/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "research",
+   "base": "research/dossier/skills",
+   "include": [
+    "dossier"
+   ]
+  },
+  {
+   "id": "ar",
+   "repo": "alirezarezvani/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "research",
+   "base": "research/meta-research/skills",
+   "include": [
+    "meta-research"
+   ]
+  },
+  {
+   "id": "ar",
+   "repo": "alirezarezvani/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "research",
+   "base": "research/pulse/skills",
+   "include": [
+    "pulse"
+   ]
+  },
+  {
+   "id": "ar",
+   "repo": "alirezarezvani/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "research",
+   "base": "research/litreview/skills",
+   "include": [
+    "litreview"
+   ]
+  },
+  {
+   "id": "ar",
+   "repo": "alirezarezvani/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "research",
+   "base": "research-ops/skills",
+   "include": [
+    "market-research",
+    "product-research",
+    "interview-mapper"
+   ]
+  },
+  {
+   "id": "ctx",
+   "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+   "license": "MIT",
+   "tier": "community",
+   "category": "ai-agents",
+   "base": "skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "ar",
+   "repo": "alirezarezvani/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "ai-agents",
+   "base": "agent-launcher/skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "samber",
+   "repo": "samber/cc-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "web-development",
+   "base": "skills",
+   "include": [
+    "site-launch-checklist",
+    "frontend-design-deslop"
+   ]
+  },
+  {
+   "id": "samber",
+   "repo": "samber/cc-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "marketing",
+   "base": "skills",
+   "include": [
+    "copywriting-cta",
+    "copywriting-hooks",
+    "press-release-writer",
+    "linkedin-ghostwriting",
+    "technical-article-writer"
+   ]
+  },
+  {
+   "id": "uupm",
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "license": "MIT",
+   "tier": "community",
+   "base": ".claude/skills",
+   "category": "web-development",
+   "include": [
+    "ui-ux-pro-max",
+    "ui-styling",
+    "design-system"
+   ]
+  },
+  {
+   "id": "uupm",
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "license": "MIT",
+   "tier": "community",
+   "base": ".claude/skills",
+   "category": "branding-design",
+   "include": [
+    "banner-design",
+    "brand",
+    "design"
+   ]
+  },
+  {
+   "id": "baoyu",
+   "repo": "JimLiu/baoyu-skills",
+   "license": "MIT",
+   "tier": "community",
+   "base": "skills",
+   "category": "images",
+   "include": [
+    "baoyu-article-illustrator",
+    "baoyu-compress-image",
+    "baoyu-cover-image",
+    "baoyu-image-gen",
+    "baoyu-infographic",
+    "baoyu-diagram",
+    "baoyu-comic",
+    "baoyu-xhs-images"
+   ]
+  },
+  {
+   "id": "baoyu",
+   "repo": "JimLiu/baoyu-skills",
+   "license": "MIT",
+   "tier": "community",
+   "base": "skills",
+   "category": "research",
+   "include": [
+    "baoyu-url-to-markdown",
+    "baoyu-youtube-transcript",
+    "baoyu-podcast-summary",
+    "baoyu-translate"
+   ]
+  },
+  {
+   "id": "vv",
+   "repo": "jordanrendric/claude-video-vision",
+   "license": "MIT",
+   "tier": "community",
+   "category": "video",
+   "base": "skills",
+   "include": [
+    "*"
+   ]
+  }
+ ]
+}

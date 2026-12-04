@@ -28,3 +28,19 @@ Or install individual skills:
 ```bash
 cp skills/human-resources/comp-analysis/SKILL.md ~/.claude/commands/comp-analysis.md
 ```
+
+<!-- skills-index:start -->
+## Full Skill Index (10)
+
+| Skill | What it does | Source |
+|---|---|---|
+| [comp-analysis](comp-analysis/SKILL.md) | Analyze compensation -- benchmarking, band placement, and equity modeling. Trigger with "what should we pay a [role]", "is this offer competitive", "model th... | store original |
+| [draft-offer](draft-offer/SKILL.md) | Draft an offer letter with comp details and terms. Use when a candidate is ready for an offer, assembling a total comp package (base, equity, signing bonus),... | store original |
+| [interview-prep](interview-prep/SKILL.md) | Create structured interview plans with competency-based questions and scorecards. Trigger with "interview plan for", "interview questions for", "how should w... | store original |
+| [job-description](job-description/SKILL.md) | Write job descriptions with role summary, responsibilities, requirements, benefits, and inclusive language. Trigger with "write a JD for", "job description f... | store original |
+| [onboarding](onboarding/SKILL.md) | Generate an onboarding checklist and first-week plan for a new hire. Use when someone has a start date coming up, building the pre-start task list (accounts,... | store original |
+| [org-planning](org-planning/SKILL.md) | Headcount planning, org design, and team structure optimization. Trigger with "org planning", "headcount plan", "team structure", "reorg", "who should we hir... | store original |
+| [people-report](people-report/SKILL.md) | Generate headcount, attrition, diversity, or org health reports. Use when pulling a headcount snapshot for leadership, analyzing turnover trends by team, pre... | store original |
+| [performance-review](performance-review/SKILL.md) | Structure a performance review with self-assessment, manager template, and calibration prep. Use when review season kicks off and you need a self-assessment ... | store original |
+| [policy-lookup](policy-lookup/SKILL.md) | Find and explain company policies in plain language. Trigger with "what's our PTO policy", "can I work remotely from another country", "how do expenses work"... | store original |
+| [recruiting-pipeline](recruiting-pipeline/SKILL.md) | Track and manage recruiting pipeline stages. Trigger with "recruiting update", "candidate pipeline", "how many candidates", "hiring status", or when the user... | store original |

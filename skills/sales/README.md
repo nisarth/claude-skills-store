@@ -29,3 +29,20 @@ Or install individual skills:
 ```bash
 cp skills/sales/account-research/SKILL.md ~/.claude/commands/account-research.md
 ```
+
+<!-- skills-index:start -->
+## Full Skill Index (11)
+
+| Skill | What it does | Source |
+|---|---|---|
+| [account-research](account-research/SKILL.md) | Research companies and contacts for actionable sales intelligence. Uses web search, CRM data, LinkedIn signals, and recent news. Trigger phrases: "research t... | store original |
+| [call-prep](call-prep/SKILL.md) | Prepare for sales calls with account context, attendee research, suggested agenda, discovery questions, and talking points. Trigger phrases: "prep me for my ... | store original |
+| [call-summary](call-summary/SKILL.md) | Process call notes or transcripts -- extract action items, draft follow-up email, and generate an internal summary. Trigger phrases: "summarize this call", "... | store original |
+| [competitive-intelligence](competitive-intelligence/SKILL.md) | Research competitors, build battlecards with comparison matrices, objection responses, and win/loss patterns. Trigger phrases: "competitive intel", "build a ... | store original |
+| [create-an-asset](create-an-asset/SKILL.md) | Generate tailored sales assets -- one-pagers, landing pages, pitch decks, case study summaries, and workflow demos for specific prospects. Trigger phrases: "... | store original |
+| [daily-briefing](daily-briefing/SKILL.md) | Generate a morning sales briefing with today's meetings, priority deals, tasks due, pipeline alerts, and key account updates. Trigger phrases: "morning brief... | store original |
+| [draft-outreach](draft-outreach/SKILL.md) | Research prospects then draft personalized cold outreach -- email, LinkedIn messages, and phone scripts. Trigger phrases: "draft outreach to", "write a cold ... | store original |
+| [forecast](forecast/SKILL.md) | Generate sales forecasts with weighted pipeline, best/likely/worst scenarios, commit vs. upside breakdown, and gap-to-quota analysis. Trigger phrases: "sales... | store original |
+| [objection-handling](objection-handling/SKILL.md) | Build objection handling playbooks with common objections, response frameworks, supporting evidence, and competitive positioning. Trigger phrases: "objection... | store original |
+| [pipeline-review](pipeline-review/SKILL.md) | Analyze pipeline health -- prioritize deals, flag risks, identify stale opportunities, and generate a weekly action plan. Trigger phrases: "pipeline review",... | store original |
+| [proposal-generator](proposal-generator/SKILL.md) | Generate sales proposals with executive summary, solution overview, pricing, implementation timeline, and ROI analysis. Trigger phrases: "generate a proposal... | store original |

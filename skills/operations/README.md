@@ -29,3 +29,20 @@ Or install individual skills:
 ```bash
 cp skills/operations/runbook/SKILL.md ~/.claude/commands/runbook.md
 ```
+
+<!-- skills-index:start -->
+## Full Skill Index (11)
+
+| Skill | What it does | Source |
+|---|---|---|
+| [capacity-plan](capacity-plan/SKILL.md) | Plan resource capacity -- workload analysis, utilization forecasting, and hiring decisions. Use when heading into quarterly planning, the team feels overallo... | store original |
+| [change-request](change-request/SKILL.md) | Create a change management request with impact analysis, rollback plan, and CAB review preparation. Use when proposing a system or process change needing app... | store original |
+| [compliance-tracking](compliance-tracking/SKILL.md) | Track compliance requirements and audit readiness across SOC 2, ISO 27001, GDPR, and other regulatory frameworks. Use when preparing for an audit, tracking c... | store original |
+| [incident-postmortem](incident-postmortem/SKILL.md) | Write blameless postmortem reports covering timeline reconstruction, root cause analysis, contributing factors, and action items. Use after a production inci... | store original |
+| [process-doc](process-doc/SKILL.md) | Document business processes -- flowcharts, RACI matrices, SOPs, and exception handling. Use when formalizing a process that lives in someone's head, building... | store original |
+| [process-optimization](process-optimization/SKILL.md) | Analyze and improve business processes by identifying bottlenecks, eliminating waste, and measuring improvements. Use when a process is slow, has too many st... | store original |
+| [risk-assessment](risk-assessment/SKILL.md) | Identify, assess, and plan mitigations for operational risks using a risk register with likelihood and impact scoring. Use when evaluating risks for a projec... | store original |
+| [runbook](runbook/SKILL.md) | Create operational runbooks with step-by-step procedures, troubleshooting decision trees, and rollback instructions. Use when documenting a task that on-call... | store original |
+| [sla-monitoring](sla-monitoring/SKILL.md) | Monitor SLA compliance across services -- uptime, response time, resolution time, and breach alerting. Use when tracking service level performance, preparing... | store original |
+| [status-report](status-report/SKILL.md) | Generate status reports with KPIs, green/yellow/red health indicators, risks, and action items. Use when writing a weekly or monthly update for leadership, s... | store original |
+| [vendor-review](vendor-review/SKILL.md) | Evaluate a vendor with cost analysis, risk assessment, TCO breakdown, negotiation points, and recommendation. Use when reviewing a new vendor proposal, decid... | store original |

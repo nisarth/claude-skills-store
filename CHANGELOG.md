@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.0.0] - 2026-12-04
+
+### Added
+- 565 imported skills from 26 upstream repositories (see docs/SOURCING.md), each with SOURCE.md and LICENSE.txt
+- 10 new categories: wordpress, wordpress-page-builders, web-development, ai-agents, ai-automation, ai-coding-workflow, research, branding-design, images, video
+- 9 original playbook skills: skills-router, website-build-playbook, brand-identity-kit, logo-design, digital-marketing-playbook, deep-web-research, agent-team-orchestration, video-production-pipeline, image-asset-pipeline
+- scripts/use-skills.ps1 and scripts/use-skills.sh: copy or link skills into any other project folder or the user profile
+- scripts/import_skills.py and sources/manifest.json: repeatable upstream imports
+- scripts/build_index.py: rebuilds skills-catalog.json, category indexes and the router index
+
+### Changed
+- scripts/validate.py understands multi-line YAML descriptions
+- README: new categories, playbooks, sharing and update instructions
+
 ## [1.0.0] - 2026-04-13
 
 ### Added

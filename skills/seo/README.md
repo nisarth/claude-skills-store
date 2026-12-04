@@ -24,3 +24,59 @@ Or install individual skills:
 ```bash
 cp skills/seo/seo-audit/SKILL.md ~/.claude/commands/seo-audit.md
 ```
+
+<!-- skills-index:start -->
+## Full Skill Index (50)
+
+| Skill | What it does | Source |
+|---|---|---|
+| [ai-seo](ai-seo/SKILL.md) | When the user wants to get cited and recommended in AI answers (ChatGPT, Perplexity, AI Overviews), or asks why AI cites a competitor, which content gets cit... | coreyhaines31/marketingskills |
+| [directory-submissions](directory-submissions/SKILL.md) | When the user wants to list a product in startup, SaaS, AI, MCP, and review directories, or asks which directories are worth it or whether listings are worki... | coreyhaines31/marketingskills |
+| [docs-auditor](docs-auditor/SKILL.md) | Audits any developer documentation site across 33 checks in 7 categories and produces a scored report (out of 100) with Pass / Warn / Fail status per check. ... | infrasity-labs/dev-gtm-claude-skills |
+| [geo-optimizer](geo-optimizer/SKILL.md) | Optimize existing blog posts and web content for GEO (Generative Engine Optimization) - AI search visibility on ChatGPT, Perplexity, Claude, and Google AI Ov... | infrasity-labs/dev-gtm-claude-skills |
+| [keyword-clustering](keyword-clustering/SKILL.md) | Cluster a list of keywords into topical groups with search intent labels, validated search volume, KD, and CPC data. Use this skill whenever a user provides ... | infrasity-labs/dev-gtm-claude-skills |
+| [landing-page-auditor](landing-page-auditor/SKILL.md) | Audits any landing or service page across 48 checks in 10 categories for LLM/AI discoverability, GEO readiness, content clarity, schema markup, internal link... | infrasity-labs/dev-gtm-claude-skills |
+| [link-building](link-building/SKILL.md) | Plan link building campaigns with prospect identification, outreach templates, anchor text strategy, and progress tracking. Use when building backlinks for a... | store original |
+| [link-building-ch](link-building-ch/SKILL.md) | When the user wants backlinks and mentions that lift rankings and AI citations, or asks how to get sites to link, whether a link tactic is safe, or where to ... | coreyhaines31/marketingskills |
+| [llms-txt-checker](llms-txt-checker/SKILL.md) | Audits any domain's AI-readiness by using curl to directly probe robots.txt, llms.txt, and llms-full.txt, then scores each file against a structured checklis... | infrasity-labs/dev-gtm-claude-skills |
+| [no-outlinks-audit](no-outlinks-audit/SKILL.md) | Runs a full dead-end page audit for any website. Discovers all blog/content pages, detects which ones have zero outgoing links to any URL on the same domain,... | infrasity-labs/dev-gtm-claude-skills |
+| [orphan-pages-internal-linking-opportunities](orphan-pages-internal-linking-opportunities/SKILL.md) | Audit any domain for orphan blog pages, map internal links across all blog posts, generate keyword-backed interlinking briefs via DataForSEO, and produce a s... | infrasity-labs/dev-gtm-claude-skills |
+| [programmatic-seo](programmatic-seo/SKILL.md) | When the user wants SEO pages at scale from templates and data, or asks whether a page set will rank or look thin: location, integration, comparison, directo... | coreyhaines31/marketingskills |
+| [schema](schema/SKILL.md) | When the user wants to add, fix, or validate schema markup (JSON-LD), or asks which type fits a page or whether some markup is allowed: product, review, reci... | coreyhaines31/marketingskills |
+| [sdk-docs-auditor](sdk-docs-auditor/SKILL.md) | Audits any SDK documentation site and produces a fully scored, downloadable HTML report. Use this skill whenever a user provides a documentation URL and asks... | infrasity-labs/dev-gtm-claude-skills |
+| [seo](seo/SKILL.md) | Comprehensive SEO analysis for any website or business type. Full site audits, single-page analysis, technical SEO (crawlability, indexability, Core Web Vita... | AgriciDaniel/claude-seo |
+| [seo-agentic](seo-agentic/SKILL.md) | Audit and fix agent readiness: the Lighthouse Agentic Browsing fraction, accessibility tree for agents, robots.txt and Content-Signal for AI agents, WAF trea... | AgriciDaniel/claude-seo |
+| [seo-audit](seo-audit/SKILL.md) | Run a comprehensive SEO audit covering crawl issues, on-page optimization, PageSpeed performance, technical SEO health, and content gaps. Use when assessing ... | store original |
+| [seo-audit-agseo](seo-audit-agseo/SKILL.md) | Run a full-site SEO audit and return a scored, prioritized report. Use only for site-wide checks; use seo-page for one URL or seo-technical for a technical-o... | AgriciDaniel/claude-seo |
+| [seo-audit-ch](seo-audit-ch/SKILL.md) | When the user wants to audit or diagnose SEO, or asks why traffic dropped, a page won't rank, or whether a setup like canonicals, hreflang, or redirects is r... | coreyhaines31/marketingskills |
+| [seo-backlinks](seo-backlinks/SKILL.md) | Analyze a site's backlink profile, anchors, toxic signals, competitors, gaps, and disavow candidates. Use only when links or referring domains are the reques... | AgriciDaniel/claude-seo |
+| [seo-bing](seo-bing/SKILL.md) | Bing Webmaster Tools + IndexNow extension. Microsoft Copilot citations are fed by the Bing index; this skill makes Bing visibility, link data, and IndexNow U... | AgriciDaniel/claude-seo |
+| [seo-cluster](seo-cluster/SKILL.md) | Cluster keywords by SERP overlap and design hub-and-spoke content architecture with internal links. Use for planning; `/seo cluster execute` then writes the ... | AgriciDaniel/claude-seo |
+| [seo-competitor-pages](seo-competitor-pages/SKILL.md) | Generate SEO-optimized competitor comparison and alternatives pages. Covers "X vs Y" layouts, "alternatives to X" pages, feature matrices, schema markup, and... | AgriciDaniel/claude-seo |
+| [seo-content](seo-content/SKILL.md) | Evaluate page content for usefulness, E-E-A-T, readability, thinness, and AI citation readiness, plus last-mile draft cleanup (AI-typical phrasing and invisi... | AgriciDaniel/claude-seo |
+| [seo-content-brief](seo-content-brief/SKILL.md) | Build an SEO content brief for a target keyword by analyzing the top 10 SERP results, headings, entities, People Also Ask questions, and competitor word coun... | store original |
+| [seo-content-brief-agseo](seo-content-brief-agseo/SKILL.md) | Generate competitive SEO content briefs with per-section word counts, competitor scoring, keyword placement guidance, and page-type templates. Supports both ... | AgriciDaniel/claude-seo |
+| [seo-dataforseo](seo-dataforseo/SKILL.md) | Live SEO data via DataForSEO MCP server: SERP analysis, keyword research (volume, difficulty, intent, trends), backlink profiles, on-page analysis, competito... | AgriciDaniel/claude-seo |
+| [seo-drift](seo-drift/SKILL.md) | SEO drift monitoring: capture baselines of SEO-critical elements, detect changes, and track regressions over time. Git for SEO: baseline, diff, and track cha... | AgriciDaniel/claude-seo |
+| [seo-ecommerce](seo-ecommerce/SKILL.md) | Analyze ecommerce SEO across product pages, product schema, Shopping visibility, marketplace signals, and keyword gaps. Use only for stores, catalogs, or pro... | AgriciDaniel/claude-seo |
+| [seo-flow](seo-flow/SKILL.md) | FLOW framework integration: evidence-led SEO using the Find → Leverage → Optimize → Win loop. Surfaces stage-specific AI prompts from the FLOW knowledge base... | AgriciDaniel/claude-seo |
+| [seo-geo](seo-geo/SKILL.md) | Audit and improve content for AI Overviews and answer engines, including citability, entity clarity, crawler access, brand signals, and passage structure. Us... | AgriciDaniel/claude-seo |
+| [seo-google](seo-google/SKILL.md) | Google SEO APIs: Search Console (Search Analytics, URL Inspection, Sitemaps), PageSpeed Insights v5, CrUX field data with 25-week history, Indexing API v3, a... | AgriciDaniel/claude-seo |
+| [seo-hreflang](seo-hreflang/SKILL.md) | Hreflang and international SEO audit, validation, and generation. Detects common mistakes, validates language/region codes, and generates correct hreflang im... | AgriciDaniel/claude-seo |
+| [seo-image-gen](seo-image-gen/SKILL.md) | AI image generation for SEO assets: OG/social preview images, blog hero images, schema images, product photography, infographics. Powered by Gemini via nanob... | AgriciDaniel/claude-seo |
+| [seo-images](seo-images/SKILL.md) | Image optimization analysis for SEO and performance. Checks alt text, file sizes, formats, responsive images, lazy loading, CLS prevention, image SERP rankin... | AgriciDaniel/claude-seo |
+| [seo-keywords](seo-keywords/SKILL.md) | Build a keyword plan with research ideas, competitor gap analysis, intent clustering, and URL mapping. Use when starting keyword research for a new site or s... | store original |
+| [seo-local](seo-local/SKILL.md) | Audit local SEO, including Google Business Profile, NAP consistency, citations, reviews, local schema, location pages, and multi-location structure. Use when... | AgriciDaniel/claude-seo |
+| [seo-maps](seo-maps/SKILL.md) | Maps intelligence for local SEO: geo-grid rank tracking, GBP profile auditing via API, review intelligence across Google/Tripadvisor/Trustpilot, cross-platfo... | AgriciDaniel/claude-seo |
+| [seo-page](seo-page/SKILL.md) | Analyze one supplied URL across on-page, content, technical metadata, schema, images, and performance. Use only for a single-page review. | AgriciDaniel/claude-seo |
+| [seo-plan](seo-plan/SKILL.md) | Strategic SEO planning for new or existing websites. Industry-specific templates, competitive analysis, content strategy, and implementation roadmap. Use whe... | AgriciDaniel/claude-seo |
+| [seo-posthog](seo-posthog/SKILL.md) | PostHog MCP extension. PostHog analytics as a GA4 alternative or complement. Organic traffic, landing pages, device / country breakdowns, referrers, via the ... | AgriciDaniel/claude-seo |
+| [seo-programmatic](seo-programmatic/SKILL.md) | Programmatic SEO planning and analysis for pages generated at scale from data sources. Covers template engines, URL patterns, internal linking automation, th... | AgriciDaniel/claude-seo |
+| [seo-report](seo-report/SKILL.md) | Generate SEO performance reports covering rankings, organic traffic, conversions, and actionable recommendations. Use when preparing weekly or monthly SEO up... | store original |
+| [seo-schema](seo-schema/SKILL.md) | Detect, validate, or generate Schema.org JSON-LD for a supplied page or entity. Use only when structured data or rich-result markup is requested. | AgriciDaniel/claude-seo |
+| [seo-shopify](seo-shopify/SKILL.md) | Uncapped, sitemap-complete crawl of a Shopify storefront using the merchant's Crawler Access signature from a project-local .shopify-env, feeding the standar... | AgriciDaniel/claude-seo |
+| [seo-sitemap](seo-sitemap/SKILL.md) | Analyze existing XML sitemaps or generate new ones with industry templates. Validates format, URLs, and structure. Use when user says "sitemap", "generate si... | AgriciDaniel/claude-seo |
+| [seo-sxo](seo-sxo/SKILL.md) | Diagnose search-experience and intent mismatches using SERP page types, user stories, and persona scoring. Use when ranking problems appear intent- or layout... | AgriciDaniel/claude-seo |
+| [seo-technical](seo-technical/SKILL.md) | Audit technical SEO across crawlability, indexability, security, URLs, mobile, Core Web Vitals, rendering, structured data, and IndexNow. Use when the user a... | AgriciDaniel/claude-seo |
+| [site-architecture](site-architecture/SKILL.md) | When the user wants to plan or restructure a website, or asks which pages they need or where something belongs: hierarchy, navigation, URL structure, interna... | coreyhaines31/marketingskills |
+| [technical-seo](technical-seo/SKILL.md) | Run a technical SEO audit covering site speed, crawlability, indexation, structured data, and Core Web Vitals. Use when diagnosing crawl issues, preparing fo... | store original |

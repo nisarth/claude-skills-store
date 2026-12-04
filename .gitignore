@@ -29,3 +29,6 @@ build/
 
 # Local testing
 .claude/
+
+# Local clones of upstream skill repos (re-create with: python scripts/import_skills.py --clone)
+.sources/

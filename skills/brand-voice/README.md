@@ -21,3 +21,12 @@ Or install individual skills:
 ```bash
 cp skills/brand-voice/discover-brand/SKILL.md ~/.claude/commands/discover-brand.md
 ```
+
+<!-- skills-index:start -->
+## Full Skill Index (3)
+
+| Skill | What it does | Source |
+|---|---|---|
+| [discover-brand](discover-brand/SKILL.md) | Search connected platforms for brand materials and produce a discovery report. Use when onboarding a new brand, auditing existing brand assets, gathering sou... | store original |
+| [enforce-voice](enforce-voice/SKILL.md) | Apply brand guidelines to content creation by checking tone, terminology, messaging pillars, and flagging deviations. Use when reviewing a draft for brand co... | store original |
+| [generate-guidelines](generate-guidelines/SKILL.md) | Generate brand voice guidelines from documents, transcripts, discovery reports, or any combination of source materials. Produce tone attributes, vocabulary r... | store original |

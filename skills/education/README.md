@@ -23,3 +23,14 @@ Or install individual skills:
 ```bash
 cp skills/education/lesson-planning/SKILL.md ~/.claude/commands/lesson-planning.md
 ```
+
+<!-- skills-index:start -->
+## Full Skill Index (5)
+
+| Skill | What it does | Source |
+|---|---|---|
+| [curriculum-design](curriculum-design/SKILL.md) | Design curricula with scope and sequence, learning progressions, standards alignment, and assessment strategy. Trigger with "design a curriculum for", "creat... | store original |
+| [lesson-planning](lesson-planning/SKILL.md) | Create detailed lesson plans with learning objectives, activities, assessments, materials, and differentiation strategies. Trigger with "create a lesson plan... | store original |
+| [quiz-generator](quiz-generator/SKILL.md) | Generate quizzes and assessments with multiple choice, short answer, true/false, and matching questions, including rubrics, difficulty levels, and answer key... | store original |
+| [study-guide](study-guide/SKILL.md) | Create study guides with key concepts, summaries, practice questions, memory aids, and review schedules. Trigger with "create a study guide", "help me study ... | store original |
+| [tutoring](tutoring/SKILL.md) | Interactive tutoring that explains concepts, provides examples, checks understanding, and adapts to the learner's level using Socratic questioning. Trigger w... | store original |

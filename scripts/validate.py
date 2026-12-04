@@ -19,14 +19,22 @@ def parse_frontmatter(content: str) -> dict | None:
         return None
 
     frontmatter = {}
+    last_key = None
     for line in match.group(1).strip().split("\n"):
+        if line[:1] in (" ", "\t") and last_key:
+            # Continuation line of a multi-line (block or folded) YAML value.
+            frontmatter[last_key] = (frontmatter[last_key] + " " + line.strip()).strip()
+            continue
         if ":" in line:
             key, _, value = line.partition(":")
             key = key.strip()
             value = value.strip().strip("'\"")
-            if key and value:
+            if value in ("|", ">", "|-", ">-"):
+                value = ""
+            if key:
                 frontmatter[key] = value
-    return frontmatter
+                last_key = key
+    return {k: v for k, v in frontmatter.items() if v}
 
 
 def validate_skill(skill_path: Path, category: str, skill_name: str):

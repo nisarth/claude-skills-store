@@ -1,0 +1,53 @@
+---
+name: skills-router
+description: >-
+  Find and load the best skills from this Claude Skills Store for any task. Searches the
+  full skill index (700+ skills across WordPress, web dev, AI agents, automation, research,
+  SEO, marketing, branding, design, images, video and more) and proposes a skill chain.
+  Use when the user says "which skill should I use", "find a skill for", "what skills do
+  you have for", "use the best skills for this", or at the start of a large multi-step task.
+version: 1.0.0
+license: MIT
+author: claude-skills-store
+tags: [devtools, routing, skills, discovery]
+---
+
+# Skills Router
+
+Pick the right specialist skills before starting work, so every step uses the best instructions available.
+
+## Process
+
+### Step 1: Classify the task
+Name the domain(s) and the deliverable. Big tasks usually span several domains (for example a website = branding + web dev + SEO + images).
+
+### Step 2: Start from a playbook when one fits
+| Task | Start with |
+|---|---|
+| Website or WordPress site | `website-build-playbook` (then `wordpress-router` for WP code) |
+| Brand, logo, style guide | `brand-identity-kit`, `logo-design` |
+| Marketing, growth, leads | `digital-marketing-playbook` |
+| Research, comparisons, finding tools | `deep-web-research` |
+| Work that benefits from parallel agents | `agent-team-orchestration` |
+| Video | `video-production-pipeline` |
+| Images and graphics | `image-asset-pipeline` |
+| n8n or workflow automation | `using-n8n-skills-official`, `n8n-workflow-patterns` |
+| Coding discipline (plans, TDD, debugging) | `using-superpowers`, `writing-plans`, `systematic-debugging` |
+
+### Step 3: Search the index
+`REFERENCE.md` next to this file lists every skill as `category/name: description`. Search it with keywords from the task (for example grep for `woocommerce`, `schema`, `remotion`). If this store is cloned locally, `skills-catalog.json` at the repo root has the same data plus source and license.
+
+### Step 4: Propose a chain
+Return 3 to 8 skills in order of use, one line each on why. When two skills overlap (names ending in a source suffix such as `-jr`, `-cs`, `-ch` are alternates), prefer the one marked official, then the more specific one.
+
+### Step 5: Load and follow
+Load each skill when its step starts, not all at once, to keep context lean.
+
+## Output Format
+```
+Task: <one line>
+Chain:
+1. <skill> - <why>
+2. ...
+Missing: <any gap no skill covers, and how you will handle it>
+```

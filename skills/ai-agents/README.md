@@ -1,0 +1,36 @@
+# Ai Agents Skills
+
+Agent orchestration, context engineering, multi-agent patterns, memory, evaluation
+
+27 skills.
+
+<!-- skills-index:start -->
+| Skill | What it does | Source |
+|---|---|---|
+| [advanced-evaluation](advanced-evaluation/SKILL.md) | This skill should be used for advanced LLM evaluation: LLM-as-judge systems, direct scoring, pairwise comparison, rubric calibration, evaluator bias mitigati... | muratcankoylan/Agent-Skills-for-Context-Engineering |
+| [agent-launcher-orchestrator](agent-launcher-orchestrator/SKILL.md) | Use when someone wants to build, launch, grade or schedule a Claude Managed Agent in their own Anthropic account ('build me an agent', 'run this nightly'). R... | alirezarezvani/claude-skills |
+| [agent-team-orchestration](agent-team-orchestration/SKILL.md) | Plan and run work with AI agents and subagents for maximum output and quality: decide what to parallelize, write self-contained briefs, pick models and tools... | store original |
+| [bdi-mental-states](bdi-mental-states/SKILL.md) | This skill should be used when modeling agent mental states with BDI concepts: beliefs, desires, intentions, RDF-to-belief transformations, rational agency t... | muratcankoylan/Agent-Skills-for-Context-Engineering |
+| [compaction-control-profiling](compaction-control-profiling/SKILL.md) | This skill should be used when deciding, for a specific model and workload, whether the harness or the model should control compaction, and when qualifying o... | muratcankoylan/Agent-Skills-for-Context-Engineering |
+| [context-compression](context-compression/SKILL.md) | This skill should be used when long-running agent sessions need context compression, structured summarization, compaction, token-per-task optimization, or du... | muratcankoylan/Agent-Skills-for-Context-Engineering |
+| [context-degradation](context-degradation/SKILL.md) | This skill should be used for diagnosing and mitigating context degradation: lost-in-middle failures, context poisoning, context clash, context confusion, at... | muratcankoylan/Agent-Skills-for-Context-Engineering |
+| [context-fundamentals](context-fundamentals/SKILL.md) | This skill should be used to explain or reason about the foundational concepts of context engineering: what context is, the anatomy of a context window, how ... | muratcankoylan/Agent-Skills-for-Context-Engineering |
+| [context-optimization](context-optimization/SKILL.md) | This skill should be used for improving context efficiency: context budgeting, observation masking, prefix or KV-cache strategy, partitioning, token-cost red... | muratcankoylan/Agent-Skills-for-Context-Engineering |
+| [evaluation](evaluation/SKILL.md) | This skill should be used when building agent evaluation systems: deterministic checks, regression suites, multi-dimensional rubrics, quality gates, producti... | muratcankoylan/Agent-Skills-for-Context-Engineering |
+| [filesystem-context](filesystem-context/SKILL.md) | This skill should be used when agent work needs file-backed context: durable scratchpads, tool-output offloading, just-in-time discovery, cross-agent handoff... | muratcankoylan/Agent-Skills-for-Context-Engineering |
+| [grade-iterate](grade-iterate/SKILL.md) | Use when a launched managed agent needs grading against a rubric and improving ('grade my agent', 'is it good enough'). Builds the outcome with outcome_build... | alirezarezvani/claude-skills |
+| [harness-engineering](harness-engineering/SKILL.md) | This skill should be used when designing autonomous agent harnesses: research loops, evaluation scaffolds, locked and editable surfaces, durable logs, novelt... | muratcankoylan/Agent-Skills-for-Context-Engineering |
+| [hosted-agents](hosted-agents/SKILL.md) | This skill should be used when designing hosted or background agent infrastructure: sandboxed execution, remote coding environments, warm pools, session pers... | muratcankoylan/Agent-Skills-for-Context-Engineering |
+| [instruction-surface-security](instruction-surface-security/SKILL.md) | Hardens agent runtimes against persistent prompt injection or unauthorized changes to instructions and permissions. Use to audit what agents auto-load, desig... | muratcankoylan/Agent-Skills-for-Context-Engineering |
+| [interview](interview/SKILL.md) | Use when someone has an agent idea to scope before launch ('help me scope an agent'). Interviews them about the one job and writes a build sheet with build_s... | alirezarezvani/claude-skills |
+| [latent-briefing](latent-briefing/SKILL.md) | This skill should be used when the user asks to \"share memory between agents\", \"KV cache compaction for multi-agent\", \"orchestrator worker context\", \"... | muratcankoylan/Agent-Skills-for-Context-Engineering |
+| [long-horizon-prompting](long-horizon-prompting/SKILL.md) | This skill should be used when writing, enhancing, or evaluating the launch prompt for a long-running autonomous agent or a parallel multi-agent orchestratio... | muratcankoylan/Agent-Skills-for-Context-Engineering |
+| [memory-systems](memory-systems/SKILL.md) | This skill should be used for persistent semantic memory in agent systems: cross-session knowledge retention, entity tracking, temporal validity, graph or ve... | muratcankoylan/Agent-Skills-for-Context-Engineering |
+| [multi-agent-patterns](multi-agent-patterns/SKILL.md) | This skill should be used when designing multi-agent systems that need context isolation, supervisor or swarm coordination, explicit handoffs, parallel execu... | muratcankoylan/Agent-Skills-for-Context-Engineering |
+| [project-development](project-development/SKILL.md) | This skill should be used for project-level decisions about LLM-powered systems: whether an LLM is the right primitive for the task at hand, the shape of a m... | muratcankoylan/Agent-Skills-for-Context-Engineering |
+| [run-without-you](run-without-you/SKILL.md) | Use when a graded managed agent should run on a schedule, on an event trigger or on demand ('run it every morning'). Validates cron with cron_validator.py an... | alirezarezvani/claude-skills |
+| [self-improvement-loops](self-improvement-loops/SKILL.md) | This skill should be used when the harness, scaffold, workflow, or optimizer itself is the optimization target: recursive self-improvement (RSI) loops, meta-... | muratcankoylan/Agent-Skills-for-Context-Engineering |
+| [self-managed-context](self-managed-context/SKILL.md) | This skill should be used when a model gets read-write control over its own live context window instead of a harness-scheduled compaction policy: the context... | muratcankoylan/Agent-Skills-for-Context-Engineering |
+| [stage-launch](stage-launch/SKILL.md) | Use when a managed-agent build sheet is ready to launch ('launch it', 'deploy the agent'). Generates and validates API payloads with payload_generator.py and... | alirezarezvani/claude-skills |
+| [tool-design](tool-design/SKILL.md) | This skill should be used for the tool-interface layer of an agent system specifically: writing tool descriptions agents can route on, designing tool schemas... | muratcankoylan/Agent-Skills-for-Context-Engineering |
+| [wrap-up](wrap-up/SKILL.md) | Use when closing out a launched managed agent ('wrap up', 'what do I own now'). Inventories primitives with primitives_inventory.py, regenerates the overview... | alirezarezvani/claude-skills |

@@ -28,3 +28,19 @@ Or install individual skills:
 ```bash
 cp skills/legal/review-contract/SKILL.md ~/.claude/commands/review-contract.md
 ```
+
+<!-- skills-index:start -->
+## Full Skill Index (10)
+
+| Skill | What it does | Source |
+|---|---|---|
+| [brief](brief/SKILL.md) | Generate contextual briefings for legal work -- daily summary, topic research, or incident response preparation. Use when starting your day and need a scan o... | store original |
+| [compliance-check](compliance-check/SKILL.md) | Run a compliance check on a proposed action, product feature, or business initiative, surfacing applicable regulations, required approvals, and risk areas. U... | store original |
+| [ip-review](ip-review/SKILL.md) | Review intellectual property considerations including patent landscape, trademark conflicts, open source license compliance, and trade secret protection. Use... | store original |
+| [legal-response](legal-response/SKILL.md) | Draft responses to common legal inquiries using templates with built-in escalation checks for situations requiring senior counsel. Use when responding to dat... | store original |
+| [legal-risk-assessment](legal-risk-assessment/SKILL.md) | Assess and classify legal risks using a severity-by-likelihood framework with escalation criteria. Use when evaluating contract risk, assessing deal exposure... | store original |
+| [meeting-briefing](meeting-briefing/SKILL.md) | Prepare structured briefings for meetings with legal relevance. Use when preparing for contract negotiations, board meetings, compliance reviews, or any meet... | store original |
+| [review-contract](review-contract/SKILL.md) | Review a contract against the organization's negotiation playbook -- flag deviations, generate redlines, and provide business impact analysis. Use when revie... | store original |
+| [signature-request](signature-request/SKILL.md) | Prepare and route a document for e-signature -- run a pre-signature checklist, configure signing order, and send for execution. Use when a contract is finali... | store original |
+| [triage-nda](triage-nda/SKILL.md) | Rapidly triage an incoming NDA and classify it as GREEN (standard approval), YELLOW (counsel review), or RED (full legal review). Screens for embedded non-co... | store original |
+| [vendor-check](vendor-check/SKILL.md) | Check the status of existing agreements with a vendor across CLM, CRM, email, and document storage -- with gap analysis and upcoming deadlines. Use when onbo... | store original |

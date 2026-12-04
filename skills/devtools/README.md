@@ -24,3 +24,16 @@ Or install individual skills:
 ```bash
 cp skills/devtools/skill-creator/SKILL.md ~/.claude/commands/skill-creator.md
 ```
+
+<!-- skills-index:start -->
+## Full Skill Index (7)
+
+| Skill | What it does | Source |
+|---|---|---|
+| [agent-development](agent-development/SKILL.md) | Build AI agents using the Claude Agent SDK. Design multi-step workflows, orchestrate tool usage, manage state across turns, and implement robust error recove... | store original |
+| [claude-md-management](claude-md-management/SKILL.md) | Create and maintain CLAUDE.md project configuration files. Define project context, coding standards, tool preferences, and persistent memory for Claude Code ... | store original |
+| [mcp-server-builder](mcp-server-builder/SKILL.md) | Build Model Context Protocol (MCP) servers from scratch. Scaffold server projects, define tools and resources, handle authentication, and test locally. Trigg... | store original |
+| [plugin-development](plugin-development/SKILL.md) | Develop Claude Code plugins that bundle skills, commands, hooks, and MCP servers into distributable .claude-plugin packages. Full lifecycle from scaffold to ... | store original |
+| [prompt-engineering](prompt-engineering/SKILL.md) | Design, optimize, and evaluate prompts for Claude. Covers system prompts, few-shot examples, chain-of-thought reasoning, structured output, and systematic ev... | store original |
+| [skill-creator](skill-creator/SKILL.md) | Create new Claude Code skills from scratch. Guides through frontmatter definition, trigger phrases, workflow steps, testing, and generating production-ready ... | store original |
+| [skills-router](skills-router/SKILL.md) | Find and load the best skills from this Claude Skills Store for any task. Searches the full skill index (700+ skills across WordPress, web dev, AI agents, au... | store original |
