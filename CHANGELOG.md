@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.3.0] - 2026-12-05
+
+### Fixed
+- 37 original skills had display names ("Copywriting") instead of valid skill names; now lowercase-hyphen names that match their folders
+- 22 imported skills had descriptions over the 1024-character Agent Skills limit; the importer now shortens them at a sentence end
+- Catalog quality tier now comes from the manifest, so official skills (WordPress, Anthropic, Vercel, n8n, Shopify, Stripe, Firebase, Cloudflare, Expo, Stitch) are marked official
+
+### Added
+- `requires` field in skills-catalog.json and `[needs: ...]` tags in the router index (tools, MCP servers, API keys)
+
+### Changed
+- Retired 2 exact or near-exact duplicates (design/ux-writing-infra, wordpress/wp-performance-review-elvis) into a local `_archive/`
+
 ## [2.2.0] - 2026-12-05
 
 ### Added

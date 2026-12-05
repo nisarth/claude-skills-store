@@ -80,17 +80,6 @@
    ]
   },
   {
-   "id": "elvis",
-   "repo": "elvismdev/claude-wordpress-skills",
-   "license": "MIT",
-   "tier": "community",
-   "category": "wordpress",
-   "base": "skills",
-   "include": [
-    "*"
-   ]
-  },
-  {
    "id": "respira",
    "repo": "respira-press/agent-skills-wordpress",
    "license": "MIT",
@@ -415,6 +404,9 @@
    "base": "product-designers",
    "include": [
     "*"
+   ],
+   "exclude": [
+    "ux-writing"
    ]
   },
   {
@@ -1455,5 +1447,9 @@
     "game-changing-features"
    ]
   }
- ]
+ ],
+ "_archived": {
+  "wordpress/wp-performance-review-elvis": "older copy of jorgerosal wp-performance-review",
+  "design/ux-writing-infra": "identical to writing/ux-writing"
+ }
 }

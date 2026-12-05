@@ -1,5 +1,5 @@
 ---
-name: Brand Review
+name: brand-review
 description: >
   Review content against brand voice, style guide, and messaging pillars.
   Flag deviations by severity with specific before/after fixes.
@@ -15,7 +15,6 @@ tags:
   - copy-review
   - compliance
 ---
-
 # Brand Review
 
 Review marketing content against your brand voice, style guide, and messaging pillars. Produces a severity-graded audit with specific before/after fixes for every deviation found.

@@ -1,5 +1,5 @@
 ---
-name: Campaign Plan
+name: campaign-plan
 description: >
   Generate a full campaign brief with objectives, audience, messaging,
   channel strategy, content calendar, and success metrics.
@@ -15,7 +15,6 @@ tags:
   - launch
   - content-calendar
 ---
-
 # Campaign Plan
 
 Generate a comprehensive campaign brief covering objectives, target audience, messaging framework, channel strategy, week-by-week content calendar, budget allocation, and success metrics.

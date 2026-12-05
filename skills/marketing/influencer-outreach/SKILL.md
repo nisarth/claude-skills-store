@@ -1,5 +1,5 @@
 ---
-name: Influencer Outreach
+name: influencer-outreach
 description: >
   Plan influencer campaigns -- identify target influencers, draft outreach
   messages, negotiate terms, define deliverables, and track ROI.
@@ -16,7 +16,6 @@ tags:
   - creator-economy
   - roi
 ---
-
 # Influencer Outreach
 
 Plan and execute influencer campaigns: identify target influencers by criteria, draft personalized outreach messages, define deliverables, negotiate compensation, and set up ROI tracking.

@@ -1,5 +1,5 @@
 ---
-name: Prompt Engineering
+name: prompt-engineering
 description: |
   Design, optimize, and evaluate prompts for Claude. Covers system prompts,
   few-shot examples, chain-of-thought reasoning, structured output, and
@@ -10,7 +10,6 @@ version: 1.0.0
 author: promptstore
 tags: [devtools, prompts, optimization, evaluation, llm]
 ---
-
 # Prompt Engineering
 
 Design high-quality prompts for Claude that produce reliable, accurate, and well-structured outputs across diverse use cases.

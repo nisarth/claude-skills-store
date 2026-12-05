@@ -1,5 +1,5 @@
 ---
-name: Account Research
+name: account-research
 description: >
   Research companies and contacts for actionable sales intelligence.
   Uses web search, CRM data, LinkedIn signals, and recent news.
@@ -15,7 +15,6 @@ tags:
   - intelligence
   - crm
 ---
-
 # Account Research
 
 Research companies and people to produce actionable sales intelligence. Combines web search, CRM data, LinkedIn signals, and recent news into a structured intel brief.

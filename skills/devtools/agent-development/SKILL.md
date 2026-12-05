@@ -1,5 +1,5 @@
 ---
-name: Agent Development
+name: agent-development
 description: |
   Build AI agents using the Claude Agent SDK. Design multi-step workflows,
   orchestrate tool usage, manage state across turns, and implement robust
@@ -10,7 +10,6 @@ version: 1.0.0
 author: promptstore
 tags: [devtools, agents, sdk, orchestration, workflows]
 ---
-
 # Agent Development
 
 Build reliable AI agents that execute multi-step workflows, orchestrate tools, maintain state, and recover from errors using the Claude Agent SDK.

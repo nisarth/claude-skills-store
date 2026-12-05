@@ -92,7 +92,7 @@ def frontmatter(text: str):
     return m
 
 
-def get_description(text: str) -> str:
+def get_description(text: str, full: bool = False) -> str:
     m = frontmatter(text)
     if not m:
         return ""
@@ -108,8 +108,33 @@ def get_description(text: str) -> str:
                     else:
                         break
                 val = " ".join(parts)
-            return val.strip("'\"").replace(EM, "-")[:300]
+            val = val.strip("'\"").replace(EM, "-")
+            return val if full else val[:300]
     return ""
+
+
+def cap_description(text: str, limit: int = 1024) -> str:
+    """Agent Skills allow at most 1024 characters of description; shorten at a sentence end if longer."""
+    m = frontmatter(text)
+    if not m:
+        return text
+    desc = get_description(text, full=True)
+    if len(desc) <= limit:
+        return text
+    cut = desc[: limit - 4]
+    end = cut.rfind(". ")
+    short = (cut[: end + 1] if end > 300 else cut.rsplit(" ", 1)[0] + "...").replace('"', "'")
+    out, skip = [], False
+    for line in m.group(1).split("\n"):
+        if line.startswith("description:"):
+            out.append(f'description: "{short}"')
+            skip = True
+            continue
+        if skip and line[:1] in (" ", "\t"):
+            continue
+        skip = False
+        out.append(line)
+    return "---\n" + "\n".join(out) + "\n---\n" + text[m.end():]
 
 
 def ensure_description(text: str, name: str) -> str:
@@ -242,7 +267,7 @@ def main() -> int:
             strip_em_dashes(dest)
             skill_md = dest / "SKILL.md"
             text = skill_md.read_text(encoding="utf-8")
-            skill_md.write_text(ensure_description(set_name(text, name), name), encoding="utf-8", newline="")
+            skill_md.write_text(cap_description(ensure_description(set_name(text, name), name)), encoding="utf-8", newline="")
             if lic_file and not any(dest.glob("LICENSE*")):
                 shutil.copyfile(lic_file, dest / "LICENSE.txt")
             renamed = f"\n- Renamed from `{orig}` to `{name}` to avoid a name clash." if name != orig.lower() else ""

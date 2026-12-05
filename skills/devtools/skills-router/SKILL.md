@@ -45,7 +45,7 @@ Name the domain(s) and the deliverable. Big tasks usually span several domains (
 `REFERENCE.md` next to this file lists every skill as `category/name: description`. Search it with keywords from the task (for example grep for `woocommerce`, `schema`, `remotion`). If this store is cloned locally, `skills-catalog.json` at the repo root has the same data plus source and license.
 
 ### Step 4: Propose a chain
-Return 3 to 8 skills in order of use, one line each on why. When two skills overlap (names ending in a source suffix such as `-jr`, `-cs`, `-ch` are alternates), prefer the one marked official, then the more specific one.
+Return 3 to 8 skills in order of use, one line each on why. When two skills overlap (names ending in a source suffix such as `-jr`, `-cs`, `-ch` are alternates), prefer the one marked official, then the more specific one. Index lines ending in `[needs: ...]` require a tool, MCP server or API key: check it is available (or ask the user) before picking that skill, and prefer a skill with no needs when two are equal.
 
 ### Step 5: Load and follow
 Load each skill when its step starts, not all at once, to keep context lean. Finish with `quality-gate`. For the most popular, highest-output picks see `docs/TOP-PICKS.md` in the store.

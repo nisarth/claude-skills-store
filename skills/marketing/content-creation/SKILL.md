@@ -1,5 +1,5 @@
 ---
-name: Content Creation
+name: content-creation
 description: >
   Draft marketing content across channels -- blog posts, social media,
   email newsletters, landing pages, press releases, and case studies.
@@ -16,7 +16,6 @@ tags:
   - email
   - landing-page
 ---
-
 # Content Creation
 
 Draft marketing content for any channel with appropriate formatting, tone, and structure. Covers blog posts, social media, email newsletters, landing pages, press releases, and case studies.

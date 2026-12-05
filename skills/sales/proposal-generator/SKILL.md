@@ -1,5 +1,5 @@
 ---
-name: Proposal Generator
+name: proposal-generator
 description: >
   Generate sales proposals with executive summary, solution overview,
   pricing, implementation timeline, and ROI analysis.
@@ -16,7 +16,6 @@ tags:
   - sow
   - deal
 ---
-
 # Proposal Generator
 
 Generate comprehensive sales proposals with executive summary, solution overview, pricing and packaging, implementation timeline, ROI analysis, and terms.

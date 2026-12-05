@@ -1,5 +1,5 @@
 ---
-name: Email Sequence
+name: email-sequence
 description: >
   Design multi-email sequences with full copy, timing, branching logic,
   exit conditions, and performance benchmarks.
@@ -17,7 +17,6 @@ tags:
   - onboarding
   - drip
 ---
-
 # Email Sequence
 
 Design and draft multi-email sequences with full copy, timing, subject lines, branching logic, exit conditions, and performance benchmarks. Covers onboarding, nurture, re-engagement, win-back, and product launch flows.

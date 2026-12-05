@@ -1,5 +1,5 @@
 ---
-name: Objection Handling
+name: objection-handling
 description: >
   Build objection handling playbooks with common objections, response
   frameworks, supporting evidence, and competitive positioning.
@@ -16,7 +16,6 @@ tags:
   - negotiation
   - positioning
 ---
-
 # Objection Handling
 
 Build structured objection handling playbooks with categorized objections, response frameworks, supporting evidence, role-play scenarios, and competitive positioning.

@@ -1,5 +1,5 @@
 ---
-name: A/B Testing
+name: ab-testing
 description: >
   Design A/B tests with hypothesis, variants, sample size, duration,
   success metrics, and statistical significance guidance.
@@ -16,7 +16,6 @@ tags:
   - statistics
   - conversion
 ---
-
 # A/B Testing
 
 Design rigorous A/B tests with clear hypotheses, well-defined variants, sample size calculations, duration estimates, success metrics, and statistical significance guidance.

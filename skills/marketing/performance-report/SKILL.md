@@ -1,5 +1,5 @@
 ---
-name: Performance Report
+name: performance-report
 description: >
   Build marketing performance reports with key metrics, trend analysis,
   wins and misses, and prioritized optimization recommendations.
@@ -16,7 +16,6 @@ tags:
   - performance
   - optimization
 ---
-
 # Performance Report
 
 Build structured marketing performance reports with metric summaries, trend analysis, wins/misses, and prioritized optimization recommendations.

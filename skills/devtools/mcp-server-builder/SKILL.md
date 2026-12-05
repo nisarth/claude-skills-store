@@ -1,5 +1,5 @@
 ---
-name: MCP Server Builder
+name: mcp-server-builder
 description: |
   Build Model Context Protocol (MCP) servers from scratch. Scaffold server projects,
   define tools and resources, handle authentication, and test locally.
@@ -9,7 +9,6 @@ version: 1.0.0
 author: promptstore
 tags: [devtools, mcp, server, protocol, tools]
 ---
-
 # MCP Server Builder
 
 Build production-ready MCP servers that expose tools and resources to Claude Code and other MCP clients.

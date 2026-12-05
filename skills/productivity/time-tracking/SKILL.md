@@ -1,5 +1,5 @@
 ---
-name: Time Tracking
+name: time-tracking
 description: |
   Track time spent on tasks and projects. Log work sessions, generate timesheet
   summaries, analyze productivity patterns, and identify time sinks.
@@ -9,7 +9,6 @@ version: 1.0.0
 author: promptstore
 tags: [productivity, time-tracking, timesheets, analytics]
 ---
-
 # Time Tracking
 
 Track work time across tasks and projects using a lightweight file-based system. Generate reports and analyze where time goes.

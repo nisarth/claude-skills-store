@@ -1,5 +1,5 @@
 ---
-name: CLAUDE.md Management
+name: claude-md-management
 description: |
   Create and maintain CLAUDE.md project configuration files. Define project context,
   coding standards, tool preferences, and persistent memory for Claude Code sessions.
@@ -9,7 +9,6 @@ version: 1.0.0
 author: promptstore
 tags: [devtools, configuration, project-setup, claude-code]
 ---
-
 # CLAUDE.md Management
 
 Create and maintain CLAUDE.md files that give Claude Code persistent context about your project, coding standards, and preferences.

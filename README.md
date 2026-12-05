@@ -143,6 +143,8 @@ python scripts/validate.py
 
 Each imported skill keeps a `SOURCE.md` (repo, commit, license) and the upstream `LICENSE.txt`.
 
+`skills-catalog.json` also lists what each skill `requires` beyond Claude (for example ffmpeg, Node.js, Docker, an MCP server or an API key such as `GEMINI_API_KEY`), detected from its instructions. The router index shows the same as `[needs: ...]`. Retired duplicates are moved to a local `_archive/` folder (gitignored), never deleted.
+
 ---
 
 ## Quality Tiers

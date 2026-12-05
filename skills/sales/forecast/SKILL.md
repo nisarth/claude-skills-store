@@ -1,5 +1,5 @@
 ---
-name: Sales Forecast
+name: forecast
 description: >
   Generate sales forecasts with weighted pipeline, best/likely/worst
   scenarios, commit vs. upside breakdown, and gap-to-quota analysis.
@@ -15,7 +15,6 @@ tags:
   - revenue
   - scenarios
 ---
-
 # Sales Forecast
 
 Generate a weighted sales forecast with best/likely/worst scenarios, commit vs. upside breakdown, and gap-to-quota analysis.

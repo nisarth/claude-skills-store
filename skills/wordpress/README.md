@@ -2,7 +2,7 @@
 
 WordPress themes, plugins, blocks, WP-CLI, REST, WooCommerce, security, performance, plus the website build playbook
 
-80 skills.
+79 skills.
 
 <!-- skills-index:start -->
 | Skill | What it does | Source |
@@ -40,7 +40,7 @@ WordPress themes, plugins, blocks, WP-CLI, REST, WooCommerce, security, performa
 | [wp-block-themes](wp-block-themes/SKILL.md) | Use when developing WordPress block themes: theme.json (global settings/styles), templates and template parts, patterns, style variations, and Site Editor tr... | WordPress/agent-skills |
 | [wp-build-tools](wp-build-tools/SKILL.md) | Use when setting up, configuring, or debugging the JavaScript/CSS build pipeline for a WordPress plugin - @wordpress/scripts, webpack (webpack.config.js, ent... | mralaminahamed/wp-dev-skills |
 | [wp-ci-cd-and-release-engineering](wp-ci-cd-and-release-engineering/SKILL.md) | WordPress CI/CD and release engineering review guidance. Use when reviewing GitHub Actions, deployment pipelines, Composer/npm build steps, plugin/theme pack... | jorgerosal/wordpress-skills |
-| [wp-ci-qa](wp-ci-qa/SKILL.md) | Use when a pull request has QA failures, a \"Testing Failed\" label, or QA comments reporting broken features - reading QA feedback and PR comments, tracing ... | mralaminahamed/wp-dev-skills |
+| [wp-ci-qa](wp-ci-qa/SKILL.md) | Use when a pull request has QA failures, a \'Testing Failed\' label, or QA comments reporting broken features - reading QA feedback and PR comments, tracing ... | mralaminahamed/wp-dev-skills |
 | [wp-coding-standards](wp-coding-standards/SKILL.md) | Use when setting up PHPCS with WordPress Coding Standards (WPCS), configuring phpcs.xml.dist, running phpcs/phpcbf, fixing sniff violations, adding PHPCS to ... | mralaminahamed/wp-dev-skills |
 | [wp-database](wp-database/SKILL.md) | Use when a WordPress plugin needs a custom database table - creating with dbDelta (strict SQL format: two spaces before PRIMARY KEY, no trailing comma), writ... | mralaminahamed/wp-dev-skills |
 | [wp-docker](wp-docker/SKILL.md) | Docker-based WordPress development environment. Use when setting up new WordPress sites, managing Docker containers, or automating site deployment with WP-CLI. | crazyswami/wordpress-dev-skills |
@@ -60,7 +60,6 @@ WordPress themes, plugins, blocks, WP-CLI, REST, WooCommerce, security, performa
 | [wp-performance](wp-performance/SKILL.md) | Use when investigating or improving WordPress performance (backend-only agent): profiling and measurement (WP-CLI profile/doctor, Server-Timing, Query Monito... | WordPress/agent-skills |
 | [wp-performance-cs](wp-performance-cs/SKILL.md) | WordPress performance optimization - Core Web Vitals, image/video compression, caching, asset optimization, and speed testing. Use when optimizing site speed... | crazyswami/wordpress-dev-skills |
 | [wp-performance-review](wp-performance-review/SKILL.md) | WordPress performance code review and optimization analysis. Use when reviewing WordPress PHP code for performance issues, auditing themes/plugins for scalab... | jorgerosal/wordpress-skills |
-| [wp-performance-review-elvis](wp-performance-review-elvis/SKILL.md) | WordPress performance code review and optimization analysis. Use when reviewing WordPress PHP code for performance issues, auditing themes/plugins for scalab... | elvismdev/claude-wordpress-skills |
 | [wp-phpstan](wp-phpstan/SKILL.md) | Use when configuring, running, or fixing PHPStan static analysis in WordPress projects (plugins/themes/sites): phpstan.neon setup, baselines, WordPress-speci... | WordPress/agent-skills |
 | [wp-phpstan-review](wp-phpstan-review/SKILL.md) | WordPress PHPStan review and setup guidance. Use when reviewing `phpstan.neon`, WordPress static-analysis setup, baselines, PHPStan levels, CI jobs, WordPres... | jorgerosal/wordpress-skills |
 | [wp-phpstan-stubs](wp-phpstan-stubs/SKILL.md) | Use when creating a new PHPStan stubs package for a WordPress plugin, theme, or Composer package - scaffolding the full repo structure (composer.json, config... | mralaminahamed/wp-dev-skills |

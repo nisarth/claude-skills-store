@@ -1,5 +1,5 @@
 ---
-name: Skill Creator
+name: skill-creator
 description: |
   Create new Claude Code skills from scratch. Guides through frontmatter definition,
   trigger phrases, workflow steps, testing, and generating production-ready SKILL.md files.
@@ -9,7 +9,6 @@ version: 1.0.0
 author: promptstore
 tags: [devtools, skills, scaffolding, claude-code]
 ---
-
 # Skill Creator
 
 Create production-ready Claude Code skills with proper structure, frontmatter, and documentation.

@@ -1,5 +1,5 @@
 ---
-name: Call Summary
+name: call-summary
 description: >
   Process call notes or transcripts -- extract action items, draft
   follow-up email, and generate an internal summary.
@@ -16,7 +16,6 @@ tags:
   - action-items
   - crm
 ---
-
 # Call Summary
 
 Process call notes or transcripts to extract action items, draft a customer-facing follow-up email, and generate an internal summary with deal intelligence.

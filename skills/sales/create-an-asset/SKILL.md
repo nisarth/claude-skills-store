@@ -1,5 +1,5 @@
 ---
-name: Create a Sales Asset
+name: create-an-asset
 description: >
   Generate tailored sales assets -- one-pagers, landing pages, pitch decks,
   case study summaries, and workflow demos for specific prospects.
@@ -16,7 +16,6 @@ tags:
   - landing-page
   - collateral
 ---
-
 # Create a Sales Asset
 
 Generate tailored sales assets including one-pagers, landing pages, pitch decks, case study summaries, and workflow demonstrations customized for a specific prospect or deal.

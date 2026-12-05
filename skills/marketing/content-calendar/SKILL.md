@@ -1,5 +1,5 @@
 ---
-name: Content Calendar
+name: content-calendar
 description: >
   Build content calendars with editorial planning, topic clustering,
   publish schedules, and channel distribution maps.
@@ -16,7 +16,6 @@ tags:
   - scheduling
   - topic-clusters
 ---
-
 # Content Calendar
 
 Build structured content calendars with editorial planning, topic clustering, publish schedules, channel distribution, and content status tracking.

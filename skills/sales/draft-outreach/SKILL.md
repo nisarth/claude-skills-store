@@ -1,5 +1,5 @@
 ---
-name: Draft Outreach
+name: draft-outreach
 description: >
   Research prospects then draft personalized cold outreach -- email,
   LinkedIn messages, and phone scripts.
@@ -16,7 +16,6 @@ tags:
   - personalization
   - linkedin
 ---
-
 # Draft Outreach
 
 Research a prospect and draft personalized cold outreach across email, LinkedIn, and phone. Produces multiple variants with personalization hooks tied to real prospect intelligence.

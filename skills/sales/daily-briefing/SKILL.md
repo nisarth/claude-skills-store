@@ -1,5 +1,5 @@
 ---
-name: Daily Briefing
+name: daily-briefing
 description: >
   Generate a morning sales briefing with today's meetings, priority deals,
   tasks due, pipeline alerts, and key account updates.
@@ -16,7 +16,6 @@ tags:
   - priorities
   - pipeline
 ---
-
 # Daily Briefing
 
 Generate a prioritized morning sales briefing covering today's meetings with prep notes, priority deals requiring attention, tasks due, pipeline alerts, and key account updates.

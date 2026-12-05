@@ -1,5 +1,5 @@
 ---
-name: Competitive Brief
+name: competitive-brief
 description: >
   Research competitors and generate a positioning and messaging comparison
   with content gaps, opportunities, and actionable recommendations.
@@ -15,7 +15,6 @@ tags:
   - market-research
   - strategy
 ---
-
 # Competitive Brief
 
 Research competitors to build a positioning comparison covering messaging, content gaps, opportunities, and threats. Produces an actionable brief for marketing and product teams.

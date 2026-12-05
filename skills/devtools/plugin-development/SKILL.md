@@ -1,5 +1,5 @@
 ---
-name: Plugin Development
+name: plugin-development
 description: |
   Develop Claude Code plugins that bundle skills, commands, hooks, and MCP servers
   into distributable .claude-plugin packages. Full lifecycle from scaffold to publish.
@@ -9,7 +9,6 @@ version: 1.0.0
 author: promptstore
 tags: [devtools, plugins, packaging, claude-code]
 ---
-
 # Plugin Development
 
 Create, bundle, and distribute Claude Code plugins that package skills, commands, hooks, and MCP servers into a single installable unit.

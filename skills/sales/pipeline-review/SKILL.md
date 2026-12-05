@@ -1,5 +1,5 @@
 ---
-name: Pipeline Review
+name: pipeline-review
 description: >
   Analyze pipeline health -- prioritize deals, flag risks, identify stale
   opportunities, and generate a weekly action plan.
@@ -16,7 +16,6 @@ tags:
   - risk
   - forecasting
 ---
-
 # Pipeline Review
 
 Analyze pipeline health by prioritizing deals, flagging risks, identifying stale opportunities, and generating a focused action plan.

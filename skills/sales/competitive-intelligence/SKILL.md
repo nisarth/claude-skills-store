@@ -1,5 +1,5 @@
 ---
-name: Competitive Intelligence
+name: competitive-intelligence
 description: >
   Research competitors, build battlecards with comparison matrices,
   objection responses, and win/loss patterns.
@@ -16,7 +16,6 @@ tags:
   - objections
   - win-loss
 ---
-
 # Competitive Intelligence
 
 Research competitors and build interactive battlecards with comparison matrices, objection responses, differentiation talk tracks, and win/loss analysis.

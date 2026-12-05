@@ -1,5 +1,5 @@
 ---
-name: Call Prep
+name: call-prep
 description: >
   Prepare for sales calls with account context, attendee research,
   suggested agenda, discovery questions, and talking points.
@@ -16,7 +16,6 @@ tags:
   - agenda
   - questions
 ---
-
 # Call Prep
 
 Prepare for sales calls with account context, attendee research, a suggested agenda, discovery questions, objection handling, and post-call action plan.

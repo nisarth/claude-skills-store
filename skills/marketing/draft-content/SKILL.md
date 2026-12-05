@@ -1,5 +1,5 @@
 ---
-name: Draft Content
+name: draft-content
 description: >
   Draft any marketing content with channel-specific formatting,
   SEO recommendations, and headline options.
@@ -16,7 +16,6 @@ tags:
   - headlines
   - channel-specific
 ---
-
 # Draft Content
 
 Draft marketing content with channel-specific formatting, SEO optimization, and multiple headline options. Produces publish-ready drafts with editorial notes.

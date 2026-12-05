@@ -1,5 +1,5 @@
 ---
-name: Email Drafting
+name: email-drafting
 description: |
   Draft professional emails for various scenarios: responses, cold outreach,
   follow-ups, announcements, and escalations. Adjust tone, formality level,
@@ -10,7 +10,6 @@ version: 1.0.0
 author: promptstore
 tags: [productivity, email, communication, writing]
 ---
-
 # Email Drafting
 
 Draft clear, professional emails tailored to the recipient, purpose, and organizational context.

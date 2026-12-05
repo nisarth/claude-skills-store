@@ -1,5 +1,5 @@
 ---
-name: Weekly Review
+name: weekly-review
 description: |
   Run a structured weekly review session. Assess completed work, evaluate goal
   progress, carry forward incomplete items, set priorities for next week, and
@@ -10,7 +10,6 @@ version: 1.0.0
 author: promptstore
 tags: [productivity, review, planning, retrospective]
 ---
-
 # Weekly Review
 
 Conduct a thorough end-of-week review that closes out the current week and sets up the next one for success.

@@ -1,5 +1,5 @@
 ---
-name: Focus Mode
+name: focus-mode
 description: |
   Enter a structured focused work session. Break a task into sub-tasks, set
   a timebox, minimize distractions, track progress through the session, and
@@ -10,7 +10,6 @@ version: 1.0.0
 author: promptstore
 tags: [productivity, focus, deep-work, timeboxing, sprints]
 ---
-
 # Focus Mode
 
 Run structured, timeboxed work sessions that maximize deep work output by breaking tasks into sub-steps and maintaining momentum.

@@ -50,6 +50,31 @@ def description(text: str) -> str:
     return ""
 
 
+# What a skill needs beyond Claude itself, detected from its SKILL.md text.
+NEEDS_TOOLS = {
+    "ffmpeg": r"\bffmpeg\b", "Node.js/npx": r"\bnpx\b", "Python": r"\bpython3? [\w./-]+\.py\b|\bpip install\b",
+    "Docker": r"\bdocker(-compose| compose| run)\b", "WP-CLI": r"(?m)^\s*(\$ )?wp (core|plugin|theme|post|option|db|search-replace)\b",
+    "Remotion": r"\bremotion\b", "Playwright": r"\bplaywright\b", "Blender": r"\bblender\b",
+    "agent-browser CLI": r"\bagent-browser\b", "Wrangler": r"\bwrangler\b", "Firebase CLI": r"\bfirebase (deploy|init|emulators)\b",
+    "Supabase CLI": r"\bsupabase (db|start|link|functions)\b", "Stripe CLI": r"\bstripe (listen|login|trigger)\b",
+    "Shopify CLI": r"\bshopify (app|theme) \b", "Expo/EAS": r"\beas (build|update|submit)\b",
+}
+NEEDS_MCP = {
+    "Respira WordPress MCP": r"\brespira_\w+|Respira", "n8n MCP": r"\bn8n-mcp\b|n8n MCP", "Stitch MCP": r"\bStitch MCP\b|stitch_\w+\(",
+    "Chrome DevTools MCP": r"Chrome DevTools MCP", "Firecrawl": r"\bfirecrawl\b", "DataForSEO": r"\bDataForSEO\b",
+}
+
+
+def needs(text: str) -> list:
+    found = [name for name, rx in NEEDS_TOOLS.items() if re.search(rx, text, re.IGNORECASE)]
+    found += [name for name, rx in NEEDS_MCP.items() if re.search(rx, text)]
+    keys = sorted(set(re.findall(r"\b([A-Z][A-Z0-9]+(?:_[A-Z0-9]+)*_(?:API_KEY|TOKEN|SECRET|KEY))\b", text)))
+    keys = [k for k in keys if k not in ("YOUR_API_KEY", "API_KEY")][:4]
+    if keys:
+        found.append("API key: " + ", ".join(keys))
+    return found
+
+
 def source_of(skill_dir: Path):
     s = skill_dir / "SOURCE.md"
     if not s.exists():
@@ -63,6 +88,10 @@ def source_of(skill_dir: Path):
 def main():
     old = json.loads(CATALOG.read_text(encoding="utf-8")) if CATALOG.exists() else {"skills": []}
     prev = {s["path"]: s for s in old.get("skills", [])}
+    manifest = json.loads((ROOT / "sources" / "manifest.json").read_text(encoding="utf-8"))
+    tier_of = {}
+    for src in manifest["sources"]:
+        tier_of.setdefault(src["repo"], src.get("tier", "community"))
     today = date.today().isoformat()
     entries = []
     for skill_md in sorted(SKILLS.glob("*/*/SKILL.md")):
@@ -70,14 +99,18 @@ def main():
         path = skill_md.relative_to(ROOT).as_posix()
         p = prev.get(path, {})
         repo, lic = source_of(d)
+        text = skill_md.read_text(encoding="utf-8")
         e = {
             "name": d.name,
             "category": d.parent.name,
             "path": path,
-            "description": description(skill_md.read_text(encoding="utf-8"))[:300],
-            "quality": p.get("quality", "community" if repo else "verified"),
+            "description": description(text)[:300],
+            "quality": tier_of.get(repo, "community") if repo else p.get("quality", "verified"),
             "addedDate": p.get("addedDate", today),
         }
+        req = needs(text)
+        if req:
+            e["requires"] = req
         if repo:
             e.update(source=repo, sourceUrl=f"https://github.com/{repo}", license=lic or p.get("license", ""))
         entries.append(e)
@@ -110,7 +143,8 @@ def main():
         for e in by_cat[c]:
             desc = e["description"]
             desc = desc[:217] + "..." if len(desc) > 220 else desc
-            lines.append(f"- `{c}/{e['name']}`: {desc}")
+            tag = f" [needs: {'; '.join(e['requires'])}]" if e.get("requires") else ""
+            lines.append(f"- `{c}/{e['name']}`: {desc}{tag}")
         lines.append("")
     ROUTER_REF.write_text("\n".join(lines), encoding="utf-8")
     print(f"Indexed {len(entries)} skills in {len(by_cat)} categories")

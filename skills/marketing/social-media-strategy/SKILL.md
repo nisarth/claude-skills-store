@@ -1,5 +1,5 @@
 ---
-name: Social Media Strategy
+name: social-media-strategy
 description: >
   Create social media strategies with platform selection, content pillars,
   posting schedule, engagement tactics, and hashtag strategy.
@@ -16,7 +16,6 @@ tags:
   - engagement
   - hashtags
 ---
-
 # Social Media Strategy
 
 Create a comprehensive social media strategy covering platform selection, content pillars, posting cadence, engagement tactics, hashtag strategy, and measurement framework.

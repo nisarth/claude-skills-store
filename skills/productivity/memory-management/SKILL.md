@@ -1,5 +1,5 @@
 ---
-name: Memory Management
+name: memory-management
 description: |
   Manage Claude Code's memory system. Save, update, search, and delete memories
   organized by type: user preferences, project context, feedback, and reference material.
@@ -9,7 +9,6 @@ version: 1.0.0
 author: promptstore
 tags: [productivity, memory, context, preferences]
 ---
-
 # Memory Management
 
 Manage Claude Code's persistent memory system to build cumulative knowledge across sessions about users, projects, preferences, and workflows.

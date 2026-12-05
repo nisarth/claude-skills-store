@@ -1,5 +1,5 @@
 ---
-name: Copywriting
+name: copywriting
 description: >
   Write persuasive marketing copy -- headlines, CTAs, value propositions,
   landing pages, and ad copy with A/B test variants.
@@ -17,7 +17,6 @@ tags:
   - landing-page
   - ad-copy
 ---
-
 # Copywriting
 
 Write persuasive marketing copy: headlines, CTAs, value propositions, landing pages, and ad copy. Generate A/B test variants for optimization.

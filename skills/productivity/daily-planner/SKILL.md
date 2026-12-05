@@ -1,5 +1,5 @@
 ---
-name: Daily Planner
+name: daily-planner
 description: |
   Plan your day with structured morning routines. Review calendar, prioritize
   tasks, allocate time blocks, set daily goals, and identify your top priorities.
@@ -9,7 +9,6 @@ version: 1.0.0
 author: promptstore
 tags: [productivity, planning, time-management, daily]
 ---
-
 # Daily Planner
 
 Run a structured daily planning session that turns a chaotic morning into focused, prioritized work blocks.

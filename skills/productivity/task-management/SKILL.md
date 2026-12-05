@@ -1,5 +1,5 @@
 ---
-name: Task Management
+name: task-management
 description: |
   Track tasks using a shared TASKS.md file. Add, complete, prioritize, and
   organize tasks with deadlines, tags, and status tracking. Generate progress
@@ -10,7 +10,6 @@ version: 1.0.0
 author: promptstore
 tags: [productivity, tasks, tracking, organization]
 ---
-
 # Task Management
 
 Manage a lightweight task system using a TASKS.md file. Track work items, priorities, deadlines, and progress without external tools.

@@ -30,7 +30,7 @@ cp skills/design/accessibility-review/SKILL.md ~/.claude/commands/accessibility-
 ```
 
 <!-- skills-index:start -->
-## Full Skill Index (125)
+## Full Skill Index (124)
 
 | Skill | What it does | Source |
 |---|---|---|
@@ -150,7 +150,6 @@ cp skills/design/accessibility-review/SKILL.md ~/.claude/commands/accessibility-
 | [user-research](user-research/SKILL.md) | Plan, conduct, and synthesize user research. Trigger with "user research plan", "interview guide", "usability test", "survey design", "research questions", o... | store original |
 | [ux-copy](ux-copy/SKILL.md) | Write or review UX copy -- microcopy, error messages, empty states, CTAs, confirmation dialogs, onboarding text. Trigger with "write copy for", "what should ... | store original |
 | [ux-researcher-designer](ux-researcher-designer/SKILL.md) | UX research and design toolkit for Senior UX Designer/Researcher including data-driven persona generation, journey mapping, usability testing frameworks, and... | infrasity-labs/dev-gtm-claude-skills |
-| [ux-writing-infra](ux-writing-infra/SKILL.md) | Write effective UI copy including microcopy, error messages, empty states, and CTAs. | infrasity-labs/dev-gtm-claude-skills |
 | [version-control-strategy](version-control-strategy/SKILL.md) | Define version control strategies for design files, components, and libraries. | infrasity-labs/dev-gtm-claude-skills |
 | [visual-design-foundations](visual-design-foundations/SKILL.md) | Apply typography, color theory, spacing systems, and iconography principles to create cohesive visual designs. Use when establishing design tokens, building ... | wshobson/agents |
 | [visual-explainer](visual-explainer/SKILL.md) | Generate self-contained HTML visual explanations for systems, code changes, plans, data, and technical concepts. Use for diagrams, architecture overviews, di... | nicobailon/visual-explainer |

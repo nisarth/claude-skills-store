@@ -1,5 +1,5 @@
 ---
-name: Meeting Notes Processor
+name: meeting-notes
 description: |
   Process raw meeting notes into structured summaries. Extract action items,
   key decisions, follow-ups, and open questions. Format into shareable documents
@@ -10,7 +10,6 @@ version: 1.0.0
 author: promptstore
 tags: [productivity, meetings, notes, action-items]
 ---
-
 # Meeting Notes Processor
 
 Transform raw, unstructured meeting notes into organized summaries with extracted action items, decisions, and follow-ups.
