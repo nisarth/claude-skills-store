@@ -1110,6 +1110,350 @@
    "include": [
     "blog-writing-guide"
    ]
+  },
+  {
+   "id": "taste",
+   "repo": "leonxlnx/taste-skill",
+   "license": "MIT",
+   "tier": "community",
+   "category": "web-development",
+   "base": "skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "blader",
+   "repo": "blader/humanizer",
+   "license": "MIT",
+   "tier": "community",
+   "category": "writing",
+   "base": "",
+   "include": [
+    "*"
+   ],
+   "as": "humanizer"
+  },
+  {
+   "id": "stopslop",
+   "repo": "hardikpandya/stop-slop",
+   "license": "MIT",
+   "tier": "community",
+   "category": "writing",
+   "base": "",
+   "include": [
+    "*"
+   ],
+   "as": "stop-slop"
+  },
+  {
+   "id": "vercel",
+   "repo": "vercel-labs/skills",
+   "license": "MIT",
+   "tier": "official",
+   "category": "devtools",
+   "base": "skills",
+   "include": [
+    "find-skills"
+   ]
+  },
+  {
+   "id": "vercel",
+   "repo": "vercel-labs/agent-browser",
+   "license": "Apache-2.0",
+   "tier": "official",
+   "category": "web-development",
+   "base": "skills",
+   "include": [
+    "agent-browser"
+   ]
+  },
+  {
+   "id": "kepano",
+   "repo": "kepano/obsidian-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "productivity",
+   "base": "plugins/obsidian/skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "slides",
+   "repo": "zarazhangrui/frontend-slides",
+   "license": "MIT",
+   "tier": "community",
+   "category": "design",
+   "base": "",
+   "include": [
+    "*"
+   ],
+   "as": "frontend-slides"
+  },
+  {
+   "id": "vexp",
+   "repo": "nicobailon/visual-explainer",
+   "license": "MIT",
+   "tier": "community",
+   "category": "design",
+   "base": "plugins",
+   "include": [
+    "visual-explainer"
+   ]
+  },
+  {
+   "id": "softa",
+   "repo": "softaworks/agent-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "writing",
+   "base": "dist/plugins/writing-clearly-and-concisely/skills",
+   "include": [
+    "writing-clearly-and-concisely"
+   ]
+  },
+  {
+   "id": "softa",
+   "repo": "softaworks/agent-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "writing",
+   "base": "dist/plugins/professional-communication/skills",
+   "include": [
+    "professional-communication"
+   ]
+  },
+  {
+   "id": "softa",
+   "repo": "softaworks/agent-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "writing",
+   "base": "dist/plugins/crafting-effective-readmes/skills",
+   "include": [
+    "crafting-effective-readmes"
+   ]
+  },
+  {
+   "id": "softa",
+   "repo": "softaworks/agent-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "design",
+   "base": "dist/plugins/excalidraw/skills",
+   "include": [
+    "excalidraw"
+   ]
+  },
+  {
+   "id": "softa",
+   "repo": "softaworks/agent-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "design",
+   "base": "dist/plugins/mermaid-diagrams/skills",
+   "include": [
+    "mermaid-diagrams"
+   ]
+  },
+  {
+   "id": "softa",
+   "repo": "softaworks/agent-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "design",
+   "base": "dist/plugins/draw-io/skills",
+   "include": [
+    "draw-io"
+   ]
+  },
+  {
+   "id": "softa",
+   "repo": "softaworks/agent-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "design",
+   "base": "dist/plugins/marp-slide/skills",
+   "include": [
+    "marp-slide"
+   ]
+  },
+  {
+   "id": "softa",
+   "repo": "softaworks/agent-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "design",
+   "base": "dist/plugins/design-system-starter/skills",
+   "include": [
+    "design-system-starter"
+   ]
+  },
+  {
+   "id": "softa",
+   "repo": "softaworks/agent-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "devtools",
+   "base": "dist/plugins/skill-judge/skills",
+   "include": [
+    "skill-judge"
+   ]
+  },
+  {
+   "id": "softa",
+   "repo": "softaworks/agent-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "devtools",
+   "base": "dist/plugins/command-creator/skills",
+   "include": [
+    "command-creator"
+   ]
+  },
+  {
+   "id": "softa",
+   "repo": "softaworks/agent-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "devtools",
+   "base": "dist/plugins/agent-md-refactor/skills",
+   "include": [
+    "agent-md-refactor"
+   ]
+  },
+  {
+   "id": "softa",
+   "repo": "softaworks/agent-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "devtools",
+   "base": "dist/plugins/session-handoff/skills",
+   "include": [
+    "session-handoff"
+   ]
+  },
+  {
+   "id": "softa",
+   "repo": "softaworks/agent-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "branding-design",
+   "base": "dist/plugins/domain-name-brainstormer/skills",
+   "include": [
+    "domain-name-brainstormer"
+   ]
+  },
+  {
+   "id": "softa",
+   "repo": "softaworks/agent-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "branding-design",
+   "base": "dist/plugins/naming-analyzer/skills",
+   "include": [
+    "naming-analyzer"
+   ]
+  },
+  {
+   "id": "softa",
+   "repo": "softaworks/agent-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "research",
+   "base": "dist/plugins/web-to-markdown/skills",
+   "include": [
+    "web-to-markdown"
+   ]
+  },
+  {
+   "id": "softa",
+   "repo": "softaworks/agent-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "research",
+   "base": "dist/plugins/perplexity/skills",
+   "include": [
+    "perplexity"
+   ]
+  },
+  {
+   "id": "softa",
+   "repo": "softaworks/agent-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "ai-coding-workflow",
+   "base": "dist/plugins/requirements-clarity/skills",
+   "include": [
+    "requirements-clarity"
+   ]
+  },
+  {
+   "id": "softa",
+   "repo": "softaworks/agent-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "ai-coding-workflow",
+   "base": "dist/plugins/reducing-entropy/skills",
+   "include": [
+    "reducing-entropy"
+   ]
+  },
+  {
+   "id": "softa",
+   "repo": "softaworks/agent-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "ai-coding-workflow",
+   "base": "dist/plugins/c4-architecture/skills",
+   "include": [
+    "c4-architecture"
+   ]
+  },
+  {
+   "id": "softa",
+   "repo": "softaworks/agent-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "ai-coding-workflow",
+   "base": "dist/plugins/database-schema-designer/skills",
+   "include": [
+    "database-schema-designer"
+   ]
+  },
+  {
+   "id": "softa",
+   "repo": "softaworks/agent-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "ai-coding-workflow",
+   "base": "dist/plugins/react-useeffect/skills",
+   "include": [
+    "react-useeffect"
+   ]
+  },
+  {
+   "id": "softa",
+   "repo": "softaworks/agent-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "marketing",
+   "base": "dist/plugins/meme-factory/skills",
+   "include": [
+    "meme-factory"
+   ]
+  },
+  {
+   "id": "softa",
+   "repo": "softaworks/agent-toolkit",
+   "license": "MIT",
+   "tier": "community",
+   "category": "marketing",
+   "base": "dist/plugins/game-changing-features/skills",
+   "include": [
+    "game-changing-features"
+   ]
   }
  ]
 }

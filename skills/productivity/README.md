@@ -28,18 +28,25 @@ cp skills/productivity/task-management/SKILL.md ~/.claude/commands/task-manageme
 ```
 
 <!-- skills-index:start -->
-## Full Skill Index (15)
+## Full Skill Index (22)
 
 | Skill | What it does | Source |
 |---|---|---|
 | [daily-planner](daily-planner/SKILL.md) | Plan your day with structured morning routines. Review calendar, prioritize tasks, allocate time blocks, set daily goals, and identify your top priorities. T... | store original |
+| [defuddle](defuddle/SKILL.md) | Extract clean Markdown from HTML pages with Defuddle CLI. | kepano/obsidian-skills |
 | [email-drafting](email-drafting/SKILL.md) | Draft professional emails for various scenarios: responses, cold outreach, follow-ups, announcements, and escalations. Adjust tone, formality level, and leng... | store original |
 | [focus-mode](focus-mode/SKILL.md) | Enter a structured focused work session. Break a task into sub-tasks, set a timebox, minimize distractions, track progress through the session, and conduct a... | store original |
 | [grill-me](grill-me/SKILL.md) | A relentless interview to sharpen a plan or design. | mattpocock/skills |
 | [grilling](grilling/SKILL.md) | Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases. | mattpocock/skills |
 | [handoff](handoff/SKILL.md) | Compact the current conversation into a handoff document for another agent to pick up. | mattpocock/skills |
+| [json-canvas](json-canvas/SKILL.md) | Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind m... | kepano/obsidian-skills |
+| [knap](knap/SKILL.md) | Render Markdown from templates and structured data using Knap CLI. Use when the user asks to apply a Knap template, turn JSON or CSV data into notes, batch-g... | kepano/obsidian-skills |
 | [meeting-notes](meeting-notes/SKILL.md) | Process raw meeting notes into structured summaries. Extract action items, key decisions, follow-ups, and open questions. Format into shareable documents wit... | store original |
 | [memory-management](memory-management/SKILL.md) | Manage Claude Code's memory system. Save, update, search, and delete memories organized by type: user preferences, project context, feedback, and reference m... | store original |
+| [obsidian-bases](obsidian-bases/SKILL.md) | Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating database-like views of... | kepano/obsidian-skills |
+| [obsidian-cli](obsidian-cli/SKILL.md) | Interact with Obsidian vaults using the Obsidian CLI to read, create, search, and manage notes, tasks, properties, and more. Also supports plugin and theme d... | kepano/obsidian-skills |
+| [obsidian-headless](obsidian-headless/SKILL.md) | Sync and publish Obsidian vaults from the command line with Obsidian Headless (`ob`), without the desktop app. Use when the user wants to set up or run Obsid... | kepano/obsidian-skills |
+| [obsidian-markdown](obsidian-markdown/SKILL.md) | Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files ... | kepano/obsidian-skills |
 | [task-management](task-management/SKILL.md) | Track tasks using a shared TASKS.md file. Add, complete, prioritize, and organize tasks with deadlines, tags, and status tracking. Generate progress summarie... | store original |
 | [teach](teach/SKILL.md) | Teach the user a new skill or concept, within this workspace. | mattpocock/skills |
 | [time-tracking](time-tracking/SKILL.md) | Track time spent on tasks and projects. Log work sessions, generate timesheet summaries, analyze productivity patterns, and identify time sinks. Trigger phra... | store original |

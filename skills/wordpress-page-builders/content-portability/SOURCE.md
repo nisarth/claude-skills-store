@@ -3,5 +3,5 @@
 - Upstream: https://github.com/respira-press/agent-skills-wordpress/tree/HEAD/skills/content-portability
 - Commit: 58f72c1
 - License: MIT (see LICENSE.txt)
-- Imported: 2026-12-04 by scripts/import_skills.py
+- Imported: 2026-12-05 by scripts/import_skills.py
 - Changes: em dashes replaced with hyphens, frontmatter name normalized.

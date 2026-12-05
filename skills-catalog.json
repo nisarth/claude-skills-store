@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "totalSkills": 1126,
+  "totalSkills": 1164,
   "categories": 31,
   "skills": [
     {
@@ -826,6 +826,17 @@
       "license": "MIT"
     },
     {
+      "name": "c4-architecture",
+      "category": "ai-coding-workflow",
+      "path": "skills/ai-coding-workflow/c4-architecture/SKILL.md",
+      "description": "Generate architecture documentation using C4 model Mermaid diagrams. Use when asked to create architecture diagrams, document system architecture, visualize software structure, create C4 diagrams, or generate context/container/component/deployment diagrams. Triggers include \"architecture diagram\", \"",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "softaworks/agent-toolkit",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit",
+      "license": "MIT"
+    },
+    {
       "name": "ci-cd-and-automation",
       "category": "ai-coding-workflow",
       "path": "skills/ai-coding-workflow/ci-cd-and-automation/SKILL.md",
@@ -933,6 +944,17 @@
       "addedDate": "2026-12-04",
       "source": "addyosmani/agent-skills",
       "sourceUrl": "https://github.com/addyosmani/agent-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "database-schema-designer",
+      "category": "ai-coding-workflow",
+      "path": "skills/ai-coding-workflow/database-schema-designer/SKILL.md",
+      "description": "Design robust, scalable database schemas for SQL and NoSQL databases. Provides normalization guidelines, indexing strategies, migration patterns, constraint design, and performance optimization. Ensures data integrity, query performance, and maintainable data models.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "softaworks/agent-toolkit",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit",
       "license": "MIT"
     },
     {
@@ -1222,6 +1244,17 @@
       "license": "MIT"
     },
     {
+      "name": "react-useeffect",
+      "category": "ai-coding-workflow",
+      "path": "skills/ai-coding-workflow/react-useeffect/SKILL.md",
+      "description": "React useEffect best practices from official docs. Use when writing/reviewing useEffect, useState for derived values, data fetching, or state synchronization. Teaches when NOT to use Effect and better alternatives.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "softaworks/agent-toolkit",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit",
+      "license": "MIT"
+    },
+    {
       "name": "receiving-code-review",
       "category": "ai-coding-workflow",
       "path": "skills/ai-coding-workflow/receiving-code-review/SKILL.md",
@@ -1233,6 +1266,17 @@
       "license": "MIT"
     },
     {
+      "name": "reducing-entropy",
+      "category": "ai-coding-workflow",
+      "path": "skills/ai-coding-workflow/reducing-entropy/SKILL.md",
+      "description": "Manual-only skill for minimizing total codebase size. Only activate when explicitly requested by user. Measures success by final code amount, not effort. Bias toward deletion.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "softaworks/agent-toolkit",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit",
+      "license": "MIT"
+    },
+    {
       "name": "requesting-code-review",
       "category": "ai-coding-workflow",
       "path": "skills/ai-coding-workflow/requesting-code-review/SKILL.md",
@@ -1241,6 +1285,17 @@
       "addedDate": "2026-12-04",
       "source": "obra/superpowers",
       "sourceUrl": "https://github.com/obra/superpowers",
+      "license": "MIT"
+    },
+    {
+      "name": "requirements-clarity",
+      "category": "ai-coding-workflow",
+      "path": "skills/ai-coding-workflow/requirements-clarity/SKILL.md",
+      "description": "Clarify ambiguous requirements through focused dialogue before implementation. Use when requirements are unclear, features are complex (>2 days), or involve cross-team coordination. Ask two core questions - Why? (YAGNI check) and Simpler? (KISS check) - to ensure clarity before coding.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "softaworks/agent-toolkit",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit",
       "license": "MIT"
     },
     {
@@ -2127,6 +2182,17 @@
       "license": "MIT"
     },
     {
+      "name": "domain-name-brainstormer",
+      "category": "branding-design",
+      "path": "skills/branding-design/domain-name-brainstormer/SKILL.md",
+      "description": "Generates creative domain name ideas for your project and checks availability across multiple TLDs (.com, .io, .dev, .ai, etc.). Saves hours of brainstorming and manual checking.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "softaworks/agent-toolkit",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit",
+      "license": "MIT"
+    },
+    {
       "name": "favicon-gen",
       "category": "branding-design",
       "path": "skills/branding-design/favicon-gen/SKILL.md",
@@ -2155,6 +2221,17 @@
       "description": "Design a professional logo from a brief and deliver production-ready SVG files, color and mono variants, favicon and social sizes, and a one-page usage guide. Use when the user says \"design a logo\", \"make me a logo\", \"logo for my business\", \"wordmark\", \"brand mark\", \"redesign my logo\", or \"logo conc",
       "quality": "verified",
       "addedDate": "2026-12-04"
+    },
+    {
+      "name": "naming-analyzer",
+      "category": "branding-design",
+      "path": "skills/branding-design/naming-analyzer/SKILL.md",
+      "description": "Suggest better variable, function, and class names based on context and conventions.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "softaworks/agent-toolkit",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit",
+      "license": "MIT"
     },
     {
       "name": "theme-factory",
@@ -2778,6 +2855,17 @@
       "license": "MIT"
     },
     {
+      "name": "design-system-starter",
+      "category": "design",
+      "path": "skills/design/design-system-starter/SKILL.md",
+      "description": "Create and evolve design systems with design tokens, component architecture, accessibility guidelines, and documentation templates. Ensures consistent, scalable, and accessible UI across products.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "softaworks/agent-toolkit",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit",
+      "license": "MIT"
+    },
+    {
       "name": "design-token",
       "category": "design",
       "path": "skills/design/design-token/SKILL.md",
@@ -2833,6 +2921,17 @@
       "license": "MIT"
     },
     {
+      "name": "draw-io",
+      "category": "design",
+      "path": "skills/design/draw-io/SKILL.md",
+      "description": "draw.io diagram creation, editing, and review. Use for .drawio XML editing, PNG conversion, layout adjustment, and AWS icon usage.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "softaworks/agent-toolkit",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit",
+      "license": "MIT"
+    },
+    {
       "name": "empathy-map",
       "category": "design",
       "path": "skills/design/empathy-map/SKILL.md",
@@ -2852,6 +2951,17 @@
       "addedDate": "2026-12-04",
       "source": "infrasity-labs/dev-gtm-claude-skills",
       "sourceUrl": "https://github.com/infrasity-labs/dev-gtm-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "excalidraw",
+      "category": "design",
+      "path": "skills/design/excalidraw/SKILL.md",
+      "description": "Use when working with *.excalidraw or *.excalidraw.json files, user mentions diagrams/flowcharts, or requests architecture visualization - delegates all Excalidraw operations to subagents to prevent context exhaustion from verbose JSON (single files: 4k-22k tokens, can exceed read limits)",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "softaworks/agent-toolkit",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit",
       "license": "MIT"
     },
     {
@@ -2905,6 +3015,17 @@
       "description": "Implement frontend designs with CSS architecture, responsive layouts, animations, and component styling. Use when translating designs to code, building responsive layouts, creating CSS animations, structuring component styles, or debugging layout issues. Trigger phrases: \"implement this design\", \"CS",
       "quality": "verified",
       "addedDate": "2026-04-12"
+    },
+    {
+      "name": "frontend-slides",
+      "category": "design",
+      "path": "skills/design/frontend-slides/SKILL.md",
+      "description": "Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch. Helps non-designers discover their aesthetic through visual exploration rather than abstra",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "zarazhangrui/frontend-slides",
+      "sourceUrl": "https://github.com/zarazhangrui/frontend-slides",
+      "license": "MIT"
     },
     {
       "name": "gesture-patterns",
@@ -3102,6 +3223,28 @@
       "addedDate": "2026-12-04",
       "source": "infrasity-labs/dev-gtm-claude-skills",
       "sourceUrl": "https://github.com/infrasity-labs/dev-gtm-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "marp-slide",
+      "category": "design",
+      "path": "skills/design/marp-slide/SKILL.md",
+      "description": "Create professional Marp presentation slides with 7 beautiful themes (default, minimal, colorful, dark, gradient, tech, business). Use when users request slide creation, presentations, or Marp documents. Supports custom themes, image layouts, and \"make it look good\" requests with automatic quality i",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "softaworks/agent-toolkit",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit",
+      "license": "MIT"
+    },
+    {
+      "name": "mermaid-diagrams",
+      "category": "design",
+      "path": "skills/design/mermaid-diagrams/SKILL.md",
+      "description": "Comprehensive guide for creating software diagrams using Mermaid syntax. Use when users need to create, visualize, or document software through diagrams including class diagrams (domain modeling, object-oriented design), sequence diagrams (application flows, API interactions, code execution), flowch",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "softaworks/agent-toolkit",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit",
       "license": "MIT"
     },
     {
@@ -3536,6 +3679,17 @@
       "license": "MIT"
     },
     {
+      "name": "visual-explainer",
+      "category": "design",
+      "path": "skills/design/visual-explainer/SKILL.md",
+      "description": "Generate self-contained HTML visual explanations for systems, code changes, plans, data, and technical concepts. Use for diagrams, architecture overviews, diff or plan reviews, project recaps, comparison tables, slide decks, animated explainers, narrated MP4 videos, and other visual explanations.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "nicobailon/visual-explainer",
+      "sourceUrl": "https://github.com/nicobailon/visual-explainer",
+      "license": "MIT"
+    },
+    {
       "name": "visual-hierarchy",
       "category": "design",
       "path": "skills/design/visual-hierarchy/SKILL.md",
@@ -3596,12 +3750,45 @@
       "addedDate": "2026-04-12"
     },
     {
+      "name": "agent-md-refactor",
+      "category": "devtools",
+      "path": "skills/devtools/agent-md-refactor/SKILL.md",
+      "description": "Refactor bloated AGENTS.md, CLAUDE.md, or similar agent instruction files to follow progressive disclosure principles. Splits monolithic files into organized, linked documentation.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "softaworks/agent-toolkit",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit",
+      "license": "MIT"
+    },
+    {
       "name": "claude-md-management",
       "category": "devtools",
       "path": "skills/devtools/claude-md-management/SKILL.md",
       "description": "Create and maintain CLAUDE.md project configuration files. Define project context, coding standards, tool preferences, and persistent memory for Claude Code sessions. Trigger phrases: \"create CLAUDE.md\", \"update CLAUDE.md\", \"project config\", \"set up claude config\", \"configure claude for this project",
       "quality": "verified",
       "addedDate": "2026-04-12"
+    },
+    {
+      "name": "command-creator",
+      "category": "devtools",
+      "path": "skills/devtools/command-creator/SKILL.md",
+      "description": "This skill should be used when creating a Claude Code slash command. Use when users ask to \"create a command\", \"make a slash command\", \"add a command\", or want to document a workflow as a reusable command. Essential for creating optimized, agent-executable slash commands with proper structure and be",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "softaworks/agent-toolkit",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit",
+      "license": "MIT"
+    },
+    {
+      "name": "find-skills",
+      "category": "devtools",
+      "path": "skills/devtools/find-skills/SKILL.md",
+      "description": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable ski",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "vercel-labs/skills",
+      "sourceUrl": "https://github.com/vercel-labs/skills",
+      "license": "MIT"
     },
     {
       "name": "mcp-server-builder",
@@ -3628,12 +3815,42 @@
       "addedDate": "2026-04-12"
     },
     {
+      "name": "quality-gate",
+      "category": "devtools",
+      "path": "skills/devtools/quality-gate/SKILL.md",
+      "description": "Final quality pass before handing any work to the user: runs the store's best \"outstanding output\" skills on the deliverable (humanizer and stop-slop for writing, taste-skill and impeccable for UI, verification and review skills for code, fact checks for research). Use when the user says \"polish thi",
+      "quality": "verified",
+      "addedDate": "2026-12-05"
+    },
+    {
+      "name": "session-handoff",
+      "category": "devtools",
+      "path": "skills/devtools/session-handoff/SKILL.md",
+      "description": "Creates comprehensive handoff documents for seamless AI agent session transfers. Triggered when: (1) user requests handoff/memory/context save, (2) context window approaches capacity, (3) major task milestone completed, (4) work session ending, (5) user says 'save state', 'create handoff', 'I need t",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "softaworks/agent-toolkit",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit",
+      "license": "MIT"
+    },
+    {
       "name": "skill-creator",
       "category": "devtools",
       "path": "skills/devtools/skill-creator/SKILL.md",
       "description": "Create new Claude Code skills from scratch. Guides through frontmatter definition, trigger phrases, workflow steps, testing, and generating production-ready SKILL.md files. Trigger phrases: \"create a skill\", \"new skill\", \"build a skill\", \"skill template\", \"generate skill\", \"make a skill\", \"scaffold ",
       "quality": "verified",
       "addedDate": "2026-04-12"
+    },
+    {
+      "name": "skill-judge",
+      "category": "devtools",
+      "path": "skills/devtools/skill-judge/SKILL.md",
+      "description": "Evaluate Agent Skill design quality against official specifications and best practices. Use when reviewing, auditing, or improving SKILL.md files and skill packages. Provides multi-dimensional scoring and actionable improvement suggestions.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "softaworks/agent-toolkit",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit",
+      "license": "MIT"
     },
     {
       "name": "skills-router",
@@ -6823,6 +7040,17 @@
       "license": "MIT"
     },
     {
+      "name": "game-changing-features",
+      "category": "marketing",
+      "path": "skills/marketing/game-changing-features/SKILL.md",
+      "description": "Find 10x product opportunities and high-leverage improvements. Use when user wants strategic product thinking, mentions '10x', wants to find high-impact features, or says 'what would make this 10x better', 'product strategy', or 'what should we build next'.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "softaworks/agent-toolkit",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit",
+      "license": "MIT"
+    },
+    {
       "name": "google-ads",
       "category": "marketing",
       "path": "skills/marketing/google-ads/SKILL.md",
@@ -7092,6 +7320,17 @@
       "addedDate": "2026-12-04",
       "source": "alirezarezvani/claude-skills",
       "sourceUrl": "https://github.com/alirezarezvani/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "meme-factory",
+      "category": "marketing",
+      "path": "skills/marketing/meme-factory/SKILL.md",
+      "description": "Generate memes using the memegen.link API. Use when users request memes, want to add humor to content, or need visual aids for social media. Supports 100+ popular templates with custom text and styling.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "softaworks/agent-toolkit",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit",
       "license": "MIT"
     },
     {
@@ -7996,6 +8235,17 @@
       "addedDate": "2026-04-12"
     },
     {
+      "name": "defuddle",
+      "category": "productivity",
+      "path": "skills/productivity/defuddle/SKILL.md",
+      "description": "Extract clean Markdown from HTML pages with Defuddle CLI.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "kepano/obsidian-skills",
+      "sourceUrl": "https://github.com/kepano/obsidian-skills",
+      "license": "MIT"
+    },
+    {
       "name": "email-drafting",
       "category": "productivity",
       "path": "skills/productivity/email-drafting/SKILL.md",
@@ -8045,6 +8295,28 @@
       "license": "MIT"
     },
     {
+      "name": "json-canvas",
+      "category": "productivity",
+      "path": "skills/productivity/json-canvas/SKILL.md",
+      "description": "Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps, flowcharts, or when the user mentions Canvas files in Obsidian.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "kepano/obsidian-skills",
+      "sourceUrl": "https://github.com/kepano/obsidian-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "knap",
+      "category": "productivity",
+      "path": "skills/productivity/knap/SKILL.md",
+      "description": "Render Markdown from templates and structured data using Knap CLI. Use when the user asks to apply a Knap template, turn JSON or CSV data into notes, batch-generate Markdown files, or format Defuddle output into a note.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "kepano/obsidian-skills",
+      "sourceUrl": "https://github.com/kepano/obsidian-skills",
+      "license": "MIT"
+    },
+    {
       "name": "meeting-notes",
       "category": "productivity",
       "path": "skills/productivity/meeting-notes/SKILL.md",
@@ -8059,6 +8331,50 @@
       "description": "Manage Claude Code's memory system. Save, update, search, and delete memories organized by type: user preferences, project context, feedback, and reference material. Trigger phrases: \"save this to memory\", \"remember this\", \"update memory\", \"what do you remember\", \"forget this\", \"manage memories\", \"m",
       "quality": "verified",
       "addedDate": "2026-04-12"
+    },
+    {
+      "name": "obsidian-bases",
+      "category": "productivity",
+      "path": "skills/productivity/obsidian-bases/SKILL.md",
+      "description": "Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating database-like views of notes, or when the user mentions Bases, table views, card views, kanban boards, filters, or formulas in Obsidian.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "kepano/obsidian-skills",
+      "sourceUrl": "https://github.com/kepano/obsidian-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "obsidian-cli",
+      "category": "productivity",
+      "path": "skills/productivity/obsidian-cli/SKILL.md",
+      "description": "Interact with Obsidian vaults using the Obsidian CLI to read, create, search, and manage notes, tasks, properties, and more. Also supports plugin and theme development with commands to reload plugins, run JavaScript, capture errors, take screenshots, and inspect the DOM. Use when the user asks to in",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "kepano/obsidian-skills",
+      "sourceUrl": "https://github.com/kepano/obsidian-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "obsidian-headless",
+      "category": "productivity",
+      "path": "skills/productivity/obsidian-headless/SKILL.md",
+      "description": "Sync and publish Obsidian vaults from the command line with Obsidian Headless (`ob`), without the desktop app. Use when the user wants to set up or run Obsidian Sync or Obsidian Publish on a server, in CI, or from a terminal, or change a vault's Sync or Publish settings.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "kepano/obsidian-skills",
+      "sourceUrl": "https://github.com/kepano/obsidian-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "obsidian-markdown",
+      "category": "productivity",
+      "path": "skills/productivity/obsidian-markdown/SKILL.md",
+      "description": "Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in Obsidian, or when the user mentions wikilinks, callouts, frontmatter, tags, embeds, or Obsidian notes.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "kepano/obsidian-skills",
+      "sourceUrl": "https://github.com/kepano/obsidian-skills",
+      "license": "MIT"
     },
     {
       "name": "task-management",
@@ -8280,6 +8596,17 @@
       "license": "MIT"
     },
     {
+      "name": "perplexity",
+      "category": "research",
+      "path": "skills/research/perplexity/SKILL.md",
+      "description": "Web search and research using Perplexity AI. Use when user says \"search\", \"find\", \"look up\", \"ask\", \"research\", or \"what's the latest\" for generic queries. NOT for library/framework docs (use Context7) or workspace questions.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "softaworks/agent-toolkit",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit",
+      "license": "MIT"
+    },
+    {
       "name": "product-research",
       "category": "research",
       "path": "skills/research/product-research/SKILL.md",
@@ -8343,6 +8670,17 @@
       "addedDate": "2026-12-04",
       "source": "wshobson/agents",
       "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "web-to-markdown",
+      "category": "research",
+      "path": "skills/research/web-to-markdown/SKILL.md",
+      "description": "Use ONLY when the user explicitly says: 'use the skill web-to-markdown ...' (or 'use a skill web-to-markdown ...'). Converts webpage URLs to clean Markdown by calling the local web2md CLI (Puppeteer + Readability), suitable for JS-rendered pages.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "softaworks/agent-toolkit",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit",
       "license": "MIT"
     },
     {
@@ -9304,6 +9642,17 @@
       "license": "MIT"
     },
     {
+      "name": "agent-browser",
+      "category": "web-development",
+      "path": "skills/web-development/agent-browser/SKILL.md",
+      "description": "Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking screenshots, extracting data, testing web apps, or automating any browser task. Triggers include requests to \"open a website\", \"fill out a form",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "vercel-labs/agent-browser",
+      "sourceUrl": "https://github.com/vercel-labs/agent-browser",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "api-and-interface-design",
       "category": "web-development",
       "path": "skills/web-development/api-and-interface-design/SKILL.md",
@@ -9808,6 +10157,17 @@
       "source": "google-labs-code/stitch-skills",
       "sourceUrl": "https://github.com/google-labs-code/stitch-skills",
       "license": "Apache-2.0"
+    },
+    {
+      "name": "taste-skill",
+      "category": "web-development",
+      "path": "skills/web-development/taste-skill/SKILL.md",
+      "description": "tasteskill 2.5.1, the anti-slop frontend skill. Builds professional company websites at the level of figma.com and x.ai: plain copy in a voice of its own, one system, one section per screen, equal edges, real photographs and real product UI (licensed stand-in photographs when the client has none; a ",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "leonxlnx/taste-skill",
+      "sourceUrl": "https://github.com/leonxlnx/taste-skill",
+      "license": "MIT"
     },
     {
       "name": "test-master",
@@ -11770,6 +12130,17 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "crafting-effective-readmes",
+      "category": "writing",
+      "path": "skills/writing/crafting-effective-readmes/SKILL.md",
+      "description": "Use when writing or improving README files. Not all READMEs are the same - provides templates and guidance matched to your audience and project type.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "softaworks/agent-toolkit",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit",
+      "license": "MIT"
+    },
+    {
       "name": "creative-writing",
       "category": "writing",
       "path": "skills/writing/creative-writing/SKILL.md",
@@ -11784,6 +12155,17 @@
       "description": "Edit and proofread text for grammar, clarity, structure, tone, and readability. Trigger with \"edit this\", \"proofread\", \"review my writing\", \"improve this draft\", \"fix the grammar\", \"make this clearer\", or when the user provides text that needs refinement, restructuring, or polishing.",
       "quality": "verified",
       "addedDate": "2026-04-12"
+    },
+    {
+      "name": "humanizer",
+      "category": "writing",
+      "path": "skills/writing/humanizer/SKILL.md",
+      "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, stock AI words, bold labels, or filler.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "blader/humanizer",
+      "sourceUrl": "https://github.com/blader/humanizer",
+      "license": "MIT"
     },
     {
       "name": "newsletter",
@@ -11802,6 +12184,17 @@
       "addedDate": "2026-12-04",
       "source": "infrasity-labs/dev-gtm-claude-skills",
       "sourceUrl": "https://github.com/infrasity-labs/dev-gtm-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "professional-communication",
+      "category": "writing",
+      "path": "skills/writing/professional-communication/SKILL.md",
+      "description": "Guide technical communication for software developers. Covers email structure, team messaging etiquette, meeting agendas, and adapting messages for technical vs non-technical audiences. Use when drafting professional messages, preparing meeting communications, or improving written communication.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "softaworks/agent-toolkit",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit",
       "license": "MIT"
     },
     {
@@ -11846,6 +12239,17 @@
       "license": "MIT"
     },
     {
+      "name": "stop-slop-stopslop",
+      "category": "writing",
+      "path": "skills/writing/stop-slop-stopslop/SKILL.md",
+      "description": "Remove AI writing patterns from prose. Use when drafting, editing, or reviewing text to eliminate predictable AI tells.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "hardikpandya/stop-slop",
+      "sourceUrl": "https://github.com/hardikpandya/stop-slop",
+      "license": "MIT"
+    },
+    {
       "name": "technical-writing",
       "category": "writing",
       "path": "skills/writing/technical-writing/SKILL.md",
@@ -11862,6 +12266,17 @@
       "addedDate": "2026-12-04",
       "source": "infrasity-labs/dev-gtm-claude-skills",
       "sourceUrl": "https://github.com/infrasity-labs/dev-gtm-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "writing-clearly-and-concisely",
+      "category": "writing",
+      "path": "skills/writing/writing-clearly-and-concisely/SKILL.md",
+      "description": "Use when writing prose humans will read - documentation, commit messages, error messages, explanations, reports, or UI text. Applies Strunk's timeless rules for clearer, stronger, more professional writing.",
+      "quality": "community",
+      "addedDate": "2026-12-05",
+      "source": "softaworks/agent-toolkit",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit",
       "license": "MIT"
     }
   ]

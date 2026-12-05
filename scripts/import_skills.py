@@ -210,8 +210,12 @@ def main() -> int:
             print(f"SKIP {repo}: not cloned (run with --clone)")
             continue
         base = rpath / src["base"] if src["base"] else rpath
-        pattern = "**/SKILL.md" if src.get("recursive") else "*/SKILL.md"
-        candidates = [(p.parent.name, resolve_symlink_dir(p.parent)) for p in sorted(base.glob(pattern))]
+        if src.get("as"):
+            # The skill lives directly in `base` (SKILL.md at that folder's top); `as` names it.
+            candidates = [(src["as"], base)] if (base / "SKILL.md").exists() else []
+        else:
+            pattern = "**/SKILL.md" if src.get("recursive") else "*/SKILL.md"
+            candidates = [(p.parent.name, resolve_symlink_dir(p.parent)) for p in sorted(base.glob(pattern))]
         sha = commit_of(rpath)
         lic_file = upstream_license(rpath)
         for orig, skill_dir in candidates:
@@ -228,7 +232,7 @@ def main() -> int:
                 n += 1
             used.add(name)
             dest = SKILLS / src["category"] / name
-            rel_src = skill_dir.relative_to(rpath).as_posix()
+            rel_src = skill_dir.relative_to(rpath).as_posix() if skill_dir != rpath else "."
             imported.append({"name": name, "orig": orig, "src": src, "dest": dest, "rel": rel_src})
             if args.dry_run:
                 print(f"  {src['category']}/{name}  <=  {repo}/{rel_src}")

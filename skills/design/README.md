@@ -30,7 +30,7 @@ cp skills/design/accessibility-review/SKILL.md ~/.claude/commands/accessibility-
 ```
 
 <!-- skills-index:start -->
-## Full Skill Index (118)
+## Full Skill Index (125)
 
 | Skill | What it does | Source |
 |---|---|---|
@@ -77,18 +77,22 @@ cp skills/design/accessibility-review/SKILL.md ~/.claude/commands/accessibility-
 | [design-system-adoption](design-system-adoption/SKILL.md) | Create adoption strategies and materials to drive design system usage across teams. | infrasity-labs/dev-gtm-claude-skills |
 | [design-system-governance](design-system-governance/SKILL.md) | Define how a design system evolves - contribution models, versioning, change management, and deprecation. | infrasity-labs/dev-gtm-claude-skills |
 | [design-system-patterns](design-system-patterns/SKILL.md) | Build scalable design systems with design tokens, theming infrastructure, and component architecture patterns. Use when creating design tokens, implementing ... | wshobson/agents |
+| [design-system-starter](design-system-starter/SKILL.md) | Create and evolve design systems with design tokens, component architecture, accessibility guidelines, and documentation templates. Ensures consistent, scala... | softaworks/agent-toolkit |
 | [design-token](design-token/SKILL.md) | Define and organize design tokens (color, spacing, typography, elevation) with naming conventions and usage guidance. | infrasity-labs/dev-gtm-claude-skills |
 | [design-token-audit](design-token-audit/SKILL.md) | Audit design token usage across a product for consistency and coverage. | infrasity-labs/dev-gtm-claude-skills |
 | [diary-study-plan](diary-study-plan/SKILL.md) | Design a diary study plan with prompts, duration, participant criteria, and analysis framework. Use when you need to understand user behavior over time in na... | infrasity-labs/dev-gtm-claude-skills |
 | [documentation-template](documentation-template/SKILL.md) | Generate structured documentation templates for components, patterns, or guidelines within a design system. | infrasity-labs/dev-gtm-claude-skills |
 | [doherty-threshold](doherty-threshold/SKILL.md) | Apply the Doherty Threshold - keep system response times under 400ms to maintain user flow and perceived performance. | infrasity-labs/dev-gtm-claude-skills |
+| [draw-io](draw-io/SKILL.md) | draw.io diagram creation, editing, and review. Use for .drawio XML editing, PNG conversion, layout adjustment, and AWS icon usage. | softaworks/agent-toolkit |
 | [empathy-map](empathy-map/SKILL.md) | Build a 4-quadrant empathy map (Says, Thinks, Does, Feels) to synthesize user research into actionable insights. Use when you need to quickly capture and sha... | infrasity-labs/dev-gtm-claude-skills |
 | [error-handling-ux](error-handling-ux/SKILL.md) | Design error prevention, detection, and recovery experiences. | infrasity-labs/dev-gtm-claude-skills |
+| [excalidraw](excalidraw/SKILL.md) | Use when working with *.excalidraw or *.excalidraw.json files, user mentions diagrams/flowcharts, or requests architecture visualization - delegates all Exca... | softaworks/agent-toolkit |
 | [experience-map](experience-map/SKILL.md) | Create a holistic experience map showing the full ecosystem of user touchpoints, channels, and relationships. | infrasity-labs/dev-gtm-claude-skills |
 | [feedback-patterns](feedback-patterns/SKILL.md) | Design system feedback for user actions including confirmations, status updates, and notifications. | infrasity-labs/dev-gtm-claude-skills |
 | [fitts-law](fitts-law/SKILL.md) | Apply Fitts's Law to size and position interactive targets for fast, accurate interaction. | infrasity-labs/dev-gtm-claude-skills |
 | [form-design](form-design/SKILL.md) | Design forms that minimize friction, prevent errors, and guide users to successful completion. | infrasity-labs/dev-gtm-claude-skills |
 | [frontend-design](frontend-design/SKILL.md) | Implement frontend designs with CSS architecture, responsive layouts, animations, and component styling. Use when translating designs to code, building respo... | store original |
+| [frontend-slides](frontend-slides/SKILL.md) | Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a... | zarazhangrui/frontend-slides |
 | [gesture-patterns](gesture-patterns/SKILL.md) | Design gesture-based interactions for touch and pointer devices. | infrasity-labs/dev-gtm-claude-skills |
 | [handoff-spec](handoff-spec/SKILL.md) | Create developer handoff specifications with measurements, behaviors, assets, and edge cases. | infrasity-labs/dev-gtm-claude-skills |
 | [heuristic-evaluation](heuristic-evaluation/SKILL.md) | Conduct expert heuristic evaluations using Nielsen's heuristics and domain-specific criteria. | infrasity-labs/dev-gtm-claude-skills |
@@ -107,6 +111,8 @@ cp skills/design/accessibility-review/SKILL.md ~/.claude/commands/accessibility-
 | [layout-grid](layout-grid/SKILL.md) | Define responsive layout grid systems with columns, gutters, margins, and breakpoint behavior. | infrasity-labs/dev-gtm-claude-skills |
 | [loading-states](loading-states/SKILL.md) | Design loading, skeleton, and progressive content reveal patterns. | infrasity-labs/dev-gtm-claude-skills |
 | [localization-design](localization-design/SKILL.md) | Design interfaces that adapt gracefully to multiple languages, writing directions, and cultural contexts. | infrasity-labs/dev-gtm-claude-skills |
+| [marp-slide](marp-slide/SKILL.md) | Create professional Marp presentation slides with 7 beautiful themes (default, minimal, colorful, dark, gradient, tech, business). Use when users request sli... | softaworks/agent-toolkit |
+| [mermaid-diagrams](mermaid-diagrams/SKILL.md) | Comprehensive guide for creating software diagrams using Mermaid syntax. Use when users need to create, visualize, or document software through diagrams incl... | softaworks/agent-toolkit |
 | [metrics-definition](metrics-definition/SKILL.md) | Define UX metrics and KPIs that connect design decisions to measurable business and user outcomes. | infrasity-labs/dev-gtm-claude-skills |
 | [micro-interaction-spec](micro-interaction-spec/SKILL.md) | Specify micro-interactions with trigger, rules, feedback, and loop/mode definitions. | infrasity-labs/dev-gtm-claude-skills |
 | [millers-law](millers-law/SKILL.md) | Apply Miller's Law - chunk information into groups of ~4 to work within working memory limits. | infrasity-labs/dev-gtm-claude-skills |
@@ -147,6 +153,7 @@ cp skills/design/accessibility-review/SKILL.md ~/.claude/commands/accessibility-
 | [ux-writing-infra](ux-writing-infra/SKILL.md) | Write effective UI copy including microcopy, error messages, empty states, and CTAs. | infrasity-labs/dev-gtm-claude-skills |
 | [version-control-strategy](version-control-strategy/SKILL.md) | Define version control strategies for design files, components, and libraries. | infrasity-labs/dev-gtm-claude-skills |
 | [visual-design-foundations](visual-design-foundations/SKILL.md) | Apply typography, color theory, spacing systems, and iconography principles to create cohesive visual designs. Use when establishing design tokens, building ... | wshobson/agents |
+| [visual-explainer](visual-explainer/SKILL.md) | Generate self-contained HTML visual explanations for systems, code changes, plans, data, and technical concepts. Use for diagrams, architecture overviews, di... | nicobailon/visual-explainer |
 | [visual-hierarchy](visual-hierarchy/SKILL.md) | Establish clear visual hierarchy through size, weight, color, spacing, and positioning. | infrasity-labs/dev-gtm-claude-skills |
 | [von-restorff-effect](von-restorff-effect/SKILL.md) | Apply the Von Restorff Effect to make the most important element distinctly different from its surroundings. | infrasity-labs/dev-gtm-claude-skills |
 | [web-component-design](web-component-design/SKILL.md) | Master React, Vue, and Svelte component patterns including CSS-in-JS, composition strategies, and reusable component architecture. Use when building UI compo... | wshobson/agents |

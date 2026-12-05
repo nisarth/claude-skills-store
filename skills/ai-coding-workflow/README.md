@@ -2,13 +2,14 @@
 
 Agentic dev workflow: planning, TDD, debugging, code review, worktrees
 
-65 skills.
+70 skills.
 
 <!-- skills-index:start -->
 | Skill | What it does | Source |
 |---|---|---|
 | [agents-md](agents-md/SKILL.md) | Creates and maintains concise AGENTS.md and CLAUDE.md project instruction files. Use when asked to create AGENTS.md, update AGENTS.md, maintain agent docs, s... | getsentry/skills |
 | [brainstorming](brainstorming/SKILL.md) | You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in s... | obra/superpowers |
+| [c4-architecture](c4-architecture/SKILL.md) | Generate architecture documentation using C4 model Mermaid diagrams. Use when asked to create architecture diagrams, document system architecture, visualize ... | softaworks/agent-toolkit |
 | [ci-cd-and-automation](ci-cd-and-automation/SKILL.md) | Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test ... | addyosmani/agent-skills |
 | [claude-settings-audit](claude-settings-audit/SKILL.md) | Analyze a repository to generate recommended Claude Code settings.json permissions. Use when setting up a new project, auditing existing settings, or determi... | getsentry/skills |
 | [code-review-and-quality](code-review-and-quality/SKILL.md) | Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to ... | addyosmani/agent-skills |
@@ -19,6 +20,7 @@ Agentic dev workflow: planning, TDD, debugging, code review, worktrees
 | [commit](commit/SKILL.md) | Use for every request to commit changes or draft a commit message. Creates Sentry-style conventional commits with issue references. | getsentry/skills |
 | [constraint-driven-development](constraint-driven-development/SKILL.md) | Establishes a project's quality bar as a written contract and stops agents quietly lowering it. Interviews the user on which dimensions matter, supplies sane... | addyosmani/agent-skills |
 | [context-engineering](context-engineering/SKILL.md) | Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when you need to configu... | addyosmani/agent-skills |
+| [database-schema-designer](database-schema-designer/SKILL.md) | Design robust, scalable database schemas for SQL and NoSQL databases. Provides normalization guidelines, indexing strategies, migration patterns, constraint ... | softaworks/agent-toolkit |
 | [debugging-and-error-recovery](debugging-and-error-recovery/SKILL.md) | Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you... | addyosmani/agent-skills |
 | [deprecation-and-migration](deprecation-and-migration/SKILL.md) | Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when mi... | addyosmani/agent-skills |
 | [diagnosing-bugs](diagnosing-bugs/SKILL.md) | Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports something broken/throwing/failing/slow. | mattpocock/skills |
@@ -45,8 +47,11 @@ Agentic dev workflow: planning, TDD, debugging, code review, worktrees
 | [pr-writer](pr-writer/SKILL.md) | Create or refresh reviewer-facing PR titles and descriptions. Use when opening a PR, updating its title or body, or preparing branch changes for review. | getsentry/skills |
 | [prompt-optimizer](prompt-optimizer/SKILL.md) | Creates, optimizes, and iteratively refines agent prompts, system prompts, developer prompts, and reusable prompt templates. Use when asked to improve a prom... | getsentry/skills |
 | [prototype](prototype/SKILL.md) | Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what ... | mattpocock/skills |
+| [react-useeffect](react-useeffect/SKILL.md) | React useEffect best practices from official docs. Use when writing/reviewing useEffect, useState for derived values, data fetching, or state synchronization... | softaworks/agent-toolkit |
 | [receiving-code-review](receiving-code-review/SKILL.md) | Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technic... | obra/superpowers |
+| [reducing-entropy](reducing-entropy/SKILL.md) | Manual-only skill for minimizing total codebase size. Only activate when explicitly requested by user. Measures success by final code amount, not effort. Bia... | softaworks/agent-toolkit |
 | [requesting-code-review](requesting-code-review/SKILL.md) | Use when completing tasks, implementing major features, or before merging to verify work meets requirements | obra/superpowers |
+| [requirements-clarity](requirements-clarity/SKILL.md) | Clarify ambiguous requirements through focused dialogue before implementation. Use when requirements are unclear, features are complex (>2 days), or involve ... | softaworks/agent-toolkit |
 | [research-mp](research-mp/SKILL.md) | Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched... | mattpocock/skills |
 | [retro](retro/SKILL.md) | Conduct a retrospective on a coding session. | mattpocock/skills |
 | [security-and-hardening](security-and-hardening/SKILL.md) | Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or exte... | addyosmani/agent-skills |

@@ -1,0 +1,52 @@
+# Top Picks: skills known for outstanding output
+
+The store has 1100+ skills. These are the ones the community installs most or that specifically target output quality, as of December 2026. Popularity comes from public install leaderboards and GitHub stars, which measure use, not proven quality, so try them on your own work.
+
+## Use these on almost every task
+| Skill | Creator | Why it stands out |
+|---|---|---|
+| `quality-gate` | this store | Runs the best polish skills below as a final check before anything is handed over |
+| `skills-router` / `find-skills` | this store / Vercel | Finds the right skill instead of improvising |
+| `humanizer` | blader | Removes AI tells from any writing; one of the most recommended writing skills |
+| `stop-slop` | Hardik Pandya | Cuts filler, hedging and cliches |
+| `grill-me`, `grilling` | Matt Pocock | Questions your plan hard before work starts; among the most installed skills |
+| `brainstorming`, `writing-plans`, `verification-before-completion` | obra/superpowers | Plan first, prove it works before saying done |
+
+## Design and frontend
+| Skill | Creator | Why |
+|---|---|---|
+| `frontend-design` | Anthropic | Distinctive UI instead of generic AI layouts; top installed design skill |
+| `taste-skill` | Leonxlnx | Anti-generic design rules, very widely starred |
+| `impeccable` | Paul Bakaus | Detailed design quality system |
+| `ui-ux-pro-max` | nextlevelbuilder | Styles, palettes, font pairings, stack guidance |
+| `web-design-guidelines` | Vercel | Audits UI against 100+ UX and accessibility rules |
+| `frontend-slides`, `visual-explainer` | Zara Zhang, Nico Bailon | Beautiful HTML slides and visual explanations |
+| `agent-browser` | Vercel | Real browser automation for checking what you built (needs its CLI installed) |
+
+## Engineering
+| Skill | Creator | Why |
+|---|---|---|
+| `tdd`, `improve-codebase-architecture`, `diagnosing-bugs` | Matt Pocock | Very widely installed engineering skills |
+| `systematic-debugging`, `test-driven-development` | obra/superpowers | Disciplined debugging and testing |
+| `find-bugs`, `security-review`, `code-simplifier` | Sentry | Review skills used on a large production codebase |
+| `react-best-practices` | Vercel | Performance rules for React and Next.js |
+
+## Writing and marketing
+`copywriting`, `seo-audit`, `ai-seo`, `cro` (Corey Haines marketingskills), `writing-clearly-and-concisely`, `professional-communication` (softaworks), `google-ads`, `wasted-spend-finder` (claude-marketing).
+
+## Worth installing as plugins (not copied here)
+These depend on their own tools, agents or binaries, so they work best installed whole from the original repos:
+| Plugin | Repo | What it adds |
+|---|---|---|
+| gstack | [garrytan/gstack](https://github.com/garrytan/gstack) | Garry Tan's full workflow: office hours, CEO/design plan reviews, QA with a real browser, ship and deploy |
+| Compound Engineering | [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) | Every's plan, work, review, compound loop with many review agents |
+| Knowledge Work Plugins | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | Anthropic's role plugins (many of their skills are already in this store) |
+| Official plugin directory | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | feature-dev, plugin-dev, hookify, code-review, claude-code-setup |
+
+Installing a plugin needs your OK first (workspace rule 12).
+
+## How to try a skill fairly
+1. Pick a real task you have done before
+2. Run it once without the skill and once with it
+3. Compare on what matters (accuracy, design quality, time saved), not on length
+4. Keep the skills that win; `skill-judge` can rate a skill's own instructions

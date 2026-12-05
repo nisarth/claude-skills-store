@@ -2,7 +2,7 @@
 
 Logos, brand identity kits, brand guidelines, color palettes, themes, icons, banners
 
-13 skills.
+15 skills.
 
 <!-- skills-index:start -->
 | Skill | What it does | Source |
@@ -16,7 +16,9 @@ Logos, brand identity kits, brand guidelines, color palettes, themes, icons, ban
 | [canvas-design](canvas-design/SKILL.md) | Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art... | anthropics/skills |
 | [color-palette](color-palette/SKILL.md) | Generate complete, accessible colour palettes from a single brand hex. Produces 11-shade scale (50-950), semantic tokens, dark mode variants, Tailwind v4 CSS... | jezweb/claude-skills |
 | [design](design/SKILL.md) | Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate iden... | nextlevelbuilder/ui-ux-pro-max-skill |
+| [domain-name-brainstormer](domain-name-brainstormer/SKILL.md) | Generates creative domain name ideas for your project and checks availability across multiple TLDs (.com, .io, .dev, .ai, etc.). Saves hours of brainstorming... | softaworks/agent-toolkit |
 | [favicon-gen](favicon-gen/SKILL.md) | Generate custom favicons from logos, text, or brand colours. Produces favicon.svg, favicon.ico, apple-touch-icon.png, icon-192/512.png, and web manifest. Use... | jezweb/claude-skills |
 | [icon-set-generator](icon-set-generator/SKILL.md) | Generate cohesive, project-specific SVG icon sets for websites and applications. Use this skill whenever the user needs custom icons, an icon set for a websi... | jezweb/claude-skills |
 | [logo-design](logo-design/SKILL.md) | Design a professional logo from a brief and deliver production-ready SVG files, color and mono variants, favicon and social sizes, and a one-page usage guide... | store original |
+| [naming-analyzer](naming-analyzer/SKILL.md) | Suggest better variable, function, and class names based on context and conventions. | softaworks/agent-toolkit |
 | [theme-factory](theme-factory/SKILL.md) | Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors... | anthropics/skills |

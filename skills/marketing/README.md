@@ -32,7 +32,7 @@ cp skills/marketing/campaign-plan/SKILL.md ~/.claude/commands/campaign-plan.md
 ```
 
 <!-- skills-index:start -->
-## Full Skill Index (115)
+## Full Skill Index (117)
 
 | Skill | What it does | Source |
 |---|---|---|
@@ -91,6 +91,7 @@ cp skills/marketing/campaign-plan/SKILL.md ~/.claude/commands/campaign-plan.md
 | [events](events/SKILL.md) | When the user wants to plan, run, sponsor, or speak at events, or asks whether an event or booth is worth the money: webinars, conferences, booths, meetups, ... | coreyhaines31/marketingskills |
 | [facebook-ads](facebook-ads/SKILL.md) | Meta Ads (Facebook & Instagram) platform expertise. Audit campaigns, audiences, creative strategy, pixel tracking, and CAPI. Use when the user asks about Fac... | thatrebeccarae/claude-marketing |
 | [free-tools](free-tools/SKILL.md) | When the user wants to plan or build a free tool as marketing, or asks whether a tool idea is worth building or which one to pick: calculators, graders, gene... | coreyhaines31/marketingskills |
+| [game-changing-features](game-changing-features/SKILL.md) | Find 10x product opportunities and high-leverage improvements. Use when user wants strategic product thinking, mentions '10x', wants to find high-impact feat... | softaworks/agent-toolkit |
 | [google-ads](google-ads/SKILL.md) | Google Ads platform expertise. Audit campaigns, keywords, audiences, bidding, and conversion tracking. Use when the user asks about Google Ads, PPC, search a... | thatrebeccarae/claude-marketing |
 | [google-analytics](google-analytics/SKILL.md) | Analyze Google Analytics data, review website performance metrics, identify traffic patterns, and suggest data-driven improvements. Use when the user asks ab... | thatrebeccarae/claude-marketing |
 | [google-tag-manager](google-tag-manager/SKILL.md) | Google Tag Manager expertise. Audit GTM containers, design tag and trigger architecture, debug firing issues, implement consent mode v2, and advise on server... | thatrebeccarae/claude-marketing |
@@ -116,6 +117,7 @@ cp skills/marketing/campaign-plan/SKILL.md ~/.claude/commands/campaign-plan.md
 | [marketing-plan](marketing-plan/SKILL.md) | When the user wants a full marketing or go-to-market plan for a client, an advised company, or their own product, or asks how to sequence or prioritize sever... | coreyhaines31/marketingskills |
 | [marketing-psychology](marketing-psychology/SKILL.md) | When the user wants to apply psychology to marketing, or asks why buyers behave or value things as they do, or whether a persuasion tactic is honest: biases,... | coreyhaines31/marketingskills |
 | [marketing-strategy-pmm](marketing-strategy-pmm/SKILL.md) | Use for product positioning, ICP, competitive battlecards or a go-to-market plan, before drafting. Applies April Dunford's positioning method and produces th... | alirezarezvani/claude-skills |
+| [meme-factory](meme-factory/SKILL.md) | Generate memes using the memegen.link API. Use when users request memes, want to add humor to content, or need visual aids for social media. Supports 100+ po... | softaworks/agent-toolkit |
 | [microsoft-ads](microsoft-ads/SKILL.md) | Microsoft Advertising (Bing Ads) platform expertise. Audit campaigns, keywords, audiences, and UET tracking. Use when the user asks about Microsoft Ads, Bing... | thatrebeccarae/claude-marketing |
 | [offers](offers/SKILL.md) | When the user wants to design or improve the offer itself, or asks why it isn't selling or how to add urgency honestly: value stacking, bonuses, guarantees, ... | coreyhaines31/marketingskills |
 | [onboarding-ch](onboarding-ch/SKILL.md) | When the user wants better onboarding and activation, or asks why new users don't stick or what the first session should do: first-run experience, aha moment... | coreyhaines31/marketingskills |

@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="#categories"><img src="https://img.shields.io/badge/skills-1126%2B-blue" alt="Skills"></a>
+  <a href="#categories"><img src="https://img.shields.io/badge/skills-1164%2B-blue" alt="Skills"></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-31-green" alt="Categories"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-yellow" alt="License"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs Welcome"></a>
@@ -65,8 +65,8 @@ Skills live in `~/.claude/commands/` (global) or `.claude/commands/` (project-sp
 | [Engineering](skills/engineering/) | 20 | Code review, architecture, debugging, CI/CD, security, testing |
 | [Data](skills/data/) | 12 | Analysis, dashboards, SQL, visualization, statistics, ETL |
 | [Product Management](skills/product-management/) | 12 | Specs, roadmaps, sprints, brainstorming, metrics, research |
-| [Design](skills/design/) | 118 | UX copy, accessibility, design systems, critique, handoff |
-| [Marketing](skills/marketing/) | 115 | Campaigns, content, email sequences, SEO, competitive analysis |
+| [Design](skills/design/) | 125 | UX copy, accessibility, design systems, critique, handoff |
+| [Marketing](skills/marketing/) | 117 | Campaigns, content, email sequences, SEO, competitive analysis |
 | [Sales](skills/sales/) | 11 | Outreach, pipeline, forecasting, call prep, competitive intel |
 | [Finance](skills/finance/) | 9 | Statements, journal entries, reconciliation, SOX, variance |
 | [Customer Support](skills/customer-support/) | 7 | Triage, escalation, KB articles, response drafting |
@@ -74,20 +74,20 @@ Skills live in `~/.claude/commands/` (global) or `.claude/commands/` (project-sp
 | [Legal](skills/legal/) | 10 | Contract review, compliance, NDA triage, risk assessment |
 | [Operations](skills/operations/) | 11 | Runbooks, process docs, capacity planning, risk, vendor review |
 | [SEO](skills/seo/) | 56 | Audits, keyword research, content briefs, technical SEO |
-| [Productivity](skills/productivity/) | 15 | Task management, meeting notes, daily planning, focus mode |
-| [DevTools](skills/devtools/) | 7 | Skill creation, MCP servers, prompt engineering, agents |
+| [Productivity](skills/productivity/) | 22 | Task management, meeting notes, daily planning, focus mode |
+| [DevTools](skills/devtools/) | 13 | Skill creation, MCP servers, prompt engineering, agents |
 | [Bio-Research](skills/bio-research/) | 6 | Single-cell RNA, Nextflow, scientific problem selection |
 | [Brand Voice](skills/brand-voice/) | 3 | Brand discovery, voice enforcement, guideline generation |
-| [Writing](skills/writing/) | 44 | Blog posts, technical writing, newsletters, academic papers |
+| [Writing](skills/writing/) | 49 | Blog posts, technical writing, newsletters, academic papers |
 | [Education](skills/education/) | 5 | Lesson planning, quizzes, tutoring, curriculum design |
 | [WordPress](skills/wordpress/) | 80 | Themes, plugins, blocks, WP-CLI, REST, WooCommerce, security, website build playbook |
 | [WordPress Page Builders](skills/wordpress-page-builders/) | 55 | Elementor, Bricks, Divi, Oxygen, Breakdance builds and migrations |
-| [Web Development](skills/web-development/) | 57 | Frontend design, UI/UX, React, Next.js, testing, accessibility, deploy |
+| [Web Development](skills/web-development/) | 59 | Frontend design, UI/UX, React, Next.js, testing, accessibility, deploy |
 | [AI Agents](skills/ai-agents/) | 33 | Agent orchestration, context engineering, multi-agent patterns, memory, evals |
 | [AI Automation](skills/ai-automation/) | 40 | n8n workflows, MCP servers, Claude API |
-| [AI Coding Workflow](skills/ai-coding-workflow/) | 65 | Plans, TDD, debugging, code review, worktrees |
-| [Research](skills/research/) | 20 | Deep web research, market and product research, dossiers, transcripts |
-| [Branding & Design](skills/branding-design/) | 13 | Logo design, brand identity kits, palettes, themes, icons, banners |
+| [AI Coding Workflow](skills/ai-coding-workflow/) | 70 | Plans, TDD, debugging, code review, worktrees |
+| [Research](skills/research/) | 22 | Deep web research, market and product research, dossiers, transcripts |
+| [Branding & Design](skills/branding-design/) | 15 | Logo design, brand identity kits, palettes, themes, icons, banners |
 | [Images](skills/images/) | 17 | AI image generation and editing, infographics, optimization, GIFs |
 | [Video](skills/video/) | 24 | Remotion, FFmpeg, AI voice, video strategy, production pipeline |
 | [Ecommerce](skills/ecommerce/) | 181 | Shopify, Etsy, eBay, Amazon, TikTok Shop growth, pricing, Stripe payments |
@@ -98,11 +98,14 @@ Skills live in `~/.claude/commands/` (global) or `.claude/commands/` (project-sp
 
 ## Start Here: Playbook Skills
 
+Also see [docs/TOP-PICKS.md](docs/TOP-PICKS.md) for the most popular, highest-output skills by creator.
+
 Original orchestration skills that chain the specialist skills into complete workflows:
 
 | Skill | Use it for |
 |-------|-----------|
 | [skills-router](skills/devtools/skills-router/) | Finds the best skills for any task from the full index |
+| [quality-gate](skills/devtools/quality-gate/) | Final polish: humanizer, stop-slop, taste, review and verification passes |
 | [website-build-playbook](skills/wordpress/website-build-playbook/) | Plan, design, build, optimize and launch a website (WordPress or other) |
 | [brand-identity-kit](skills/branding-design/brand-identity-kit/) | Full brand system: strategy, logo, colors, type, voice, templates |
 | [logo-design](skills/branding-design/logo-design/) | Logo concepts as clean SVG plus favicon, variants and usage guide |

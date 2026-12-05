@@ -2,12 +2,13 @@
 
 Frontend design, UI/UX, React and Next.js, testing, accessibility, deployment
 
-57 skills.
+59 skills.
 
 <!-- skills-index:start -->
 | Skill | What it does | Source |
 |---|---|---|
 | [accessibility-engineering](accessibility-engineering/SKILL.md) | Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running ... | addyosmani/agent-skills |
+| [agent-browser](agent-browser/SKILL.md) | Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking ... | vercel-labs/agent-browser |
 | [api-and-interface-design](api-and-interface-design/SKILL.md) | Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, def... | addyosmani/agent-skills |
 | [api-designer](api-designer/SKILL.md) | Use when designing REST or GraphQL APIs, creating OpenAPI specifications, or planning API architecture. Invoke for resource modeling, versioning strategies, ... | Jeffallan/claude-skills |
 | [brand-landingpage](brand-landingpage/SKILL.md) | Brand-first landing page designer - runs a brand-identity interview (colors, typography, shape language), then generates and iterates on a polished landing p... | wshobson/agents |
@@ -54,6 +55,7 @@ Frontend design, UI/UX, React and Next.js, testing, accessibility, deployment
 | [tailwind-design-system](tailwind-design-system/SKILL.md) | Build scalable design systems with Tailwind CSS v4, design tokens, component libraries, and responsive patterns. Use when creating component libraries, imple... | wshobson/agents |
 | [tailwind-theme-builder](tailwind-theme-builder/SKILL.md) | Set up Tailwind v4 + shadcn/ui themed UI with dark mode. Install deps, configure CSS variables via @theme inline, wire dark mode toggle, verify. Use whenever... | jezweb/claude-skills |
 | [taste-design](taste-design/SKILL.md) | Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-generic UI standards - strict typography,... | google-labs-code/stitch-skills |
+| [taste-skill](taste-skill/SKILL.md) | tasteskill 2.5.1, the anti-slop frontend skill. Builds professional company websites at the level of figma.com and x.ai: plain copy in a voice of its own, on... | leonxlnx/taste-skill |
 | [test-master](test-master/SKILL.md) | Generates test files, creates mocking strategies, analyzes code coverage, designs test architectures, and produces test plans and defect reports across funct... | Jeffallan/claude-skills |
 | [ui-styling](ui-styling/SKILL.md) | Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based v... | nextlevelbuilder/ui-ux-pro-max-skill |
 | [ui-ux-pro-max](ui-ux-pro-max/SKILL.md) | UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages,... | nextlevelbuilder/ui-ux-pro-max-skill |

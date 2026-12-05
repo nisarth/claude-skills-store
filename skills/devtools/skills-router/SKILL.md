@@ -38,6 +38,7 @@ Name the domain(s) and the deliverable. Big tasks usually span several domains (
 | Payments | `stripe-best-practices`, `stripe-integration` |
 | App backend (Firebase, Supabase, Cloudflare) | `firebase-basics`, `supabase`, `cloudflare` |
 | Mobile app | `expo-overview`, `react-native-best-practices` |
+| Final polish on any deliverable | `quality-gate` (runs `humanizer`, `stop-slop`, `taste-skill`, review skills) |
 | Coding discipline (plans, TDD, debugging) | `using-superpowers`, `writing-plans`, `systematic-debugging`, `tdd` |
 
 ### Step 3: Search the index
@@ -47,7 +48,7 @@ Name the domain(s) and the deliverable. Big tasks usually span several domains (
 Return 3 to 8 skills in order of use, one line each on why. When two skills overlap (names ending in a source suffix such as `-jr`, `-cs`, `-ch` are alternates), prefer the one marked official, then the more specific one.
 
 ### Step 5: Load and follow
-Load each skill when its step starts, not all at once, to keep context lean.
+Load each skill when its step starts, not all at once, to keep context lean. Finish with `quality-gate`. For the most popular, highest-output picks see `docs/TOP-PICKS.md` in the store.
 
 ## Output Format
 ```

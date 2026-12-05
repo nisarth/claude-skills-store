@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.2.0] - 2026-12-05
+
+### Added
+- 37 skills from top creators: humanizer (blader), stop-slop, taste-skill, find-skills and agent-browser (Vercel), Obsidian skills (kepano), frontend-slides, visual-explainer, softaworks agent-toolkit picks
+- quality-gate skill: final polish pass using the best output-quality skills
+- docs/TOP-PICKS.md: most popular, highest-output skills and recommended plugins (gstack, Compound Engineering)
+- Importer supports repos whose SKILL.md sits at the repo root
+
 ## [2.1.0] - 2026-12-04
 
 ### Added
