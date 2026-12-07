@@ -1446,6 +1446,121 @@
    "include": [
     "game-changing-features"
    ]
+  },
+  {
+   "id": "conor",
+   "repo": "conorbronsdon/avoid-ai-writing",
+   "license": "MIT",
+   "tier": "community",
+   "category": "humanize",
+   "base": "skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "timo",
+   "repo": "timolabs-ai/claude-humanize-skill",
+   "license": "MIT",
+   "tier": "community",
+   "category": "humanize",
+   "base": "",
+   "include": [
+    "*"
+   ],
+   "as": "humanize-business-prose"
+  },
+  {
+   "id": "humanizalo",
+   "repo": "Hainrixz/humanizalo",
+   "license": "MIT",
+   "tier": "community",
+   "category": "humanize",
+   "base": "",
+   "include": [
+    "*"
+   ],
+   "as": "humanizalo"
+  },
+  {
+   "id": "lguz",
+   "repo": "lguz/humanize-writing-skill",
+   "license": "MIT",
+   "tier": "community",
+   "category": "humanize",
+   "base": "skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "jpegg",
+   "repo": "jpeggdev/humanize-writing",
+   "license": "MIT",
+   "tier": "community",
+   "category": "humanize",
+   "base": "",
+   "include": [
+    "*"
+   ],
+   "as": "humanize-writing"
+  },
+  {
+   "id": "unslop",
+   "repo": "jlwin/unslop_ai",
+   "license": "MIT",
+   "tier": "community",
+   "category": "humanize",
+   "base": "skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "antislop",
+   "repo": "aplaceforallmystuff/the-antislop",
+   "license": "MIT",
+   "tier": "community",
+   "category": "humanize",
+   "base": "skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "tseltze",
+   "repo": "tseltze/ai_humanizer",
+   "license": "MIT",
+   "tier": "community",
+   "category": "humanize",
+   "base": "",
+   "include": [
+    "*"
+   ],
+   "as": "ai-humanizer"
+  },
+  {
+   "id": "wsh",
+   "repo": "wshobson/agents",
+   "license": "MIT",
+   "tier": "community",
+   "category": "humanize",
+   "base": "plugins/avoid-ai-writing/skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "youmind",
+   "repo": "YouMind-OpenLab/ai-image-prompts-skill",
+   "license": "MIT",
+   "tier": "community",
+   "category": "images",
+   "base": "",
+   "include": [
+    "*"
+   ],
+   "as": "ai-image-prompts"
   }
  ],
  "_archived": {

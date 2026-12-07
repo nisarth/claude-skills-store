@@ -22,6 +22,7 @@ Writing, UI or web page, code, research or report, image or video, or a mix. Run
 ## Step 2: Run the matching passes
 
 ### Writing (copy, posts, emails, docs, reports)
+For anything that must read as made by a real person, run `human-touch` first (it picks the right humanize skill per medium).
 1. `humanizer`: remove AI tells (forced triads, "not X but Y" contrasts, staged openers, inflated claims, one-line zingers)
 2. `stop-slop`: cut filler, hedges and cliches
 3. `writing-clearly-and-concisely`: shorter sentences, active voice, concrete nouns

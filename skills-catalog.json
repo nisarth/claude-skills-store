@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "totalSkills": 1162,
-  "categories": 31,
+  "totalSkills": 1179,
+  "categories": 32,
   "skills": [
     {
       "name": "advanced-evaluation",
@@ -6968,6 +6968,179 @@
       "addedDate": "2026-04-12"
     },
     {
+      "name": "ai-humanizer",
+      "category": "humanize",
+      "path": "skills/humanize/ai-humanizer/SKILL.md",
+      "description": "Remove signs of AI-generated writing from text. Use when editing or reviewing text to make it sound more natural and human-written. Based on Wikipedia's comprehensive \"Signs of AI writing\" guide. Detects and fixes patterns including: inflated symbolism, promotional language, superficial -ing analyse",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "tseltze/ai_humanizer",
+      "sourceUrl": "https://github.com/tseltze/ai_humanizer",
+      "license": "MIT"
+    },
+    {
+      "name": "ai-writing-detector",
+      "category": "humanize",
+      "path": "skills/humanize/ai-writing-detector/SKILL.md",
+      "description": "Use when the user asks to detect, scan, audit, score, or flag AI-writing patterns without rewriting the text, including requests for a deterministic local detector result when the host can execute Node.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "conorbronsdon/avoid-ai-writing",
+      "sourceUrl": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "license": "MIT"
+    },
+    {
+      "name": "antislop",
+      "category": "humanize",
+      "path": "skills/humanize/antislop/SKILL.md",
+      "description": "Detect and fix AI-generated writing patterns (slop). Comprehensive detection with 50+ patterns across 3 severity tiers, structure weighted above lexical tells, scoring system, and editor mode that directly fixes problems. Use when scanning any content for AI tells, auditing drafts before publishing,",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "aplaceforallmystuff/the-antislop",
+      "sourceUrl": "https://github.com/aplaceforallmystuff/the-antislop",
+      "license": "MIT"
+    },
+    {
+      "name": "avoid-ai-writing",
+      "category": "humanize",
+      "path": "skills/humanize/avoid-ai-writing/SKILL.md",
+      "description": "Audit and rewrite content to remove AI writing patterns (\"AI-isms\"). Use this skill when asked to \"remove AI-isms,\" \"clean up AI writing,\" \"edit writing for AI patterns,\" \"audit writing for AI tells,\" or \"make this sound less like AI.\" Supports a detect-only mode, an edit-in-place mode for files, a ",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "conorbronsdon/avoid-ai-writing",
+      "sourceUrl": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "license": "MIT"
+    },
+    {
+      "name": "avoid-ai-writing-router",
+      "category": "humanize",
+      "path": "skills/humanize/avoid-ai-writing-router/SKILL.md",
+      "description": "Use when a request combines AI-writing audit, structure audit, rewrite, file editing, voice preservation, false-positive interpretation, verification, or when the user invokes Avoid AI Writing without naming a mode.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "conorbronsdon/avoid-ai-writing",
+      "sourceUrl": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "license": "MIT"
+    },
+    {
+      "name": "avoid-ai-writing-wsh",
+      "category": "humanize",
+      "path": "skills/humanize/avoid-ai-writing-wsh/SKILL.md",
+      "description": "Audit and rewrite prose so it stops reading as machine-generated. Use this skill when asked to remove AI-isms, clean up AI writing, edit a draft for AI tells, audit a README, changelog, release note, PR description, or blog post for machine-sounding prose, or make text sound less like AI. Supports a",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "false-positive-reviewer",
+      "category": "humanize",
+      "path": "skills/humanize/false-positive-reviewer/SKILL.md",
+      "description": "Use when a user asks what AI-writing flags mean, whether detector output proves AI authorship, or wants a careful interpretation of possible false positives, especially for academic, hiring, publication, disciplinary, or other consequential decisions.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "conorbronsdon/avoid-ai-writing",
+      "sourceUrl": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "license": "MIT"
+    },
+    {
+      "name": "file-edit-in-place",
+      "category": "humanize",
+      "path": "skills/humanize/file-edit-in-place/SKILL.md",
+      "description": "Use when the user names a local file and explicitly asks to clean, rewrite, humanize, or remove AI-writing patterns in that file itself, with minimal targeted edits and post-edit verification.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "conorbronsdon/avoid-ai-writing",
+      "sourceUrl": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "license": "MIT"
+    },
+    {
+      "name": "human-touch",
+      "category": "humanize",
+      "path": "skills/humanize/human-touch/SKILL.md",
+      "description": "Make anything made with AI (writing, web pages, designs, images, video, voiceover, social posts, emails, code comments) look and feel like a skilled, dedicated person made it: real voice, specific detail, deliberate choices, none of the generic AI tells. Picks the right humanize skill per medium and",
+      "quality": "verified",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "name": "humanizalo",
+      "category": "humanize",
+      "path": "skills/humanize/humanizalo/SKILL.md",
+      "description": "Detects and eliminates 40 AI writing tells across vocabulary, structure, formatting, content inflation, and communication artifacts. Includes personality injection, 6-dimension scoring, and a self-audit loop. Use when editing or reviewing any text to make it sound unmistakably human.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "Hainrixz/humanizalo",
+      "sourceUrl": "https://github.com/Hainrixz/humanizalo",
+      "license": "MIT"
+    },
+    {
+      "name": "humanize-business-prose",
+      "category": "humanize",
+      "path": "skills/humanize/humanize-business-prose/SKILL.md",
+      "description": "Holistically rewrite AI-generated or AI-styled content so it reads like clear human-edited prose, including client-facing proposals, enterprise presentations, RFP responses, board materials, and business documents. Use when the user invokes /humanize, asks to \"humanize this\", \"make this sound human\"",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "timolabs-ai/claude-humanize-skill",
+      "sourceUrl": "https://github.com/timolabs-ai/claude-humanize-skill",
+      "license": "MIT"
+    },
+    {
+      "name": "humanize-writing",
+      "category": "humanize",
+      "path": "skills/humanize/humanize-writing/SKILL.md",
+      "description": "Use when the user wants text to sound more human, says writing sounds \"too AI\" or \"too ChatGPT,\" asks to humanize or rewrite a draft to feel natural, or shares content wanting it to feel authentic and less robotic. Also applies to LinkedIn posts, blog drafts, or emails where the user wants a more ge",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "lguz/humanize-writing-skill",
+      "sourceUrl": "https://github.com/lguz/humanize-writing-skill",
+      "license": "MIT"
+    },
+    {
+      "name": "humanize-writing-jpegg",
+      "category": "humanize",
+      "path": "skills/humanize/humanize-writing-jpegg/SKILL.md",
+      "description": "Remove signs of AI-generated writing from text. Use when the user mentions 'sounds like AI,' 'too robotic,' 'humanize this,' 'make it sound human,' 'de-AI this,' 'sounds like ChatGPT,' 'make it natural,' or 'doesn't sound like a person wrote it.' Detects and fixes AI writing patterns including infla",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "jpeggdev/humanize-writing",
+      "sourceUrl": "https://github.com/jpeggdev/humanize-writing",
+      "license": "MIT"
+    },
+    {
+      "name": "preservation-verifier",
+      "category": "humanize",
+      "path": "skills/humanize/preservation-verifier/SKILL.md",
+      "description": "Use when the user provides an original and rewritten version, asks whether a rewrite preserved protected content, or wants a deterministic check for code, frontmatter, quotes, tables, links, paths, numbers, headings, and residual AI-pattern regressions.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "conorbronsdon/avoid-ai-writing",
+      "sourceUrl": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "license": "MIT"
+    },
+    {
+      "name": "unslop",
+      "category": "humanize",
+      "path": "skills/humanize/unslop/SKILL.md",
+      "description": "Writing guardrail against AI slop in German and English. Apply automatically, without being asked, whenever you draft or revise prose that a person will send, post or publish and that runs longer than a few sentences: emails and replies, chat messages (Slack, Teams), LinkedIn and other social posts,",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "jlwin/unslop_ai",
+      "sourceUrl": "https://github.com/jlwin/unslop_ai",
+      "license": "MIT"
+    },
+    {
+      "name": "voice-preserving-rewriter",
+      "category": "humanize",
+      "path": "skills/humanize/voice-preserving-rewriter/SKILL.md",
+      "description": "Use when the user asks to rewrite, humanize, clean up, or remove AI-isms from text while preserving the writer's voice, facts, intent, structure, register, and protected material.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "conorbronsdon/avoid-ai-writing",
+      "sourceUrl": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "license": "MIT"
+    },
+    {
       "name": "ai-image-generator",
       "category": "images",
       "path": "skills/images/ai-image-generator/SKILL.md",
@@ -6979,6 +7152,17 @@
       ],
       "source": "jezweb/claude-skills",
       "sourceUrl": "https://github.com/jezweb/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "ai-image-prompts",
+      "category": "images",
+      "path": "skills/images/ai-image-prompts/SKILL.md",
+      "description": "Recommend curated prompts from a 10,000+ real-world image generation prompt library. Works with ANY AI image model - Nano Banana Pro, Nano Banana 2, Seedream 5.0, GPT Image 1.5, Midjourney, DALL-E 3, Flux, Stable Diffusion, and more.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "YouMind-OpenLab/ai-image-prompts-skill",
+      "sourceUrl": "https://github.com/YouMind-OpenLab/ai-image-prompts-skill",
       "license": "MIT"
     },
     {

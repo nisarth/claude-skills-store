@@ -2,12 +2,13 @@
 
 AI image generation and editing, infographics, optimization, GIFs
 
-17 skills.
+18 skills.
 
 <!-- skills-index:start -->
 | Skill | What it does | Source |
 |---|---|---|
 | [ai-image-generator](ai-image-generator/SKILL.md) | Generate AI images using Gemini or GPT APIs directly. Covers model selection (Gemini for scenes; GPT Image 2 for text rendering, batch variations, multi-refe... | jezweb/claude-skills |
+| [ai-image-prompts](ai-image-prompts/SKILL.md) | Recommend curated prompts from a 10,000+ real-world image generation prompt library. Works with ANY AI image model - Nano Banana Pro, Nano Banana 2, Seedream... | YouMind-OpenLab/ai-image-prompts-skill |
 | [baoyu-article-illustrator](baoyu-article-illustrator/SKILL.md) | Analyzes article structure, identifies positions requiring visual aids, generates illustrations with Type × Style × Palette three-dimension approach. Use whe... | JimLiu/baoyu-skills |
 | [baoyu-comic](baoyu-comic/SKILL.md) | Knowledge comic creator supporting multiple art styles and tones. Creates original educational comics with detailed panel layouts and batch-capable image gen... | JimLiu/baoyu-skills |
 | [baoyu-compress-image](baoyu-compress-image/SKILL.md) | Compresses images to WebP (default) or PNG with automatic tool selection. Use when user asks to "compress image", "optimize image", "convert to webp", or red... | JimLiu/baoyu-skills |

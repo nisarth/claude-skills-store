@@ -30,12 +30,12 @@ $RepoDir = Split-Path -Parent (Split-Path -Parent $MyInvocation.MyCommand.Path)
 $SkillsDir = Join-Path $RepoDir "skills"
 
 $Presets = @{
-    "core"      = @{ Skill = @("skills-router", "website-build-playbook", "brand-identity-kit", "logo-design", "deep-web-research", "agent-team-orchestration", "digital-marketing-playbook", "video-production-pipeline", "image-asset-pipeline", "ecommerce-growth-playbook", "quality-gate", "humanizer", "stop-slop", "grill-me", "find-skills"); Category = @() }
+    "core"      = @{ Skill = @("skills-router", "website-build-playbook", "brand-identity-kit", "logo-design", "deep-web-research", "agent-team-orchestration", "digital-marketing-playbook", "video-production-pipeline", "image-asset-pipeline", "ecommerce-growth-playbook", "quality-gate", "human-touch", "humanizer", "stop-slop", "grill-me", "find-skills"); Category = @() }
     "website"   = @{ Skill = @("skills-router", "brand-identity-kit", "logo-design", "image-asset-pipeline"); Category = @("wordpress", "web-development", "seo") }
-    "marketing" = @{ Skill = @("skills-router", "deep-web-research"); Category = @("marketing", "seo", "writing", "brand-voice") }
+    "marketing" = @{ Skill = @("skills-router", "deep-web-research"); Category = @("marketing", "seo", "writing", "brand-voice", "humanize") }
     "ecommerce" = @{ Skill = @("skills-router", "image-asset-pipeline", "digital-marketing-playbook"); Category = @("ecommerce") }
     "apps"      = @{ Skill = @("skills-router"); Category = @("web-development", "app-platforms", "mobile-apps", "ai-coding-workflow") }
-    "creative"  = @{ Skill = @("skills-router"); Category = @("branding-design", "design", "images", "video") }
+    "creative"  = @{ Skill = @("skills-router"); Category = @("branding-design", "design", "images", "video", "humanize") }
     "agents"    = @{ Skill = @("skills-router", "deep-web-research"); Category = @("ai-agents", "ai-automation", "ai-coding-workflow", "research") }
     "all"       = @{ Skill = @(); Category = @(Get-ChildItem $SkillsDir -Directory | ForEach-Object Name) }
 }

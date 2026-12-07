@@ -4,8 +4,8 @@
 </p>
 
 <p align="center">
-  <a href="#categories"><img src="https://img.shields.io/badge/skills-1164%2B-blue" alt="Skills"></a>
-  <a href="#categories"><img src="https://img.shields.io/badge/categories-31-green" alt="Categories"></a>
+  <a href="#categories"><img src="https://img.shields.io/badge/skills-1179%2B-blue" alt="Skills"></a>
+  <a href="#categories"><img src="https://img.shields.io/badge/categories-32-green" alt="Categories"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-yellow" alt="License"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs Welcome"></a>
 </p>
@@ -65,7 +65,7 @@ Skills live in `~/.claude/commands/` (global) or `.claude/commands/` (project-sp
 | [Engineering](skills/engineering/) | 20 | Code review, architecture, debugging, CI/CD, security, testing |
 | [Data](skills/data/) | 12 | Analysis, dashboards, SQL, visualization, statistics, ETL |
 | [Product Management](skills/product-management/) | 12 | Specs, roadmaps, sprints, brainstorming, metrics, research |
-| [Design](skills/design/) | 125 | UX copy, accessibility, design systems, critique, handoff |
+| [Design](skills/design/) | 124 | UX copy, accessibility, design systems, critique, handoff |
 | [Marketing](skills/marketing/) | 117 | Campaigns, content, email sequences, SEO, competitive analysis |
 | [Sales](skills/sales/) | 11 | Outreach, pipeline, forecasting, call prep, competitive intel |
 | [Finance](skills/finance/) | 9 | Statements, journal entries, reconciliation, SOX, variance |
@@ -80,7 +80,7 @@ Skills live in `~/.claude/commands/` (global) or `.claude/commands/` (project-sp
 | [Brand Voice](skills/brand-voice/) | 3 | Brand discovery, voice enforcement, guideline generation |
 | [Writing](skills/writing/) | 49 | Blog posts, technical writing, newsletters, academic papers |
 | [Education](skills/education/) | 5 | Lesson planning, quizzes, tutoring, curriculum design |
-| [WordPress](skills/wordpress/) | 80 | Themes, plugins, blocks, WP-CLI, REST, WooCommerce, security, website build playbook |
+| [WordPress](skills/wordpress/) | 79 | Themes, plugins, blocks, WP-CLI, REST, WooCommerce, security, website build playbook |
 | [WordPress Page Builders](skills/wordpress-page-builders/) | 55 | Elementor, Bricks, Divi, Oxygen, Breakdance builds and migrations |
 | [Web Development](skills/web-development/) | 59 | Frontend design, UI/UX, React, Next.js, testing, accessibility, deploy |
 | [AI Agents](skills/ai-agents/) | 33 | Agent orchestration, context engineering, multi-agent patterns, memory, evals |
@@ -88,11 +88,12 @@ Skills live in `~/.claude/commands/` (global) or `.claude/commands/` (project-sp
 | [AI Coding Workflow](skills/ai-coding-workflow/) | 70 | Plans, TDD, debugging, code review, worktrees |
 | [Research](skills/research/) | 22 | Deep web research, market and product research, dossiers, transcripts |
 | [Branding & Design](skills/branding-design/) | 15 | Logo design, brand identity kits, palettes, themes, icons, banners |
-| [Images](skills/images/) | 17 | AI image generation and editing, infographics, optimization, GIFs |
+| [Images](skills/images/) | 18 | AI image generation and editing, infographics, optimization, GIFs |
 | [Video](skills/video/) | 24 | Remotion, FFmpeg, AI voice, video strategy, production pipeline |
 | [Ecommerce](skills/ecommerce/) | 181 | Shopify, Etsy, eBay, Amazon, TikTok Shop growth, pricing, Stripe payments |
 | [App Platforms](skills/app-platforms/) | 40 | Firebase, Supabase, Cloudflare Workers |
 | [Mobile Apps](skills/mobile-apps/) | 30 | Expo and React Native |
+| [Humanize](skills/humanize/) | 16 | Make AI-made writing, design, images and video read and look human |
 
 ---
 
@@ -105,6 +106,7 @@ Original orchestration skills that chain the specialist skills into complete wor
 | Skill | Use it for |
 |-------|-----------|
 | [skills-router](skills/devtools/skills-router/) | Finds the best skills for any task from the full index |
+| [human-touch](skills/humanize/human-touch/) | Make anything made with AI read and look like a dedicated person made it |
 | [quality-gate](skills/devtools/quality-gate/) | Final polish: humanizer, stop-slop, taste, review and verification passes |
 | [website-build-playbook](skills/wordpress/website-build-playbook/) | Plan, design, build, optimize and launch a website (WordPress or other) |
 | [brand-identity-kit](skills/branding-design/brand-identity-kit/) | Full brand system: strategy, logo, colors, type, voice, templates |

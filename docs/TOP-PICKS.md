@@ -12,6 +12,18 @@ The store has 1100+ skills. These are the ones the community installs most or th
 | `grill-me`, `grilling` | Matt Pocock | Questions your plan hard before work starts; among the most installed skills |
 | `brainstorming`, `writing-plans`, `verification-before-completion` | obra/superpowers | Plan first, prove it works before saying done |
 
+## Make it human (not AI-looking)
+| Skill | Creator | Why |
+|---|---|---|
+| `human-touch` | this store | One playbook for writing, web design, images, video, voice and code, with a human review checklist |
+| `humanizer` | blader | The most recommended writing de-AI skill |
+| `avoid-ai-writing` suite | Conor Bronsdon | Detect-only mode, rewrite mode, voice-preserving rewrite, false-positive review, meaning check |
+| `humanize-business-prose` | timolabs | Rewrites whole business documents (proposals, RFPs, decks), not sentence by sentence |
+| `unslop`, `antislop` | jlwin, aplaceforallmystuff | Guardrails while drafting so AI tells never get in (EN/DE) |
+| `humanizalo` | Hainrixz | 40 patterns, English and Spanish, self-audit loop |
+| `frontend-design-deslop`, `taste-skill` | samber, Leonxlnx | Web design that does not look AI generated |
+| `ai-image-prompts` | YouMind | Prompts from a 10,000+ real-world prompt library for natural-looking images |
+
 ## Design and frontend
 | Skill | Creator | Why |
 |---|---|---|

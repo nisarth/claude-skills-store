@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.4.0] - 2026-12-07
+
+### Added
+- New `humanize` category (16 skills): Conor Bronsdon's avoid-ai-writing suite, timolabs humanize-business-prose, humanizalo (EN/ES), humanize-writing (lguz, jpeggdev), unslop (EN/DE), antislop, ai-humanizer, wshobson avoid-ai-writing
+- `human-touch` playbook: makes AI-made writing, web design, images, video, voice and code look like a dedicated person made it, with honesty rules and a human review checklist
+- `ai-image-prompts` (YouMind): natural-looking image prompts from a 10,000+ prompt library
+- quality-gate, skills-router, presets and TOP-PICKS point to the humanize skills
+
 ## [2.3.0] - 2026-12-05
 
 ### Fixed

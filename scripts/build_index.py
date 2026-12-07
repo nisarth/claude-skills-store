@@ -27,6 +27,7 @@ CATEGORY_INFO = {
     "branding-design": "Logos, brand identity kits, brand guidelines, color palettes, themes, icons, banners",
     "images": "AI image generation and editing, infographics, optimization, GIFs",
     "video": "Remotion, FFmpeg, AI voice and video, video strategy and production pipeline",
+    "humanize": "Make AI-made work read and look human: remove AI writing tells, keep real voice, avoid generic AI design and imagery",
 }
 
 
