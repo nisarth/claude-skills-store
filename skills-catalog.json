@@ -1,8 +1,390 @@
 {
   "version": "1.0.0",
-  "totalSkills": 1179,
-  "categories": 32,
+  "totalSkills": 1241,
+  "categories": 34,
   "skills": [
+    {
+      "name": "client-health-dashboard",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/client-health-dashboard/SKILL.md",
+      "description": "Generates a comprehensive client health overview across all accounts. Reads CRM data, support tickets, usage metrics, billing, and engagement logs. Calculates health scores, trend direction, and RAG status per client. Outputs a sorted risk report with recommended actions.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "client-proposal-generator",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/client-proposal-generator/SKILL.md",
+      "description": "Generates full consulting proposals from a brief. Input client name, problem description, and rough scope. Outputs proposal.md with executive summary, problem statement, proposed approach, timeline, team, pricing tiers, and terms. Researches client company for personalization. Multiple pricing model",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "contract-analyzer",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/contract-analyzer/SKILL.md",
+      "description": "Review contracts for concerning clauses, extract key terms, compare to standard terms, and flag unusual provisions. Use when user needs contract review, legal document analysis, or agreement evaluation.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "contract-redliner",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/contract-redliner/SKILL.md",
+      "description": "Reads a contract and generates redline suggestions with replacement language. Identifies unfavorable terms, missing protections, ambiguous language, liability exposure, IP risks, termination traps, and auto-renewal gotchas. Produces a contract-review.md with clause-by-clause analysis, risk ratings, ",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "cowork-calendar-defrag",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/cowork-calendar-defrag/SKILL.md",
+      "description": "Audit your calendar with Cowork's calendar tools -- measure meeting load and fragmentation, identify which recurring meetings earn their slot, propose consolidations and focus blocks, and draft the diplomatic messages that reclaim your week.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "requires": [
+        "Cowork connectors (use local data instead)"
+      ],
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "cowork-expense-audit",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/cowork-expense-audit/SKILL.md",
+      "description": "Cowork-style sweep of a folder of receipts, statements, and expense exports -- categorizes every transaction, matches receipts to statement lines, flags policy violations and anomalies, and outputs a clean expense report plus a findings memo.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "requires": [
+        "Cowork connectors (use local data instead)"
+      ],
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "cowork-folder-organizer",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/cowork-folder-organizer/SKILL.md",
+      "description": "Cowork-style cleanup of a messy folder or shared drive -- classifies every file, proposes a target structure, renames to a consistent convention, deduplicates, and writes an index. Use on Downloads, Desktop, client folders, or team shared drives.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "requires": [
+        "Cowork connectors (use local data instead)"
+      ],
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "cowork-inbox-triage",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/cowork-inbox-triage/SKILL.md",
+      "description": "Daily inbox triage using Cowork's email write tools (Microsoft 365 or Gmail) -- classifies unread mail, drafts replies in your voice, flags what needs a decision, and schedules follow-ups. Built to run as a recurring Cowork scheduled task.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "requires": [
+        "Cowork connectors (use local data instead)"
+      ],
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "cowork-invoice-chaser",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/cowork-invoice-chaser/SKILL.md",
+      "description": "Point Cowork at your invoices and payments records -- builds an AR aging report, drafts escalating follow-up emails matched to each invoice's age and the client relationship, and runs as a weekly scheduled task so nothing slips past 30 days unnoticed.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "requires": [
+        "Cowork connectors (use local data instead)"
+      ],
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "cowork-qbr-builder",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/cowork-qbr-builder/SKILL.md",
+      "description": "Build a quarterly business review from a client folder -- reports, usage exports, support tickets, meeting notes, emails. Extracts delivered value with receipts, surfaces risks before the client does, and drafts the QBR narrative plus expansion asks. For agencies, consultancies, and CS teams.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "requires": [
+        "Cowork connectors (use local data instead)"
+      ],
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "cowork-rfp-response",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/cowork-rfp-response/SKILL.md",
+      "description": "Turn an RFP and a folder of your past proposals, case studies, and capability docs into a requirement-by-requirement compliance matrix and a drafted response. Flags disqualifiers and unanswerable requirements before you burn a week writing.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "requires": [
+        "Cowork connectors (use local data instead)"
+      ],
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "cowork-sop-writer",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/cowork-sop-writer/SKILL.md",
+      "description": "Turn a process walkthrough -- meeting transcript, screen-recording transcript, rough notes, or a folder of scattered how-to docs -- into a clean standard operating procedure: numbered steps, roles, decision points, exceptions, and a consistent template across your whole SOP library.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "requires": [
+        "Cowork connectors (use local data instead)"
+      ],
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "cowork-vendor-comparison",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/cowork-vendor-comparison/SKILL.md",
+      "description": "Drop a folder of vendor quotes, proposals, and SOWs on Cowork -- normalizes them into one comparison matrix, computes true total cost of ownership, surfaces the terms each vendor buried, and arms you with negotiation leverage points and reference-check questions.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "requires": [
+        "Cowork connectors (use local data instead)"
+      ],
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "daily-work-os",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/daily-work-os/SKILL.md",
+      "description": "A daily, weekly and monthly operating system for running client work (websites, WordPress, SEO, marketing, branding, design, video) with AI: plan the day, clear the inbox, do focused client work with the right skills, report, invoice and review. Maps each routine to the best skills in this store and",
+      "quality": "verified",
+      "addedDate": "2026-12-07",
+      "requires": [
+        "Cowork connectors (use local data instead)"
+      ]
+    },
+    {
+      "name": "devils-advocate",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/devils-advocate/SKILL.md",
+      "description": "Argues the strongest honest case against a decision, plan, belief, hire, pricing move, strategy, or piece of work the user is leaning toward. Steelmans the other side, ranks at most three objections by consequence, runs a short pre-mortem, credits what the user got right, and ends with what would ha",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "email-template-generator",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/email-template-generator/SKILL.md",
+      "description": "Generate professional email templates for various business scenarios including sales outreach, customer support, internal communications, follow-ups, and apologies. Creates personalized, tone-appropriate templates with subject lines and formatting. Use when users need to write business emails, cold ",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "grill-the-brief",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/grill-the-brief/SKILL.md",
+      "description": "Use before building anything from a vague request - a feature, an app, an agent, an automation, a page. Trigger when the user says \"build me X\" without specifics, when a brief could be read two ways, or when the user asks to be challenged, interrogated, or pushed on requirements before code gets wri",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "internal-email-composer",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/internal-email-composer/SKILL.md",
+      "description": "Casual but professional tone for team communication. Uses company-specific terminology with scannable format.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "job-profitability-analyzer",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/job-profitability-analyzer/SKILL.md",
+      "description": "Find out which clients and jobs actually make money -- allocate real costs (labor hours, materials, subs, overhead) against what each job billed, and rank every client by true margin. Most service businesses discover their biggest client is their least profitable.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "knowledge-base-builder",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/knowledge-base-builder/SKILL.md",
+      "description": "FAQ identification from support tickets, step-by-step tutorial creation, screenshot/video script guidance, search optimization, and self-service deflection tracking.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "meeting-intelligence",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/meeting-intelligence/SKILL.md",
+      "description": "Analyze meeting transcripts to extract decisions, action items, blockers, sentiment, and generate follow-up emails. Use when user provides meeting notes, transcripts, or recordings and needs structured summaries or action tracking.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "meeting-to-tasks",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/meeting-to-tasks/SKILL.md",
+      "description": "Takes meeting transcripts, extracts action items with owners and deadlines, detects implicit commitments, generates structured meeting summaries, and outputs task files compatible with Linear, GitHub Issues, and other project management tools.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "multi-agent-client-onboarding",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/multi-agent-client-onboarding/SKILL.md",
+      "description": "Uses Agent SDK to deploy 3 parallel agents for client onboarding -- workflow auditor, tech stack mapper, and strategy drafter. Real consulting workflow that produces a complete client assessment.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "onboarding-checklist",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/onboarding-checklist/SKILL.md",
+      "description": "Generates customized client onboarding checklists with phased tasks, ownership assignments, dependencies, acceptance criteria, and email templates. Adapts to consulting, SaaS, or agency engagement models.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "plan-in-files",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/plan-in-files/SKILL.md",
+      "description": "Use for any task that spans more than a couple of steps, files, or sessions - refactors, migrations, multi-file features, anything that must survive a context reset or crash. Trigger when the user asks for a plan, says \"keep track of this\", \"don't lose the thread\", or when a task is large enough tha",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "review-response-writer",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/review-response-writer/SKILL.md",
+      "description": "Respond to Google, Yelp, and industry reviews in the owner's voice -- gracious on the 5-stars, masterful on the 1-stars. Handles the angry customer, the unfair review, the fake review, and the one that mentions a legal or health issue. Every response written for the thousand future customers reading",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "roi-calculator",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/roi-calculator/SKILL.md",
+      "description": "Calculate comprehensive ROI for AI implementation projects. Takes current costs, manual process time, team size, and hourly rates. Generates detailed roi-analysis.md with executive summary, cost-benefit tables, sensitivity analysis, break-even timeline, and comparison scenarios. Use when evaluating ",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "slack-message-formatter",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/slack-message-formatter/SKILL.md",
+      "description": "Convert long text into Slack-optimized format with emojis, bullets, code blocks, and threading suggestions",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "sow-generator",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/sow-generator/SKILL.md",
+      "description": "Generates professional Statements of Work from a project brief. Use when a user needs to create an SOW, scope a project, define deliverables and milestones, or produce a consulting engagement document.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "trade-quote-builder",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/trade-quote-builder/SKILL.md",
+      "description": "Builds estimates, quotes, and bids for trades and field-service businesses (HVAC, plumbing, electrical, roofing, landscaping, painting, cleaning, remodeling, general contracting, IT/AV installs). Turns a scope into line items with waste factors, burdened labor, materials, equipment, subs, permits, m",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "requires": [
+        "Python"
+      ],
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "weekly-business-report",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/weekly-business-report/SKILL.md",
+      "description": "Auto-generates weekly KPI reports from multiple data sources including Supabase analytics, CRM data, financial spreadsheets, and email metrics. Produces executive-ready reports with dashboards, trends, highlights, concerns, and action items.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "workflow-automator",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/workflow-automator/SKILL.md",
+      "description": "Takes a manual business workflow description and designs the automated version. Maps current steps, handoffs, decision points, and bottlenecks. Designs automated flow with triggers, conditions, actions, and error handling. Outputs workflow-automation.md with before/after Mermaid diagrams, tool recom",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
     {
       "name": "advanced-evaluation",
       "category": "ai-agents",
@@ -2356,6 +2738,17 @@
       "license": "MIT"
     },
     {
+      "name": "brand-consistency-checker",
+      "category": "branding-design",
+      "path": "skills/branding-design/brand-consistency-checker/SKILL.md",
+      "description": "Scan documents and slides for off-brand colors, fonts, and logos. Validate against brand guidelines and suggest corrections.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
       "name": "brand-guidelines",
       "category": "branding-design",
       "path": "skills/branding-design/brand-guidelines/SKILL.md",
@@ -2446,6 +2839,17 @@
       "license": "MIT"
     },
     {
+      "name": "font-pairing-suggester",
+      "category": "branding-design",
+      "path": "skills/branding-design/font-pairing-suggester/SKILL.md",
+      "description": "Recommend font combinations for different use cases. Provide Google Fonts alternatives to premium fonts with hierarchy examples.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
       "name": "icon-set-generator",
       "category": "branding-design",
       "path": "skills/branding-design/icon-set-generator/SKILL.md",
@@ -2476,6 +2880,17 @@
       "license": "MIT"
     },
     {
+      "name": "stock-photo-finder",
+      "category": "branding-design",
+      "path": "skills/branding-design/stock-photo-finder/SKILL.md",
+      "description": "Search multiple free stock photo sites simultaneously. Filter by license type, orientation, and color scheme.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
       "name": "theme-factory",
       "category": "branding-design",
       "path": "skills/branding-design/theme-factory/SKILL.md",
@@ -2485,6 +2900,17 @@
       "source": "anthropics/skills",
       "sourceUrl": "https://github.com/anthropics/skills",
       "license": "Apache-2.0"
+    },
+    {
+      "name": "typography-scale-builder",
+      "category": "branding-design",
+      "path": "skills/branding-design/typography-scale-builder/SKILL.md",
+      "description": "Build a complete typographic system -- modular or fluid type scale, line-height and tracking per size, weight roles, and vertical rhythm -- exported as tokens, Tailwind config, and CSS. Pairs with font-pairing-suggester (which picks the fonts; this builds the system they live in).",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
     },
     {
       "name": "csat-report",
@@ -7807,6 +8233,17 @@
       "license": "MIT"
     },
     {
+      "name": "content-repurposer",
+      "category": "marketing",
+      "path": "skills/marketing/content-repurposer/SKILL.md",
+      "description": "Master skill that transforms ANY content into 8+ formats: slides, infographic, video script, podcast, social posts, email series, flashcards, quiz, one-pager, interactive game.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
       "name": "content-strategy",
       "category": "marketing",
       "path": "skills/marketing/content-strategy/SKILL.md",
@@ -8010,6 +8447,17 @@
       "addedDate": "2026-04-12"
     },
     {
+      "name": "email-subject-line-optimizer",
+      "category": "marketing",
+      "path": "skills/marketing/email-subject-line-optimizer/SKILL.md",
+      "description": "A/B test subject line variations using proven copywriting frameworks. Predict open rates based on historical performance.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
       "name": "emails",
       "category": "marketing",
       "path": "skills/marketing/emails/SKILL.md",
@@ -8150,6 +8598,7 @@
       "addedDate": "2026-12-04",
       "requires": [
         "Python",
+        "Cowork connectors (use local data instead)",
         "API key: KLAVIYO_API_KEY, PRIVATE_API_KEY"
       ],
       "source": "thatrebeccarae/claude-marketing",
@@ -8169,6 +8618,17 @@
       ],
       "source": "thatrebeccarae/claude-marketing",
       "sourceUrl": "https://github.com/thatrebeccarae/claude-marketing",
+      "license": "MIT"
+    },
+    {
+      "name": "landing-page-copywriter",
+      "category": "marketing",
+      "path": "skills/marketing/landing-page-copywriter/SKILL.md",
+      "description": "Writes conversion-focused landing page copy - headlines, subheads, value propositions, feature and benefit blocks, social proof, FAQs, and CTA button text - using PAS, AIDA, or StoryBrand. Use when the user wants words for a landing page, sales page, product or pricing page, waitlist page, homepage ",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
       "license": "MIT"
     },
     {
@@ -8227,6 +8687,17 @@
       "license": "MIT"
     },
     {
+      "name": "linkedin-post-optimizer",
+      "category": "marketing",
+      "path": "skills/marketing/linkedin-post-optimizer/SKILL.md",
+      "description": "Professional narrative style with line breaks, hashtag strategy, and hooks in first 2 lines to avoid truncation",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
       "name": "local-seo-manager",
       "category": "marketing",
       "path": "skills/marketing/local-seo-manager/SKILL.md",
@@ -8238,6 +8709,17 @@
       ],
       "source": "alirezarezvani/claude-skills",
       "sourceUrl": "https://github.com/alirezarezvani/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "local-seo-optimizer",
+      "category": "marketing",
+      "path": "skills/marketing/local-seo-optimizer/SKILL.md",
+      "description": "Get a local business found on Google -- audit and optimize the Google Business Profile, local pack ranking factors, review velocity, NAP consistency across directories, and location pages. For businesses whose customers search \"near me,\" this outranks everything else in marketing.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
       "license": "MIT"
     },
     {
@@ -8688,6 +9170,17 @@
       "license": "MIT"
     },
     {
+      "name": "social-repurposer",
+      "category": "marketing",
+      "path": "skills/marketing/social-repurposer/SKILL.md",
+      "description": "Convert content between platforms (blog to Twitter thread, article to LinkedIn post, etc.). Optimize for each platform's format, tone, and best practices. Use when user wants to adapt content for different social media platforms.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
       "name": "technical-article-writer",
       "category": "marketing",
       "path": "skills/marketing/technical-article-writer/SKILL.md",
@@ -8721,6 +9214,17 @@
       "license": "MIT"
     },
     {
+      "name": "utm-link-generator",
+      "category": "marketing",
+      "path": "skills/marketing/utm-link-generator/SKILL.md",
+      "description": "Generates properly tagged UTM links with consistent naming conventions. Maintains a UTM registry file (utm-registry.json) to enforce naming consistency, prevent duplicates, generate short links, and output ready-to-copy links for LinkedIn, email, social, and ads.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
       "name": "wasted-spend-finder",
       "category": "marketing",
       "path": "skills/marketing/wasted-spend-finder/SKILL.md",
@@ -8743,6 +9247,17 @@
       ],
       "source": "alirezarezvani/claude-skills",
       "sourceUrl": "https://github.com/alirezarezvani/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "webinar-to-content-multiplier",
+      "category": "marketing",
+      "path": "skills/marketing/webinar-to-content-multiplier/SKILL.md",
+      "description": "Convert webinar recordings into blog posts, social snippets, email series. Extract key quotes, statistics, and soundbites.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
       "license": "MIT"
     },
     {
@@ -9183,6 +9698,228 @@
       ],
       "source": "callstackincubator/agent-skills",
       "sourceUrl": "https://github.com/callstackincubator/agent-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "architecture-decision-records",
+      "category": "office-documents",
+      "path": "skills/office-documents/architecture-decision-records/SKILL.md",
+      "description": "Write and maintain Architecture Decision Records (ADRs) following best practices for technical decision documentation. Use when documenting significant technical decisions, reviewing past architectural choices, or establishing decision processes.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "changelog-automation",
+      "category": "office-documents",
+      "path": "skills/office-documents/changelog-automation/SKILL.md",
+      "description": "Automate changelog generation from commits, PRs, and releases following Keep a Changelog format. Use when setting up release workflows, generating release notes, or standardizing commit conventions.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "csv-excel-merger",
+      "category": "office-documents",
+      "path": "skills/office-documents/csv-excel-merger/SKILL.md",
+      "description": "Merges, appends, joins, and deduplicates multiple CSV, TSV, and Excel files (including multi-sheet workbooks) with pandas - mapping mismatched column names to one schema, normalizing keys, resolving conflicting values, tracking which file each row came from, and verifying the row math. Use when the ",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "requires": [
+        "Python"
+      ],
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "docx-design-agent",
+      "category": "office-documents",
+      "path": "skills/office-documents/docx-design-agent/SKILL.md",
+      "description": "Expert Word document design agent for macOS using python-docx and AppleScript. Creates and edits stunning, professional documents with premium design quality. Use when: (1) Creating new Word documents from scratch with python-docx, (2) Editing or redesigning existing .docx files, (3) Building docume",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "requires": [
+        "Python"
+      ],
+      "source": "tivojn/Office",
+      "sourceUrl": "https://github.com/tivojn/Office",
+      "license": "MIT"
+    },
+    {
+      "name": "file-conversion",
+      "category": "office-documents",
+      "path": "skills/office-documents/file-conversion/SKILL.md",
+      "description": "Use when the user needs a local file converted between common image, audio, video, document, or data formats. Select installed tools, preserve originals, and verify the output.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "requires": [
+        "ffmpeg"
+      ],
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "office-files-playbook",
+      "category": "office-documents",
+      "path": "skills/office-documents/office-files-playbook/SKILL.md",
+      "description": "Create and edit real Microsoft Office files on Windows: Word (.docx), Excel (.xlsx) and PowerPoint (.pptx), with professional design, using python-docx, openpyxl and python-pptx. Covers reports, proposals, client decks, spreadsheets with formulas and charts, and checking the result. Use when the use",
+      "quality": "verified",
+      "addedDate": "2026-12-07",
+      "requires": [
+        "Python"
+      ]
+    },
+    {
+      "name": "pitch-deck-reviewer",
+      "category": "office-documents",
+      "path": "skills/office-documents/pitch-deck-reviewer/SKILL.md",
+      "description": "Reviews pitch decks and investor presentations. Reads slide content, evaluates narrative flow, problem/solution clarity, market sizing, competitive positioning, financial projections, team credibility, and ask clarity. Generates a scored pitch-review.md with slide-by-slide feedback, overall score, t",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "pptx-deck-context",
+      "category": "office-documents",
+      "path": "skills/office-documents/pptx-deck-context/SKILL.md",
+      "description": "Use when preparing the narrative, sources, and design context for a new editable PPTX deck.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "pptx-design-agent",
+      "category": "office-documents",
+      "path": "skills/office-documents/pptx-design-agent/SKILL.md",
+      "description": "Expert PowerPoint design agent for macOS using python-pptx and AppleScript. Creates and edits stunning, professional presentations with premium design quality. Use when: (1) Creating new PowerPoint presentations from scratch with python-pptx, (2) Editing or redesigning existing .pptx files, (3) Buil",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "requires": [
+        "Python"
+      ],
+      "source": "tivojn/Office",
+      "sourceUrl": "https://github.com/tivojn/Office",
+      "license": "MIT"
+    },
+    {
+      "name": "pptx-quality-gates",
+      "category": "office-documents",
+      "path": "skills/office-documents/pptx-quality-gates/SKILL.md",
+      "description": "Use when validating or repairing an editable PPTX deck for geometry, accessibility, native editability, source lineage, and OOXML package integrity.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "pptx-reference-deck-analysis",
+      "category": "office-documents",
+      "path": "skills/office-documents/pptx-reference-deck-analysis/SKILL.md",
+      "description": "Use when analyzing a reference PPTX for read-only structure, theme, typography, layout rhythm, diagnostics, derived template catalogs, or safe OOXML package inspection.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "pptx-slide-specification",
+      "category": "office-documents",
+      "path": "skills/office-documents/pptx-slide-specification/SKILL.md",
+      "description": "Use when authoring or repairing a coordinate-explicit JSON specification for an editable PPTX deck.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "pptx-visual-assets",
+      "category": "office-documents",
+      "path": "skills/office-documents/pptx-visual-assets/SKILL.md",
+      "description": "Use when selecting and placing approved supporting icons, images, SVGs, diagrams, or infographics in an editable PPTX deck.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "presentation-design-enhancer",
+      "category": "office-documents",
+      "path": "skills/office-documents/presentation-design-enhancer/SKILL.md",
+      "description": "Transform text-heavy slides into visual storytelling. Suggest layout improvements, icon usage, and data visualization.",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "spreadsheet-model-auditor",
+      "category": "office-documents",
+      "path": "skills/office-documents/spreadsheet-model-auditor/SKILL.md",
+      "description": "Audits business spreadsheet models (.xlsx, .xlsm, or Google Sheets exported to .xlsx) for structural integrity errors and explains each fix -- budgets, forecasts, pricing models, commission calculators, FP&A packs, ops trackers, not only banking models. A bundled openpyxl script finds hardcoded numb",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "requires": [
+        "Python"
+      ],
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "spreadsheet-qa",
+      "category": "office-documents",
+      "path": "skills/office-documents/spreadsheet-qa/SKILL.md",
+      "description": "Answers business questions about the user's own spreadsheet or data export (CSV, TSV, XLSX from a CRM, Shopify, Stripe, QuickBooks, ad platforms, HR or payroll systems) correctly and auditably. Profiles every file first (grain, duplicate keys, embedded Grand Total rows, text-stored numbers, mixed cu",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "requires": [
+        "Python"
+      ],
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "template-deck-builder",
+      "category": "office-documents",
+      "path": "skills/office-documents/template-deck-builder/SKILL.md",
+      "description": "Builds and edits PowerPoint decks bound to a company's own .pptx or .potx template, with a consulting-grade storyline and a rendered visual QA pass. Maps the template's masters, layouts, placeholders, theme colors and fonts; drafts a storyboard of action titles (pyramid principle, SCR) for approval;",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "requires": [
+        "Python"
+      ],
+      "source": "onewave-ai/claude-skills",
+      "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "xlsx-design-agent",
+      "category": "office-documents",
+      "path": "skills/office-documents/xlsx-design-agent/SKILL.md",
+      "description": "Expert Excel spreadsheet design agent for macOS using openpyxl and AppleScript. Creates and edits stunning, professional spreadsheets with premium design quality. Use when: (1) Creating new Excel workbooks from scratch with openpyxl, (2) Editing or redesigning existing .xlsx files, (3) Building dash",
+      "quality": "community",
+      "addedDate": "2026-12-07",
+      "requires": [
+        "Python"
+      ],
+      "source": "tivojn/Office",
+      "sourceUrl": "https://github.com/tivojn/Office",
       "license": "MIT"
     },
     {
@@ -11536,7 +12273,8 @@
       "addedDate": "2026-12-04",
       "requires": [
         "Node.js/npx",
-        "Playwright"
+        "Playwright",
+        "Cowork connectors (use local data instead)"
       ],
       "source": "samber/cc-skills",
       "sourceUrl": "https://github.com/samber/cc-skills",

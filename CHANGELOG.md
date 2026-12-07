@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.5.0] - 2026-12-07
+
+### Added
+- New `office-documents` category: tivojn Word, Excel and PowerPoint design agents, wshobson pptx deck skills and file conversion, OneWave spreadsheet and deck QA
+- New `agency-ops` category: 31 OneWave AI skills for proposals, SOWs, contracts, inbox triage, invoices, meetings, reports, SOPs, client onboarding
+- More marketing and branding picks from OneWave AI (content repurposing, landing page copy, UTM links, font pairing, brand consistency)
+- `office-files-playbook` and `daily-work-os` playbooks; `daily` preset in use-skills
+- Index flags skills that expect Cowork connectors so they are used with local data instead
+
 ## [2.4.0] - 2026-12-07
 
 ### Added

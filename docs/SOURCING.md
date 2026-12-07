@@ -39,8 +39,9 @@ These skills were copied in by `scripts/import_skills.py` from [sources/manifest
 | [infrasity-labs/dev-gtm-claude-skills](https://github.com/infrasity-labs/dev-gtm-claude-skills) | MIT | 142 | design, seo, writing |
 | [respira-press/agent-skills-wordpress](https://github.com/respira-press/agent-skills-wordpress) | MIT | 56 | wordpress, wordpress-page-builders |
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | 53 | images, marketing, seo, video |
+| [onewave-ai/claude-skills](https://github.com/onewave-ai/claude-skills) | MIT | 49 | agency-ops, branding-design, marketing, office-documents |
+| [wshobson/agents](https://github.com/wshobson/agents) | MIT | 49 | ai-agents, ai-automation, design, ecommerce, humanize, marketing, office-documents, research, web-development |
 | [thatrebeccarae/claude-marketing](https://github.com/thatrebeccarae/claude-marketing) | MIT | 49 | ecommerce, images, marketing, seo, video, web-development |
-| [wshobson/agents](https://github.com/wshobson/agents) | MIT | 41 | ai-agents, ai-automation, design, ecommerce, humanize, marketing, research, web-development |
 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | MIT | 36 | ai-agents, branding-design, marketing, research, video |
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | MIT | 29 | seo |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | 26 | ai-coding-workflow, web-development |
@@ -71,6 +72,7 @@ These skills were copied in by `scripts/import_skills.py` from [sources/manifest
 | [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) | MIT | 7 | productivity |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT | 6 | branding-design, web-development |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | MIT | 6 | web-development |
+| [tivojn/Office](https://github.com/tivojn/Office) | MIT | 3 | office-documents |
 | [supabase/agent-skills](https://github.com/supabase/agent-skills) | MIT | 2 | app-platforms |
 | [Shopify/shopify-ai-toolkit](https://github.com/Shopify/shopify-ai-toolkit) | MIT | 2 | ecommerce |
 | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | MIT | 1 | design |
@@ -105,6 +107,7 @@ GPL-licensed skills (WordPress/agent-skills, Automattic) stay under GPL inside t
 | [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code) | 1000+ mixed skills, heavy overlap with what is here | Browse and cherry-pick |
 | [microsoft/skills](https://github.com/microsoft/skills), [hashicorp/agent-skills](https://github.com/hashicorp/agent-skills) | Azure SDK and Terraform focus (MPL-2.0 for HashiCorp) | Install from the repos if you use those stacks |
 | jalaalrd/anti-ai-slop-writing, avikbal-dm/anti-ai-writing-claude-skill, hoodini/ai-agents-skills (image-master) | No license file | Read or install from the repos |
+| [tfriedel/claude-office-skills](https://github.com/tfriedel/claude-office-skills) | No license file (appears based on Anthropic's proprietary Office skills) | Not used |
 | [wilwaldon/Claude-Code-Video-Toolkit](https://github.com/wilwaldon/Claude-Code-Video-Toolkit) | No SKILL.md files, no license file | Read as a reference |
 
 ### Research sources used to find these

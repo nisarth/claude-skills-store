@@ -4,8 +4,8 @@
 </p>
 
 <p align="center">
-  <a href="#categories"><img src="https://img.shields.io/badge/skills-1179%2B-blue" alt="Skills"></a>
-  <a href="#categories"><img src="https://img.shields.io/badge/categories-32-green" alt="Categories"></a>
+  <a href="#categories"><img src="https://img.shields.io/badge/skills-1241%2B-blue" alt="Skills"></a>
+  <a href="#categories"><img src="https://img.shields.io/badge/categories-34-green" alt="Categories"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-yellow" alt="License"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs Welcome"></a>
 </p>
@@ -66,7 +66,7 @@ Skills live in `~/.claude/commands/` (global) or `.claude/commands/` (project-sp
 | [Data](skills/data/) | 12 | Analysis, dashboards, SQL, visualization, statistics, ETL |
 | [Product Management](skills/product-management/) | 12 | Specs, roadmaps, sprints, brainstorming, metrics, research |
 | [Design](skills/design/) | 124 | UX copy, accessibility, design systems, critique, handoff |
-| [Marketing](skills/marketing/) | 117 | Campaigns, content, email sequences, SEO, competitive analysis |
+| [Marketing](skills/marketing/) | 125 | Campaigns, content, email sequences, SEO, competitive analysis |
 | [Sales](skills/sales/) | 11 | Outreach, pipeline, forecasting, call prep, competitive intel |
 | [Finance](skills/finance/) | 9 | Statements, journal entries, reconciliation, SOX, variance |
 | [Customer Support](skills/customer-support/) | 7 | Triage, escalation, KB articles, response drafting |
@@ -87,13 +87,15 @@ Skills live in `~/.claude/commands/` (global) or `.claude/commands/` (project-sp
 | [AI Automation](skills/ai-automation/) | 40 | n8n workflows, MCP servers, Claude API |
 | [AI Coding Workflow](skills/ai-coding-workflow/) | 70 | Plans, TDD, debugging, code review, worktrees |
 | [Research](skills/research/) | 22 | Deep web research, market and product research, dossiers, transcripts |
-| [Branding & Design](skills/branding-design/) | 15 | Logo design, brand identity kits, palettes, themes, icons, banners |
+| [Branding & Design](skills/branding-design/) | 19 | Logo design, brand identity kits, palettes, themes, icons, banners |
 | [Images](skills/images/) | 18 | AI image generation and editing, infographics, optimization, GIFs |
 | [Video](skills/video/) | 24 | Remotion, FFmpeg, AI voice, video strategy, production pipeline |
 | [Ecommerce](skills/ecommerce/) | 181 | Shopify, Etsy, eBay, Amazon, TikTok Shop growth, pricing, Stripe payments |
 | [App Platforms](skills/app-platforms/) | 40 | Firebase, Supabase, Cloudflare Workers |
 | [Mobile Apps](skills/mobile-apps/) | 30 | Expo and React Native |
 | [Humanize](skills/humanize/) | 16 | Make AI-made writing, design, images and video read and look human |
+| [Agency Ops](skills/agency-ops/) | 32 | Daily client admin: proposals, SOWs, contracts, inbox, invoices, meetings, reports |
+| [Office Documents](skills/office-documents/) | 18 | Word, Excel, PowerPoint files, decks, file conversion |
 
 ---
 
@@ -106,6 +108,8 @@ Original orchestration skills that chain the specialist skills into complete wor
 | Skill | Use it for |
 |-------|-----------|
 | [skills-router](skills/devtools/skills-router/) | Finds the best skills for any task from the full index |
+| [daily-work-os](skills/agency-ops/daily-work-os/) | Daily, weekly and monthly routine for client work, mapped to the right skills |
+| [office-files-playbook](skills/office-documents/office-files-playbook/) | Real Word, Excel and PowerPoint files on Windows, designed and checked |
 | [human-touch](skills/humanize/human-touch/) | Make anything made with AI read and look like a dedicated person made it |
 | [quality-gate](skills/devtools/quality-gate/) | Final polish: humanizer, stop-slop, taste, review and verification passes |
 | [website-build-playbook](skills/wordpress/website-build-playbook/) | Plan, design, build, optimize and launch a website (WordPress or other) |
@@ -129,7 +133,7 @@ Claude Code loads skills from `<project>/.claude/skills/` and `~/.claude/skills/
 .\scripts\use-skills.ps1 -User -Preset core -Link
 ```
 
-Presets: `core` (playbooks + router), `website`, `marketing`, `ecommerce`, `apps`, `creative`, `agents`, `all`. With `-Link` the target gets directory junctions, so updates made here show up everywhere. Existing folders in the target are never overwritten. Linux/macOS: `scripts/use-skills.sh`.
+Presets: `core` (playbooks + router), `daily` (agency ops, Office, productivity), `website`, `marketing`, `ecommerce`, `apps`, `creative`, `agents`, `all`. With `-Link` the target gets directory junctions, so updates made here show up everywhere. Existing folders in the target are never overwritten. Linux/macOS: `scripts/use-skills.sh`.
 
 Tip: link only the categories a project needs. Every installed skill adds its description to Claude's context.
 

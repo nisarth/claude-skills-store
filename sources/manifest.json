@@ -1561,6 +1561,165 @@
     "*"
    ],
    "as": "ai-image-prompts"
+  },
+  {
+   "id": "tivojn",
+   "repo": "tivojn/Office",
+   "license": "MIT",
+   "tier": "community",
+   "category": "office-documents",
+   "base": "Word",
+   "include": [
+    "*"
+   ],
+   "as": "docx-design-agent"
+  },
+  {
+   "id": "tivojn",
+   "repo": "tivojn/Office",
+   "license": "MIT",
+   "tier": "community",
+   "category": "office-documents",
+   "base": "Excel",
+   "include": [
+    "*"
+   ],
+   "as": "xlsx-design-agent"
+  },
+  {
+   "id": "tivojn",
+   "repo": "tivojn/Office",
+   "license": "MIT",
+   "tier": "community",
+   "category": "office-documents",
+   "base": "PowerPoint",
+   "include": [
+    "*"
+   ],
+   "as": "pptx-design-agent"
+  },
+  {
+   "id": "wsh",
+   "repo": "wshobson/agents",
+   "license": "MIT",
+   "tier": "community",
+   "category": "office-documents",
+   "base": "plugins/pptx-deck-creation/skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "wsh",
+   "repo": "wshobson/agents",
+   "license": "MIT",
+   "tier": "community",
+   "category": "office-documents",
+   "base": "plugins/file-conversion/skills",
+   "include": [
+    "*"
+   ]
+  },
+  {
+   "id": "wsh",
+   "repo": "wshobson/agents",
+   "license": "MIT",
+   "tier": "community",
+   "category": "office-documents",
+   "base": "plugins/documentation-generation/skills",
+   "include": [
+    "changelog-automation",
+    "architecture-decision-records"
+   ]
+  },
+  {
+   "id": "onewave",
+   "repo": "onewave-ai/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "agency-ops",
+   "base": "",
+   "include": [
+    "client-proposal-generator",
+    "sow-generator",
+    "client-health-dashboard",
+    "contract-analyzer",
+    "contract-redliner",
+    "cowork-inbox-triage",
+    "cowork-invoice-chaser",
+    "cowork-calendar-defrag",
+    "cowork-folder-organizer",
+    "cowork-sop-writer",
+    "cowork-rfp-response",
+    "cowork-qbr-builder",
+    "cowork-expense-audit",
+    "cowork-vendor-comparison",
+    "meeting-intelligence",
+    "meeting-to-tasks",
+    "internal-email-composer",
+    "email-template-generator",
+    "weekly-business-report",
+    "job-profitability-analyzer",
+    "multi-agent-client-onboarding",
+    "onboarding-checklist",
+    "knowledge-base-builder",
+    "review-response-writer",
+    "roi-calculator",
+    "plan-in-files",
+    "devils-advocate",
+    "grill-the-brief",
+    "slack-message-formatter",
+    "workflow-automator",
+    "trade-quote-builder"
+   ]
+  },
+  {
+   "id": "onewave",
+   "repo": "onewave-ai/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "office-documents",
+   "base": "",
+   "include": [
+    "csv-excel-merger",
+    "spreadsheet-qa",
+    "spreadsheet-model-auditor",
+    "template-deck-builder",
+    "presentation-design-enhancer",
+    "pitch-deck-reviewer"
+   ]
+  },
+  {
+   "id": "onewave",
+   "repo": "onewave-ai/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "marketing",
+   "base": "",
+   "include": [
+    "content-repurposer",
+    "social-repurposer",
+    "webinar-to-content-multiplier",
+    "landing-page-copywriter",
+    "email-subject-line-optimizer",
+    "linkedin-post-optimizer",
+    "utm-link-generator",
+    "local-seo-optimizer"
+   ]
+  },
+  {
+   "id": "onewave",
+   "repo": "onewave-ai/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "branding-design",
+   "base": "",
+   "include": [
+    "brand-consistency-checker",
+    "font-pairing-suggester",
+    "typography-scale-builder",
+    "stock-photo-finder"
+   ]
   }
  ],
  "_archived": {

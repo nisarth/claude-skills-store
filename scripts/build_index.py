@@ -27,6 +27,8 @@ CATEGORY_INFO = {
     "branding-design": "Logos, brand identity kits, brand guidelines, color palettes, themes, icons, banners",
     "images": "AI image generation and editing, infographics, optimization, GIFs",
     "video": "Remotion, FFmpeg, AI voice and video, video strategy and production pipeline",
+    "office-documents": "Word, Excel and PowerPoint files (python-docx, openpyxl, python-pptx), decks and file conversion",
+    "agency-ops": "Daily client and business admin: proposals, SOWs, contracts, inbox, invoices, meetings, reports, SOPs, onboarding",
     "humanize": "Make AI-made work read and look human: remove AI writing tells, keep real voice, avoid generic AI design and imagery",
 }
 
@@ -62,7 +64,7 @@ NEEDS_TOOLS = {
 }
 NEEDS_MCP = {
     "Respira WordPress MCP": r"\brespira_\w+|Respira", "n8n MCP": r"\bn8n-mcp\b|n8n MCP", "Stitch MCP": r"\bStitch MCP\b|stitch_\w+\(",
-    "Chrome DevTools MCP": r"Chrome DevTools MCP", "Firecrawl": r"\bfirecrawl\b", "DataForSEO": r"\bDataForSEO\b",
+    "Cowork connectors (use local data instead)": r"\bCowork\b", "Chrome DevTools MCP": r"Chrome DevTools MCP", "Firecrawl": r"\bfirecrawl\b", "DataForSEO": r"\bDataForSEO\b",
 }
 
 

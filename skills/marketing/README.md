@@ -32,7 +32,7 @@ cp skills/marketing/campaign-plan/SKILL.md ~/.claude/commands/campaign-plan.md
 ```
 
 <!-- skills-index:start -->
-## Full Skill Index (117)
+## Full Skill Index (125)
 
 | Skill | What it does | Source |
 |---|---|---|
@@ -68,6 +68,7 @@ cp skills/marketing/campaign-plan/SKILL.md ~/.claude/commands/campaign-plan.md
 | [content-humanizer](content-humanizer/SKILL.md) | Make a draft sound less like AI: fix generic, robotic text with rhythm, specifics, personality and brand voice. Use whenever the user says copy sounds like C... | alirezarezvani/claude-skills |
 | [content-pipeline](content-pipeline/SKILL.md) | End-to-end content creation workflow that orchestrates research, editorial review, and social distribution agents in sequence. Use when the user wants to cre... | thatrebeccarae/claude-marketing |
 | [content-production](content-production/SKILL.md) | Write a blog post, article or guide end to end: research, outline, draft, SEO pass and quality gates. Use whenever the user asks to write a blog post, draft ... | alirezarezvani/claude-skills |
+| [content-repurposer](content-repurposer/SKILL.md) | Master skill that transforms ANY content into 8+ formats: slides, infographic, video script, podcast, social posts, email series, flashcards, quiz, one-pager... | onewave-ai/claude-skills |
 | [content-strategy](content-strategy/SKILL.md) | When the user wants to plan content, or asks which topic or piece to prioritize, what to write about, or why posts bring no customers: topic clusters, editor... | coreyhaines31/marketingskills |
 | [content-workflow](content-workflow/SKILL.md) | End-to-end content creation pipeline from research through editorial review to social distribution. Orchestrates a 3-stage workflow: research, draft/edit, an... | thatrebeccarae/claude-marketing |
 | [conversion-tracking](conversion-tracking/SKILL.md) | When the user wants to set up, audit, or fix conversion tracking to Google Ads, Meta, GA4, LinkedIn, and TikTok, or asks why conversions are missing or doubl... | coreyhaines31/marketingskills |
@@ -87,6 +88,7 @@ cp skills/marketing/campaign-plan/SKILL.md ~/.claude/commands/campaign-plan.md
 | [draft-content](draft-content/SKILL.md) | Draft any marketing content with channel-specific formatting, SEO recommendations, and headline options. Trigger phrases: "draft a blog post", "write marketi... | store original |
 | [email-composer](email-composer/SKILL.md) | Draft professional emails for business and marketing contexts - outreach, client communication, proposals, follow-ups, and internal updates. Includes tone ca... | thatrebeccarae/claude-marketing |
 | [email-sequence](email-sequence/SKILL.md) | Design multi-email sequences with full copy, timing, branching logic, exit conditions, and performance benchmarks. Trigger phrases: "build an email sequence"... | store original |
+| [email-subject-line-optimizer](email-subject-line-optimizer/SKILL.md) | A/B test subject line variations using proven copywriting frameworks. Predict open rates based on historical performance. | onewave-ai/claude-skills |
 | [emails](emails/SKILL.md) | When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or flow is working: welcome, onboarding, ... | coreyhaines31/marketingskills |
 | [events](events/SKILL.md) | When the user wants to plan, run, sponsor, or speak at events, or asks whether an event or booth is worth the money: webinars, conferences, booths, meetups, ... | coreyhaines31/marketingskills |
 | [facebook-ads](facebook-ads/SKILL.md) | Meta Ads (Facebook & Instagram) platform expertise. Audit campaigns, audiences, creative strategy, pixel tracking, and CAPI. Use when the user asks about Fac... | thatrebeccarae/claude-marketing |
@@ -101,12 +103,15 @@ cp skills/marketing/campaign-plan/SKILL.md ~/.claude/commands/campaign-plan.md
 | [influencer-outreach](influencer-outreach/SKILL.md) | Plan influencer campaigns -- identify target influencers, draft outreach messages, negotiate terms, define deliverables, and track ROI. Trigger phrases: "inf... | store original |
 | [klaviyo-analyst](klaviyo-analyst/SKILL.md) | Klaviyo marketing operations and analyst expertise. Audit flows, segments, campaigns, deliverability, and revenue attribution. Use when the user asks about K... | thatrebeccarae/claude-marketing |
 | [klaviyo-developer](klaviyo-developer/SKILL.md) | Klaviyo API and developer integration expertise. Event tracking, SDKs, webhooks, rate limits, OAuth, catalog sync, and code patterns. Use when the user asks ... | thatrebeccarae/claude-marketing |
+| [landing-page-copywriter](landing-page-copywriter/SKILL.md) | Writes conversion-focused landing page copy - headlines, subheads, value propositions, feature and benefit blocks, social proof, FAQs, and CTA button text - ... | onewave-ai/claude-skills |
 | [landing-page-optimizer](landing-page-optimizer/SKILL.md) | Landing page audit and optimization for conversion. Covers above-the-fold design, value propositions, CTAs, social proof placement, form design, page speed, ... | thatrebeccarae/claude-marketing |
 | [launch](launch/SKILL.md) | When the user wants to plan a product or feature launch, or asks whether it's ready, when to announce, or how to get noticed: Product Hunt, beta and early ac... | coreyhaines31/marketingskills |
 | [lead-magnets](lead-magnets/SKILL.md) | When the user wants to plan or improve a lead magnet, or asks what to give away for emails or how much to ask in return (gating, form fields): checklists, te... | coreyhaines31/marketingskills |
 | [linkedin-ads](linkedin-ads/SKILL.md) | LinkedIn Ads platform expertise. Audit campaigns, optimize targeting (job title, company, seniority, industry), creative strategy, Lead Gen Forms, conversion... | thatrebeccarae/claude-marketing |
 | [linkedin-ghostwriting](linkedin-ghostwriting/SKILL.md) | B2B LinkedIn ghostwriting - hooks, post structures, and copywriting frameworks for conversion-focused posts. Use when the user wants to write LinkedIn conten... | samber/cc-skills |
+| [linkedin-post-optimizer](linkedin-post-optimizer/SKILL.md) | Professional narrative style with line breaks, hashtag strategy, and hooks in first 2 lines to avoid truncation | onewave-ai/claude-skills |
 | [local-seo-manager](local-seo-manager/SKILL.md) | Use for any local business's Google Business Profile, Maps ranking, service-area pages, citations or review replies, before writing. Checks NAP consistency w... | alirezarezvani/claude-skills |
+| [local-seo-optimizer](local-seo-optimizer/SKILL.md) | Get a local business found on Google -- audit and optimize the Google Business Profile, local pack ranking factors, review velocity, NAP consistency across d... | onewave-ai/claude-skills |
 | [looker-studio](looker-studio/SKILL.md) | Looker Studio (formerly Google Data Studio) expertise. Build dashboards, design data visualizations, connect data sources, and create marketing reports. Use ... | thatrebeccarae/claude-marketing |
 | [market-research-rm](market-research-rm/SKILL.md) | Generate comprehensive market research reports (50+ pages) in the style of top consulting firms (McKinsey, BCG, Gartner). Professional LaTeX formatting, stra... | thatrebeccarae/claude-marketing |
 | [marketing-context](marketing-context/SKILL.md) | Use at the start of any marketing project, or when ICP, positioning or brand voice are missing, before other marketing skills. Writes the shared context file... | alirezarezvani/claude-skills |
@@ -146,10 +151,13 @@ cp skills/marketing/campaign-plan/SKILL.md ~/.claude/commands/campaign-plan.md
 | [social-media-manager](social-media-manager/SKILL.md) | Plan social media: strategy, content calendar, community management, follower growth. Use whenever the user asks what to post and when, or how to grow follow... | alirezarezvani/claude-skills |
 | [social-media-strategy](social-media-strategy/SKILL.md) | Create social media strategies with platform selection, content pillars, posting schedule, engagement tactics, and hashtag strategy. Trigger phrases: "social... | store original |
 | [social-media-strategy-rm](social-media-strategy-rm/SKILL.md) | Platform-specific organic social media strategy, content calendars, engagement tactics, community building, and performance measurement. Use when the user as... | thatrebeccarae/claude-marketing |
+| [social-repurposer](social-repurposer/SKILL.md) | Convert content between platforms (blog to Twitter thread, article to LinkedIn post, etc.). Optimize for each platform's format, tone, and best practices. Us... | onewave-ai/claude-skills |
 | [technical-article-writer](technical-article-writer/SKILL.md) | Write technical articles and blog posts for developer audiences - tutorials, explainers, benchmarks, bug hunts, postmortems, and 'we rewrote it in X' posts -... | samber/cc-skills |
 | [tiktok-ads](tiktok-ads/SKILL.md) | TikTok Ads platform expertise. Audit campaigns, creative strategy, audience targeting, Spark Ads, TikTok Shop integration, pixel/Events API setup, and perfor... | thatrebeccarae/claude-marketing |
 | [utm-attribution-strategy](utm-attribution-strategy/SKILL.md) | UTM parameter strategy, campaign tracking, and marketing attribution modeling. Build consistent UTM taxonomies, configure attribution models, measure cross-c... | thatrebeccarae/claude-marketing |
+| [utm-link-generator](utm-link-generator/SKILL.md) | Generates properly tagged UTM links with consistent naming conventions. Maintains a UTM registry file (utm-registry.json) to enforce naming consistency, prev... | onewave-ai/claude-skills |
 | [wasted-spend-finder](wasted-spend-finder/SKILL.md) | Systematic analysis of Google Ads and Meta advertising spend to identify wasted budget. Produces actionable exclusion lists with thematic categorization and ... | thatrebeccarae/claude-marketing |
 | [webinar-marketing](webinar-marketing/SKILL.md) | Use when planning, promoting or fixing a webinar or virtual event (registrations, show-up, follow-up, conversion). Scores each funnel stage with webinar_funn... | alirezarezvani/claude-skills |
+| [webinar-to-content-multiplier](webinar-to-content-multiplier/SKILL.md) | Convert webinar recordings into blog posts, social snippets, email series. Extract key quotes, statistics, and soundbites. | onewave-ai/claude-skills |
 | [x-twitter-growth](x-twitter-growth/SKILL.md) | Use for growing on X/Twitter: tweets, threads, profile audit, competitors or posting plan. Audits the profile with profile_auditor.py, drafts with tweet_comp... | alirezarezvani/claude-skills |
 | [youtube-full](youtube-full/SKILL.md) | Use for any YouTube URL, video ID or @handle, or a request for transcripts, video search, channel, playlist or new-upload monitoring. Fetches them with yt-dl... | alirezarezvani/claude-skills |

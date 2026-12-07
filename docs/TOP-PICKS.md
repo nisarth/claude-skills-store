@@ -12,6 +12,16 @@ The store has 1100+ skills. These are the ones the community installs most or th
 | `grill-me`, `grilling` | Matt Pocock | Questions your plan hard before work starts; among the most installed skills |
 | `brainstorming`, `writing-plans`, `verification-before-completion` | obra/superpowers | Plan first, prove it works before saying done |
 
+## Daily work and Office files
+| Skill | Creator | Why |
+|---|---|---|
+| `daily-work-os` | this store | Morning plan, inbox triage, focus blocks, meetings, end of day, weekly and monthly routines |
+| `office-files-playbook` | this store | Word, Excel and PowerPoint on Windows with python-docx, openpyxl, python-pptx |
+| `docx-design-agent`, `xlsx-design-agent`, `pptx-design-agent` | tivojn | Design-quality Office files (Mac live-editing parts skipped on Windows) |
+| `client-proposal-generator`, `sow-generator`, `contract-redliner` | OneWave AI | Proposals, statements of work, contract redlines |
+| `meeting-to-tasks`, `cowork-inbox-triage`, `cowork-invoice-chaser` | OneWave AI | Meetings to tasks, inbox triage, invoice follow-ups (use with local data) |
+| `pptx-quality-gates`, `spreadsheet-qa` | wshobson, OneWave AI | Check decks and spreadsheets before they go to a client |
+
 ## Make it human (not AI-looking)
 | Skill | Creator | Why |
 |---|---|---|
