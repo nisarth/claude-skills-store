@@ -29,6 +29,8 @@ CATEGORY_INFO = {
     "video": "Remotion, FFmpeg, AI voice and video, video strategy and production pipeline",
     "office-documents": "Word, Excel and PowerPoint files (python-docx, openpyxl, python-pptx), decks and file conversion",
     "agency-ops": "Daily client and business admin: proposals, SOWs, contracts, inbox, invoices, meetings, reports, SOPs, onboarding",
+    "daily-commands": "Slash commands for the daily routine: /today, /inbox, /eod, /week, /client-report, /new-proposal",
+    "my-business": "Skills that learn YOUR business: profile setup, brand voice, services and pricing, proposals, client reports, client context",
     "humanize": "Make AI-made work read and look human: remove AI writing tells, keep real voice, avoid generic AI design and imagery",
 }
 

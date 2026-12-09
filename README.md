@@ -4,8 +4,8 @@
 </p>
 
 <p align="center">
-  <a href="#categories"><img src="https://img.shields.io/badge/skills-1241%2B-blue" alt="Skills"></a>
-  <a href="#categories"><img src="https://img.shields.io/badge/categories-34-green" alt="Categories"></a>
+  <a href="#categories"><img src="https://img.shields.io/badge/skills-1253%2B-blue" alt="Skills"></a>
+  <a href="#categories"><img src="https://img.shields.io/badge/categories-36-green" alt="Categories"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-yellow" alt="License"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs Welcome"></a>
 </p>
@@ -96,6 +96,8 @@ Skills live in `~/.claude/commands/` (global) or `.claude/commands/` (project-sp
 | [Humanize](skills/humanize/) | 16 | Make AI-made writing, design, images and video read and look human |
 | [Agency Ops](skills/agency-ops/) | 32 | Daily client admin: proposals, SOWs, contracts, inbox, invoices, meetings, reports |
 | [Office Documents](skills/office-documents/) | 18 | Word, Excel, PowerPoint files, decks, file conversion |
+| [Daily Commands](skills/daily-commands/) | 6 | /today, /inbox, /eod, /week, /client-report, /new-proposal |
+| [My Business](skills/my-business/) | 6 | Learns your voice, services, prices, proposal and report formats, client context |
 
 ---
 
@@ -136,6 +138,17 @@ Claude Code loads skills from `<project>/.claude/skills/` and `~/.claude/skills/
 Presets: `core` (playbooks + router), `daily` (agency ops, Office, productivity), `website`, `marketing`, `ecommerce`, `apps`, `creative`, `agents`, `all`. With `-Link` the target gets directory junctions, so updates made here show up everywhere. Existing folders in the target are never overwritten. Linux/macOS: `scripts/use-skills.sh`.
 
 Tip: link only the categories a project needs. Every installed skill adds its description to Claude's context.
+
+## Daily Runner Scripts
+
+`scripts/daily/` has one-command PowerShell runners for the daily routine: `init-ops`, `start-day`, `new-client`, `new-project`, `check-tools`, `check-em-dash`, `backup-ops`. They work on a local `ops` folder (your business profile, clients, plans) that never goes into git. See [scripts/daily/README.md](scripts/daily/README.md).
+
+```powershell
+.\scripts\daily\init-ops.ps1 -Path D:\projects\ops     # once
+.\scripts\daily\start-day.ps1                          # every morning, then /today in Claude
+.\scripts\daily\new-project.ps1 -Path D:\projects\acme-site -Preset website -Client "Acme Bakery"
+.\scripts\daily\check-tools.ps1                        # what is installed, what each tool unlocks
+```
 
 ## Updating Imported Skills
 

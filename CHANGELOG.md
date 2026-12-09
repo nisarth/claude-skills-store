@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.6.0] - 2026-12-09
+
+### Added
+- `my-business` category: business-profile-setup, my-brand-voice, my-services, my-proposal, my-client-report, client-context (read your local ops/profile files)
+- `daily-commands` category: /today, /inbox, /eod, /week, /client-report, /new-proposal
+- `scripts/daily/` runners: init-ops, start-day (carries over unfinished tasks), new-client, new-project (CLAUDE.md, linked skills, client folder), check-tools, check-em-dash, backup-ops
+- `daily` preset now includes the commands and my-business skills
+
 ## [2.5.0] - 2026-12-07
 
 ### Added

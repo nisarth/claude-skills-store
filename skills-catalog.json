@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "totalSkills": 1241,
-  "categories": 34,
+  "totalSkills": 1253,
+  "categories": 36,
   "skills": [
     {
       "name": "client-health-dashboard",
@@ -2967,6 +2967,54 @@
       "description": "Triage and prioritize a support ticket or customer issue. Use when a new ticket comes in and needs categorization, assigning P1-P4 priority, deciding which team should handle it, or checking whether it is a duplicate or known issue before routing. Trigger with \"triage this ticket\", \"prioritize this\"",
       "quality": "verified",
       "addedDate": "2026-04-12"
+    },
+    {
+      "name": "client-report",
+      "category": "daily-commands",
+      "path": "skills/daily-commands/client-report/SKILL.md",
+      "description": "Command /client-report <client> [month]: produce that client's report as a Word or PowerPoint file in one go, using my-client-report with the user's format, voice and the data exports in the client's folder. Use when the user types /client-report or says \"report for <client>\".",
+      "quality": "verified",
+      "addedDate": "2026-12-09"
+    },
+    {
+      "name": "eod",
+      "category": "daily-commands",
+      "path": "skills/daily-commands/eod/SKILL.md",
+      "description": "Daily command /eod: close the day in three minutes. Logs what got done, updates every touched client's STATUS and TASKS, notes billable time, lists open loops and sets up tomorrow. Use when the user types /eod or says \"end of day\", \"wrap up my day\", or \"log today\".",
+      "quality": "verified",
+      "addedDate": "2026-12-09"
+    },
+    {
+      "name": "inbox",
+      "category": "daily-commands",
+      "path": "skills/daily-commands/inbox/SKILL.md",
+      "description": "Daily command /inbox: triage messages the user pasted or exported into ops/inbox/ (emails, chats, client messages). Sorts them into reply, decide, delegate, file and ignore, drafts replies in the user's voice, and adds tasks. Never sends anything. Use when the user types /inbox or says \"go through m",
+      "quality": "verified",
+      "addedDate": "2026-12-09"
+    },
+    {
+      "name": "new-proposal",
+      "category": "daily-commands",
+      "path": "skills/daily-commands/new-proposal/SKILL.md",
+      "description": "Command /new-proposal <client>: turn a brief (pasted, or in the client's folder) into a priced proposal in the user's format and voice, saved as Word and markdown. Creates the client folder if new. Use when the user types /new-proposal or says \"quote this\", \"proposal for <client>\", or \"write up this",
+      "quality": "verified",
+      "addedDate": "2026-12-09"
+    },
+    {
+      "name": "today",
+      "category": "daily-commands",
+      "path": "skills/daily-commands/today/SKILL.md",
+      "description": "Daily command /today: plan the day in two minutes. Rolls over unfinished tasks, reads this week's goals and every client's status, proposes the 3 outcomes that matter most and a time-blocked schedule, and writes ops/TODAY.md. Use when the user types /today or says \"plan my day\", \"what should I do to",
+      "quality": "verified",
+      "addedDate": "2026-12-09"
+    },
+    {
+      "name": "week",
+      "category": "daily-commands",
+      "path": "skills/daily-commands/week/SKILL.md",
+      "description": "Weekly command /week: review the week and plan the next. Wins, misses, client health, pipeline and cash, hours by client, and next week's goals written to ops/WEEK.md. Use when the user types /week or says \"weekly review\", \"plan next week\", or \"how did this week go\".",
+      "quality": "verified",
+      "addedDate": "2026-12-09"
     },
     {
       "name": "analyze",
@@ -9699,6 +9747,54 @@
       "source": "callstackincubator/agent-skills",
       "sourceUrl": "https://github.com/callstackincubator/agent-skills",
       "license": "MIT"
+    },
+    {
+      "name": "business-profile-setup",
+      "category": "my-business",
+      "path": "skills/my-business/business-profile-setup/SKILL.md",
+      "description": "One-time interview that captures how YOUR business works (brand voice, services, packages, prices, process, report and proposal formats, clients) and saves it as local profile files that every other skill reads. Run it first, then re-run any section to update it. Use when the user says \"set up my pr",
+      "quality": "verified",
+      "addedDate": "2026-12-09"
+    },
+    {
+      "name": "client-context",
+      "category": "my-business",
+      "path": "skills/my-business/client-context/SKILL.md",
+      "description": "Create and keep a short, always-current context folder per client (brief, status, tasks, contacts, decisions, links to project folders) so any session can pick up a client's work instantly. Use when the user says \"new client\", \"add client\", \"catch me up on <client>\", \"where are we with <client>\", \"u",
+      "quality": "verified",
+      "addedDate": "2026-12-09"
+    },
+    {
+      "name": "my-brand-voice",
+      "category": "my-business",
+      "path": "skills/my-business/my-brand-voice/SKILL.md",
+      "description": "Write or rewrite anything (emails, posts, website copy, proposals, reports, replies) in the user's own business voice, using ops/profile/brand-voice.md and their real samples. Use when the user says \"in my voice\", \"sound like me\", \"write as us\", \"match our tone\", or for any client-facing text when a",
+      "quality": "verified",
+      "addedDate": "2026-12-09"
+    },
+    {
+      "name": "my-client-report",
+      "category": "my-business",
+      "path": "skills/my-business/my-client-report/SKILL.md",
+      "description": "Build a client's monthly (or weekly) report in the user's own format: work done, results and KPIs (traffic, rankings, leads, sales, social), insights, next month's plan, saved as Word or PowerPoint in the client's folder. Use when the user says \"client report\", \"monthly report for <client>\", \"report",
+      "quality": "verified",
+      "addedDate": "2026-12-09"
+    },
+    {
+      "name": "my-proposal",
+      "category": "my-business",
+      "path": "skills/my-business/my-proposal/SKILL.md",
+      "description": "Write a client proposal in the user's own format, voice and prices: brief, scope, packages, timeline, price table, terms, next steps, saved as Word (.docx) and markdown in the client's folder. Use when the user says \"write a proposal for\", \"send a quote to\", \"proposal for <client>\", or \"turn this br",
+      "quality": "verified",
+      "addedDate": "2026-12-09"
+    },
+    {
+      "name": "my-services",
+      "category": "my-business",
+      "path": "skills/my-business/my-services/SKILL.md",
+      "description": "Answer and plan with the user's real services, packages, process and prices from ops/profile/services.md and pricing.md: scope a request, pick the right package, estimate time and cost, spot out-of-scope asks. Use when the user says \"what should I quote\", \"which package fits\", \"scope this\", \"is this",
+      "quality": "verified",
+      "addedDate": "2026-12-09"
     },
     {
       "name": "architecture-decision-records",

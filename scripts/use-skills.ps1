@@ -30,8 +30,8 @@ $RepoDir = Split-Path -Parent (Split-Path -Parent $MyInvocation.MyCommand.Path)
 $SkillsDir = Join-Path $RepoDir "skills"
 
 $Presets = @{
-    "core"      = @{ Skill = @("skills-router", "website-build-playbook", "brand-identity-kit", "logo-design", "deep-web-research", "agent-team-orchestration", "digital-marketing-playbook", "video-production-pipeline", "image-asset-pipeline", "ecommerce-growth-playbook", "quality-gate", "human-touch", "daily-work-os", "office-files-playbook", "humanizer", "stop-slop", "grill-me", "find-skills"); Category = @() }
-    "daily"     = @{ Skill = @("skills-router", "quality-gate", "human-touch", "humanizer", "grill-me"); Category = @("agency-ops", "office-documents", "productivity") }
+    "core"      = @{ Skill = @("skills-router", "website-build-playbook", "brand-identity-kit", "logo-design", "deep-web-research", "agent-team-orchestration", "digital-marketing-playbook", "video-production-pipeline", "image-asset-pipeline", "ecommerce-growth-playbook", "quality-gate", "human-touch", "daily-work-os", "office-files-playbook", "today", "inbox", "eod", "week", "client-report", "new-proposal", "business-profile-setup", "my-brand-voice", "my-services", "my-proposal", "my-client-report", "client-context", "humanizer", "stop-slop", "grill-me", "find-skills"); Category = @() }
+    "daily"     = @{ Skill = @("skills-router", "quality-gate", "human-touch", "humanizer", "grill-me"); Category = @("daily-commands", "my-business", "agency-ops", "office-documents", "productivity") }
     "website"   = @{ Skill = @("skills-router", "brand-identity-kit", "logo-design", "image-asset-pipeline"); Category = @("wordpress", "web-development", "seo") }
     "marketing" = @{ Skill = @("skills-router", "deep-web-research"); Category = @("marketing", "seo", "writing", "brand-voice", "humanize") }
     "ecommerce" = @{ Skill = @("skills-router", "image-asset-pipeline", "digital-marketing-playbook"); Category = @("ecommerce") }
