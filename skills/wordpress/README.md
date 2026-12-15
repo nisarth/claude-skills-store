@@ -2,7 +2,7 @@
 
 WordPress themes, plugins, blocks, WP-CLI, REST, WooCommerce, security, performance, plus the website build playbook
 
-79 skills.
+80 skills.
 
 <!-- skills-index:start -->
 | Skill | What it does | Source |
@@ -49,6 +49,7 @@ WordPress themes, plugins, blocks, WP-CLI, REST, WooCommerce, security, performa
 | [wp-freemius](wp-freemius/SKILL.md) | Use when integrating Freemius SDK into a WordPress plugin for monetisation - SDK bootstrap with fs_dynamic_init, feature gating with can_use_premium_code() /... | mralaminahamed/wp-dev-skills |
 | [wp-github-flow](wp-github-flow/SKILL.md) | Use when shipping work through GitHub - fixing a GitHub issue by URL/number, or committing and PR-ing uncommitted working-tree changes. Covers resolving ISSU... | mralaminahamed/wp-dev-skills |
 | [wp-guided-tour](wp-guided-tour/SKILL.md) | Use when adding a guided onboarding or feature-discovery tour to a WordPress admin plugin using Driver.js v1 - setting up the IIFE bundle (window.driver.js.d... | mralaminahamed/wp-dev-skills |
+| [wp-hacked-site-repair](wp-hacked-site-repair/SKILL.md) | Guide a non developer, one small step at a time, through cleaning hacked WordPress sites and fixing broken ones on cPanel hosting, without ever logging in: i... | store original |
 | [wp-headless-and-wpgraphql](wp-headless-and-wpgraphql/SKILL.md) | Headless WordPress and WPGraphQL review guidance. Use when reviewing decoupled WordPress architectures, WPGraphQL schema design, `register_graphql_field`, `r... | jorgerosal/wordpress-skills |
 | [wp-i18n-workflow](wp-i18n-workflow/SKILL.md) | Use when managing the full translation workflow for a WordPress plugin - registering text domain with load_plugin_textdomain, wrapping strings with __(), _e(... | mralaminahamed/wp-dev-skills |
 | [wp-interactivity-api](wp-interactivity-api/SKILL.md) | Use when building or debugging WordPress Interactivity API features (data-wp-* directives, @wordpress/interactivity store/state/actions, block viewScriptModu... | WordPress/agent-skills |

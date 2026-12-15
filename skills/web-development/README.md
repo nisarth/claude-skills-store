@@ -2,7 +2,7 @@
 
 Frontend design, UI/UX, React and Next.js, testing, accessibility, deployment
 
-59 skills.
+66 skills.
 
 <!-- skills-index:start -->
 | Skill | What it does | Source |
@@ -11,16 +11,23 @@ Frontend design, UI/UX, React and Next.js, testing, accessibility, deployment
 | [agent-browser](agent-browser/SKILL.md) | Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking ... | vercel-labs/agent-browser |
 | [api-and-interface-design](api-and-interface-design/SKILL.md) | Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, def... | addyosmani/agent-skills |
 | [api-designer](api-designer/SKILL.md) | Use when designing REST or GraphQL APIs, creating OpenAPI specifications, or planning API architecture. Invoke for resource modeling, versioning strategies, ... | Jeffallan/claude-skills |
+| [astro-best-practices](astro-best-practices/SKILL.md) | Apply performant, accessible, and maintainable defaults when building or reviewing Astro projects. | incluud/astro-agent-skills |
+| [astro-framework](astro-framework/SKILL.md) | Astro framework specialist for building fast, content-driven websites with islands architecture. Use when creating Astro components, configuring hydration (c... | delineas/astro-framework-agents |
+| [backup-and-disaster-recovery](backup-and-disaster-recovery/SKILL.md) | Plan and run backups, set recovery objectives, and run disaster recovery drills. Use this skill when defining RPO/RTO targets, designing backup architecture,... | rampstackco/claude-skills |
 | [brand-landingpage](brand-landingpage/SKILL.md) | Brand-first landing page designer - runs a brand-identity interview (colors, typography, shape language), then generates and iterates on a polished landing p... | wshobson/agents |
 | [browser-testing-with-devtools](browser-testing-with-devtools/SKILL.md) | Tests in real browsers via Chrome DevTools MCP. Use when building or debugging anything that runs in a browser. Use when you need to inspect the DOM, capture... | addyosmani/agent-skills |
 | [code-to-design](code-to-design/SKILL.md) | Convert frontend code (Vite, React, Angular, Vue, etc.) to a Stitch Design by chaining static HTML extraction, design system extraction, and file upload. **A... | google-labs-code/stitch-skills |
 | [composition-patterns](composition-patterns/SKILL.md) | React composition patterns that scale. Use when refactoring components with boolean prop proliferation, building flexible component libraries, or designing r... | vercel-labs/agent-skills |
+| [content-collection](content-collection/SKILL.md) | Set up and evolve Astro content collections with typed schemas and reliable querying patterns. | incluud/astro-agent-skills |
+| [content-migration](content-migration/SKILL.md) | Move content between platforms, domains, or URL structures while preserving SEO equity, user bookmarks, and integrations. Use this skill when planning a CMS ... | rampstackco/claude-skills |
 | [deploy-to-vercel](deploy-to-vercel/SKILL.md) | Deploy applications and websites to Vercel. Use when the user requests deployment actions like "deploy my app", "deploy and give me the link", "push this liv... | vercel-labs/agent-skills |
 | [design-loop](design-loop/SKILL.md) | Autonomous multi-page site builder using a baton-passing loop. Each iteration reads a task from .design/next-prompt.md, generates a page in HTML/Tailwind, in... | jezweb/claude-skills |
 | [design-md](design-md/SKILL.md) | Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files | google-labs-code/stitch-skills |
 | [design-review](design-review/SKILL.md) | Review a web app or page for visual design quality - layout, typography, spacing, colour, hierarchy, consistency, interaction patterns, and responsive behavi... | jezweb/claude-skills |
 | [design-system-jez](design-system-jez/SKILL.md) | Extract a complete design system from an existing website or screenshot into a DESIGN.md file. Analyses colours, typography, component styles, spacing, and a... | jezweb/claude-skills |
 | [design-system-uupm](design-system-uupm/SKILL.md) | Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scal... | nextlevelbuilder/ui-ux-pro-max-skill |
+| [domain-strategy](domain-strategy/SKILL.md) | Plan, manage, and optimize a domain portfolio. Use this skill for DNS architecture decisions, redirect strategies, registrar choice, parking unused domains, ... | rampstackco/claude-skills |
+| [email-deliverability](email-deliverability/SKILL.md) | Make sure email actually reaches inboxes. Use this skill when setting up email authentication (SPF, DKIM, DMARC), diagnosing emails landing in spam, planning... | rampstackco/claude-skills |
 | [enhance-prompt](enhance-prompt/SKILL.md) | Transforms vague UI ideas into polished, Stitch-optimized prompts. Enhances specificity, adds UI/UX keywords, injects design system context, and structures o... | google-labs-code/stitch-skills |
 | [extract-design-md](extract-design-md/SKILL.md) | Extract a comprehensive design system (DESIGN.md) directly from frontend source code - React, Vue, Svelte, Angular, plain HTML/CSS, or any web framework. Ana... | google-labs-code/stitch-skills |
 | [extract-static-html](extract-static-html/SKILL.md) | Extract self-contained static HTML from a built web application or React components by inlining CSS and images. Use this skill whenever you need to capture a... | google-labs-code/stitch-skills |

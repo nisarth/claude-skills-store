@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.7.0] - 2026-12-15
+
+### Added
+- New `local-seo` category (26 skills, garrettjsmith): Google Business Profile, suspension recovery, citations, reviews, service-area and multi-location SEO, local ads, reporting
+- Astro skills (delineas, incluud), cold outreach and deliverability (mbfinotti), email deliverability, content migration, domain strategy, backups and content refresh (rampstackco), entity SEO, E-E-A-T, IndexNow and SERP features (kostja94), vendor contract review (claude-marketing), video render QC (wshobson)
+- Importer `--new-only`: add new skills without overwriting existing folders
+
+### Fixed
+- Sample passwords in imported `.env.example` files were restored by re-imports; the importer now replaces them with CHANGE_ME every time
+
 ## [2.6.0] - 2026-12-09
 
 ### Added

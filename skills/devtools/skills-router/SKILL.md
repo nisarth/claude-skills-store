@@ -35,6 +35,9 @@ Name the domain(s) and the deliverable. Big tasks usually span several domains (
 | n8n or workflow automation | `using-n8n-skills-official`, `n8n-workflow-patterns` |
 | LLM apps, RAG, embeddings | `rag-implementation`, `prompt-engineering-patterns`, `llm-evaluation` |
 | Online store (Shopify, Etsy, eBay, Amazon) | `ecommerce-growth-playbook` |
+| Local business (Google Maps, GBP, citations, reviews) | `local-seo-audit`, `gbp-optimization`, `review-management`, `local-reporting` |
+| Cold outreach | `sales-icp-definition`, `sales-outbound-sequence`, `cold-email-deliverability` |
+| Astro site | `astro-framework`, `astro-best-practices` |
 | Payments | `stripe-best-practices`, `stripe-integration` |
 | App backend (Firebase, Supabase, Cloudflare) | `firebase-basics`, `supabase`, `cloudflare` |
 | Mobile app | `expo-overview`, `react-native-best-practices` |

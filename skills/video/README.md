@@ -2,7 +2,7 @@
 
 Remotion, FFmpeg, AI voice and video, video strategy and production pipeline
 
-24 skills.
+25 skills.
 
 <!-- skills-index:start -->
 | Skill | What it does | Source |
@@ -20,6 +20,7 @@ Remotion, FFmpeg, AI voice and video, video strategy and production pipeline
 | [remotion-official](remotion-official/SKILL.md) | Router for all Remotion skills | digitalsamba/claude-code-video-toolkit |
 | [remotion-video](remotion-video/SKILL.md) | Remotion video production best practices - spring animations, interpolation patterns, SVG draw-on effects, scene transitions, chart animations, audio integra... | thatrebeccarae/claude-marketing |
 | [runpod](runpod/SKILL.md) | Cloud GPU processing via RunPod serverless. Use when setting up RunPod endpoints, deploying Docker images, managing GPU resources, troubleshooting endpoint i... | digitalsamba/claude-code-video-toolkit |
+| [shot-sheet-qc](shot-sheet-qc/SKILL.md) | Use when producing a rendered video that has to match a plan - a narrated documentary, explainer, or demo built in Remotion or any MP4 pipeline. Lock the ing... | wshobson/agents |
 | [synthetic-ui-demo](synthetic-ui-demo/SKILL.md) | Product demo and release-notes videos with no screen recording. Rebuild the app's screens as static React from its source code, then drive them in Remotion w... | digitalsamba/claude-code-video-toolkit |
 | [video](video/SKILL.md) | When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to mak... | coreyhaines31/marketingskills |
 | [video-animatic](video-animatic/SKILL.md) | Use when building an animation, motion graphic, kinetic type, animated chart from data, or animatic with code and rendering it to MP4 frame-exact. Compiles a... | alirezarezvani/claude-skills |

@@ -26,15 +26,20 @@ cp skills/seo/seo-audit/SKILL.md ~/.claude/commands/seo-audit.md
 ```
 
 <!-- skills-index:start -->
-## Full Skill Index (56)
+## Full Skill Index (63)
 
 | Skill | What it does | Source |
 |---|---|---|
 | [aeo-geo-optimizer](aeo-geo-optimizer/SKILL.md) | Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) specialist. Optimize content and websites to appear in AI-generated answers from Ch... | thatrebeccarae/claude-marketing |
 | [ai-seo](ai-seo/SKILL.md) | When the user wants to get cited and recommended in AI answers (ChatGPT, Perplexity, AI Overviews), or asks why AI cites a competitor, which content gets cit... | coreyhaines31/marketingskills |
+| [content-refresh-system](content-refresh-system/SKILL.md) | Systematic content refresh discipline. Quarterly audits, refresh prioritization (which pieces, when, how deep), refresh-vs-merge-vs-delete decisions, the lif... | rampstackco/claude-skills |
 | [directory-submissions](directory-submissions/SKILL.md) | When the user wants to list a product in startup, SaaS, AI, MCP, and review directories, or asks which directories are worth it or whether listings are worki... | coreyhaines31/marketingskills |
 | [docs-auditor](docs-auditor/SKILL.md) | Audits any developer documentation site across 33 checks in 7 categories and produces a scored report (out of 100) with Pass / Warn / Fail status per check. ... | infrasity-labs/dev-gtm-claude-skills |
+| [eeat-signals](eeat-signals/SKILL.md) | Evaluates and plans verifiable E-E-A-T trust, experience, and authorship signals for YMYL and competitive content. Use when auditing credibility, author attr... | kostja94/marketing-skills |
+| [entity-seo](entity-seo/SKILL.md) | Audits and strengthens brand, product, and author entity recognition via Entity Home alignment, reciprocal sameAs corroboration, and Knowledge Panel hygiene.... | kostja94/marketing-skills |
+| [featured-snippet](featured-snippet/SKILL.md) | Optimizes page copy and semantic HTML for Featured Snippets (Position Zero), PAA, and snippet controls. Use when targeting paragraph, list, or table extracti... | kostja94/marketing-skills |
 | [geo-optimizer](geo-optimizer/SKILL.md) | Optimize existing blog posts and web content for GEO (Generative Engine Optimization) - AI search visibility on ChatGPT, Perplexity, Claude, and Google AI Ov... | infrasity-labs/dev-gtm-claude-skills |
+| [indexnow](indexnow/SKILL.md) | Configures IndexNow URL notifications for Bing, Yandex, Naver, and Seznam via /{key}.txt verification and GET/POST batches. Use when setting up IndexNow, syn... | kostja94/marketing-skills |
 | [keyword-clustering](keyword-clustering/SKILL.md) | Cluster a list of keywords into topical groups with search intent labels, validated search volume, KD, and CPC data. Use this skill whenever a user provides ... | infrasity-labs/dev-gtm-claude-skills |
 | [landing-page-auditor](landing-page-auditor/SKILL.md) | Audits any landing or service page across 48 checks in 10 categories for LLM/AI discoverability, GEO readiness, content clarity, schema markup, internal link... | infrasity-labs/dev-gtm-claude-skills |
 | [link-building](link-building/SKILL.md) | Plan link building campaigns with prospect identification, outreach templates, anchor text strategy, and progress tracking. Use when building backlinks for a... | store original |
@@ -45,6 +50,7 @@ cp skills/seo/seo-audit/SKILL.md ~/.claude/commands/seo-audit.md
 | [orphan-pages-internal-linking-opportunities](orphan-pages-internal-linking-opportunities/SKILL.md) | Audit any domain for orphan blog pages, map internal links across all blog posts, generate keyword-backed interlinking briefs via DataForSEO, and produce a s... | infrasity-labs/dev-gtm-claude-skills |
 | [programmatic-seo](programmatic-seo/SKILL.md) | When the user wants SEO pages at scale from templates and data, or asks whether a page set will rank or look thin: location, integration, comparison, directo... | coreyhaines31/marketingskills |
 | [programmatic-seo-rm](programmatic-seo-rm/SKILL.md) | Template-based page generation at scale for SEO. Data-driven content, internal linking architecture, and automated optimization for large-scale content opera... | thatrebeccarae/claude-marketing |
+| [rendering-strategies](rendering-strategies/SKILL.md) | Audits and selects web rendering strategies (SSG, SSR, ISR, RSC, CSR) for search engine and AI crawler visibility. Use for initial-HTML checks, JavaScript SE... | kostja94/marketing-skills |
 | [schema](schema/SKILL.md) | When the user wants to add, fix, or validate schema markup (JSON-LD), or asks which type fits a page or whether some markup is allowed: product, review, reci... | coreyhaines31/marketingskills |
 | [schema-markup-generator](schema-markup-generator/SKILL.md) | Generate structured data markup (JSON-LD) for rich results, AI search visibility, and enhanced SERP features. Supports Article, FAQ, HowTo, Product, Review, ... | thatrebeccarae/claude-marketing |
 | [sdk-docs-auditor](sdk-docs-auditor/SKILL.md) | Audits any SDK documentation site and produces a fully scored, downloadable HTML report. Use this skill whenever a user provides a documentation URL and asks... | infrasity-labs/dev-gtm-claude-skills |
@@ -83,6 +89,7 @@ cp skills/seo/seo-audit/SKILL.md ~/.claude/commands/seo-audit.md
 | [seo-sitemap](seo-sitemap/SKILL.md) | Analyze existing XML sitemaps or generate new ones with industry templates. Validates format, URLs, and structure. Use when user says "sitemap", "generate si... | AgriciDaniel/claude-seo |
 | [seo-sxo](seo-sxo/SKILL.md) | Diagnose search-experience and intent mismatches using SERP page types, user stories, and persona scoring. Use when ranking problems appear intent- or layout... | AgriciDaniel/claude-seo |
 | [seo-technical](seo-technical/SKILL.md) | Audit technical SEO across crawlability, indexability, security, URLs, mobile, Core Web Vitals, rendering, structured data, and IndexNow. Use when the user a... | AgriciDaniel/claude-seo |
+| [serp-features](serp-features/SKILL.md) | Audits SERP feature layouts, rich-result eligibility, AI answer summaries, and zero-click tradeoffs to guide keyword and page strategy. Use for SERP diagnosi... | kostja94/marketing-skills |
 | [site-architecture](site-architecture/SKILL.md) | When the user wants to plan or restructure a website, or asks which pages they need or where something belongs: hierarchy, navigation, URL structure, interna... | coreyhaines31/marketingskills |
 | [technical-seo](technical-seo/SKILL.md) | Run a technical SEO audit covering site speed, crawlability, indexation, structured data, and Core Web Vitals. Use when diagnosing crawl issues, preparing fo... | store original |
 | [technical-seo-audit](technical-seo-audit/SKILL.md) | Deep technical SEO auditing covering crawlability, indexation, Core Web Vitals, site architecture, canonicalization, structured data validation, and performa... | thatrebeccarae/claude-marketing |

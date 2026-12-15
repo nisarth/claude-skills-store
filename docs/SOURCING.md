@@ -39,12 +39,13 @@ These skills were copied in by `scripts/import_skills.py` from [sources/manifest
 | [infrasity-labs/dev-gtm-claude-skills](https://github.com/infrasity-labs/dev-gtm-claude-skills) | MIT | 142 | design, seo, writing |
 | [respira-press/agent-skills-wordpress](https://github.com/respira-press/agent-skills-wordpress) | MIT | 56 | wordpress, wordpress-page-builders |
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | 53 | images, marketing, seo, video |
+| [wshobson/agents](https://github.com/wshobson/agents) | MIT | 50 | ai-agents, ai-automation, design, ecommerce, humanize, marketing, office-documents, research, video, web-development |
+| [thatrebeccarae/claude-marketing](https://github.com/thatrebeccarae/claude-marketing) | MIT | 50 | ecommerce, images, marketing, seo, video, web-development |
 | [onewave-ai/claude-skills](https://github.com/onewave-ai/claude-skills) | MIT | 49 | agency-ops, branding-design, marketing, office-documents |
-| [wshobson/agents](https://github.com/wshobson/agents) | MIT | 49 | ai-agents, ai-automation, design, ecommerce, humanize, marketing, office-documents, research, web-development |
-| [thatrebeccarae/claude-marketing](https://github.com/thatrebeccarae/claude-marketing) | MIT | 49 | ecommerce, images, marketing, seo, video, web-development |
 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | MIT | 36 | ai-agents, branding-design, marketing, research, video |
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | MIT | 29 | seo |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | 26 | ai-coding-workflow, web-development |
+| [garrettjsmith/localseoskills](https://github.com/garrettjsmith/localseoskills) | MIT | 26 | local-seo |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | 25 | ai-coding-workflow, productivity |
 | [cloudflare/skills](https://github.com/cloudflare/skills) | Apache-2.0 | 24 | app-platforms |
 | [softaworks/agent-toolkit](https://github.com/softaworks/agent-toolkit) | MIT | 23 | ai-coding-workflow, branding-design, design, devtools, marketing, research, writing |
@@ -71,10 +72,14 @@ These skills were copied in by `scripts/import_skills.py` from [sources/manifest
 | [callstackincubator/agent-skills](https://github.com/callstackincubator/agent-skills) | MIT | 7 | mobile-apps |
 | [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) | MIT | 7 | productivity |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT | 6 | branding-design, web-development |
+| [mbfinotti/sales-skills](https://github.com/mbfinotti/sales-skills) | MIT | 6 | sales |
+| [kostja94/marketing-skills](https://github.com/kostja94/marketing-skills) | MIT | 6 | seo |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | MIT | 6 | web-development |
+| [rampstackco/claude-skills](https://github.com/rampstackco/claude-skills) | MIT | 5 | seo, web-development |
 | [tivojn/Office](https://github.com/tivojn/Office) | MIT | 3 | office-documents |
 | [supabase/agent-skills](https://github.com/supabase/agent-skills) | MIT | 2 | app-platforms |
 | [Shopify/shopify-ai-toolkit](https://github.com/Shopify/shopify-ai-toolkit) | MIT | 2 | ecommerce |
+| [incluud/astro-agent-skills](https://github.com/incluud/astro-agent-skills) | MIT | 2 | web-development |
 | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | MIT | 1 | design |
 | [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer) | MIT | 1 | design |
 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | MIT | 1 | devtools |
@@ -88,6 +93,7 @@ These skills were copied in by `scripts/import_skills.py` from [sources/manifest
 | [YouMind-OpenLab/ai-image-prompts-skill](https://github.com/YouMind-OpenLab/ai-image-prompts-skill) | MIT | 1 | images |
 | [jordanrendric/claude-video-vision](https://github.com/jordanrendric/claude-video-vision) | MIT | 1 | video |
 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Apache-2.0 | 1 | web-development |
+| [delineas/astro-framework-agents](https://github.com/delineas/astro-framework-agents) | MIT | 1 | web-development |
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0 | 1 | web-development |
 | [leonxlnx/taste-skill](https://github.com/leonxlnx/taste-skill) | MIT | 1 | web-development |
 | [Automattic/claude-code-wordpress.com](https://github.com/Automattic/claude-code-wordpress.com) | GPL-2.0 | 1 | wordpress |

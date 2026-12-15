@@ -5,6 +5,7 @@ Usage:
   python scripts/import_skills.py            # import from local clones in .sources/
   python scripts/import_skills.py --clone    # git clone any missing source repos first
   python scripts/import_skills.py --dry-run  # show what would be imported
+  python scripts/import_skills.py --new-only # add new skills only, do not overwrite existing ones
 
 What it does for every imported skill:
   * copies the whole skill folder (SKILL.md, references, scripts, templates)
@@ -47,7 +48,7 @@ def IGNORE(directory, names):
 TEXT_EXT = {".md", ".txt", ".py", ".sh", ".js", ".mjs", ".ts", ".json", ".php", ".yml", ".yaml",
             ".html", ".css", ".neon", ".dist", ".ini", ".toml", ".xml", ".svg", ".tsx", ".jsx", ""}
 MAX_FILE = 5 * 1024 * 1024
-EM = "—"
+EM = "\u2014"
 
 CATEGORY_INFO = {
     "wordpress": "WordPress themes, plugins, blocks, WP-CLI, REST, WooCommerce, security, performance",
@@ -181,6 +182,16 @@ def strip_em_dashes(folder: Path) -> None:
             f.write_text(t, encoding="utf-8", newline="")
 
 
+def scrub_example_passwords(folder: Path) -> None:
+    """Sample .env files must not carry ready-to-use passwords (workspace rule): use CHANGE_ME."""
+    for f in folder.rglob(".env*"):
+        if f.is_file():
+            t = f.read_text(encoding="utf-8")
+            new = re.sub(r"(?m)^(\w*PASSWORD)=(?!REPLACE|CHANGE)[^\r\n]+", r"\1=CHANGE_ME", t)
+            if new != t:
+                f.write_text(new, encoding="utf-8", newline="")
+
+
 def upstream_license(repo_path: Path):
     for pat in ("LICENSE*", "LICENCE*", "COPYING*"):
         hits = sorted(repo_path.glob(pat))
@@ -219,6 +230,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--clone", action="store_true", help="clone missing source repos into .sources/")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--new-only", action="store_true", help="add missing skills, leave existing folders untouched")
     args = ap.parse_args()
 
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
@@ -257,6 +269,8 @@ def main() -> int:
                 n += 1
             used.add(name)
             dest = SKILLS / src["category"] / name
+            if args.new_only and dest.exists():
+                continue
             rel_src = skill_dir.relative_to(rpath).as_posix() if skill_dir != rpath else "."
             imported.append({"name": name, "orig": orig, "src": src, "dest": dest, "rel": rel_src})
             if args.dry_run:
@@ -265,6 +279,7 @@ def main() -> int:
 
             shutil.copytree(skill_dir, dest, ignore=IGNORE, dirs_exist_ok=True)
             strip_em_dashes(dest)
+            scrub_example_passwords(dest)
             skill_md = dest / "SKILL.md"
             text = skill_md.read_text(encoding="utf-8")
             skill_md.write_text(cap_description(ensure_description(set_name(text, name), name)), encoding="utf-8", newline="")

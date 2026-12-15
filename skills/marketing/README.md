@@ -32,7 +32,7 @@ cp skills/marketing/campaign-plan/SKILL.md ~/.claude/commands/campaign-plan.md
 ```
 
 <!-- skills-index:start -->
-## Full Skill Index (125)
+## Full Skill Index (126)
 
 | Skill | What it does | Source |
 |---|---|---|
@@ -156,6 +156,7 @@ cp skills/marketing/campaign-plan/SKILL.md ~/.claude/commands/campaign-plan.md
 | [tiktok-ads](tiktok-ads/SKILL.md) | TikTok Ads platform expertise. Audit campaigns, creative strategy, audience targeting, Spark Ads, TikTok Shop integration, pixel/Events API setup, and perfor... | thatrebeccarae/claude-marketing |
 | [utm-attribution-strategy](utm-attribution-strategy/SKILL.md) | UTM parameter strategy, campaign tracking, and marketing attribution modeling. Build consistent UTM taxonomies, configure attribution models, measure cross-c... | thatrebeccarae/claude-marketing |
 | [utm-link-generator](utm-link-generator/SKILL.md) | Generates properly tagged UTM links with consistent naming conventions. Maintains a UTM registry file (utm-registry.json) to enforce naming consistency, prev... | onewave-ai/claude-skills |
+| [vendor-contract-review](vendor-contract-review/SKILL.md) | Review, redline, and draft marketing vendor agreements from the customer's side - MSAs, SaaS subscription terms, order forms, SLAs, DPAs, agency SOWs, creato... | thatrebeccarae/claude-marketing |
 | [wasted-spend-finder](wasted-spend-finder/SKILL.md) | Systematic analysis of Google Ads and Meta advertising spend to identify wasted budget. Produces actionable exclusion lists with thematic categorization and ... | thatrebeccarae/claude-marketing |
 | [webinar-marketing](webinar-marketing/SKILL.md) | Use when planning, promoting or fixing a webinar or virtual event (registrations, show-up, follow-up, conversion). Scores each funnel stage with webinar_funn... | alirezarezvani/claude-skills |
 | [webinar-to-content-multiplier](webinar-to-content-multiplier/SKILL.md) | Convert webinar recordings into blog posts, social snippets, email series. Extract key quotes, statistics, and soundbites. | onewave-ai/claude-skills |

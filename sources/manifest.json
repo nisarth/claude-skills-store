@@ -1720,6 +1720,114 @@
     "typography-scale-builder",
     "stock-photo-finder"
    ]
+  },
+  {
+   "id": "gsmith",
+   "repo": "garrettjsmith/localseoskills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "local-seo",
+   "base": "skills",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    "*-tool",
+    "dispatch",
+    "brief"
+   ]
+  },
+  {
+   "id": "delineas",
+   "repo": "delineas/astro-framework-agents",
+   "license": "MIT",
+   "tier": "community",
+   "category": "web-development",
+   "base": "skills",
+   "include": [
+    "astro-framework"
+   ]
+  },
+  {
+   "id": "incluud",
+   "repo": "incluud/astro-agent-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "web-development",
+   "base": "skills",
+   "include": [
+    "astro-best-practices",
+    "content-collection"
+   ]
+  },
+  {
+   "id": "mbf",
+   "repo": "mbfinotti/sales-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "sales",
+   "base": "skills",
+   "include": [
+    "cold-email-deliverability",
+    "cold-email-subject-line-tester",
+    "sales-outbound-sequence",
+    "sales-outreach-personalization",
+    "sales-icp-definition",
+    "sales-discovery-questions"
+   ]
+  },
+  {
+   "id": "ramp",
+   "repo": "rampstackco/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "web-development",
+   "base": "skills",
+   "include": [
+    "email-deliverability",
+    "content-migration",
+    "domain-strategy",
+    "backup-and-disaster-recovery"
+   ]
+  },
+  {
+   "id": "ramp",
+   "repo": "rampstackco/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "seo",
+   "base": "skills",
+   "include": [
+    "content-refresh-system"
+   ]
+  },
+  {
+   "id": "kostja",
+   "repo": "kostja94/marketing-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "seo",
+   "base": "skills",
+   "include": [
+    "entity-seo",
+    "eeat-signals",
+    "indexnow",
+    "rendering-strategies",
+    "featured-snippet",
+    "serp-features"
+   ],
+   "recursive": true
+  },
+  {
+   "id": "wsh",
+   "repo": "wshobson/agents",
+   "license": "MIT",
+   "tier": "community",
+   "category": "video",
+   "base": "plugins/motion-design/skills",
+   "include": [
+    "shot-sheet-qc"
+   ]
   }
  ],
  "_archived": {

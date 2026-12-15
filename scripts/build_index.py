@@ -31,6 +31,7 @@ CATEGORY_INFO = {
     "agency-ops": "Daily client and business admin: proposals, SOWs, contracts, inbox, invoices, meetings, reports, SOPs, onboarding",
     "daily-commands": "Slash commands for the daily routine: /today, /inbox, /eod, /week, /client-report, /new-proposal",
     "my-business": "Skills that learn YOUR business: profile setup, brand voice, services and pricing, proposals, client reports, client context",
+    "local-seo": "Google Business Profile, map pack, citations, reviews, service-area and multi-location SEO, local ads and reporting",
     "humanize": "Make AI-made work read and look human: remove AI writing tells, keep real voice, avoid generic AI design and imagery",
 }
 
@@ -51,7 +52,7 @@ def description(text: str) -> str:
                     else:
                         break
                 val = " ".join(parts)
-            return val.strip("'\"").replace("—", "-")
+            return val.strip("'\"").replace("\u2014", "-")
     return ""
 
 

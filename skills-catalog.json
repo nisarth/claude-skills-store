@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "totalSkills": 1253,
-  "categories": 36,
+  "totalSkills": 1302,
+  "categories": 37,
   "skills": [
     {
       "name": "client-health-dashboard",
@@ -7921,6 +7921,295 @@
       "addedDate": "2026-04-12"
     },
     {
+      "name": "ai-local-search",
+      "category": "local-seo",
+      "path": "skills/local-seo/ai-local-search/SKILL.md",
+      "description": "When the user wants to optimize for AI-powered local search results including Google AI Overviews, AI Mode, ChatGPT, Gemini, Perplexity, or Grok. Also use when the user mentions \"AI Overviews,\" \"AI search local,\" \"ChatGPT local,\" \"GEO,\" \"LLMO,\" \"generative search,\" \"AI recommendations,\" \"AI Mode,\" o",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "apple-business-connect",
+      "category": "local-seo",
+      "path": "skills/local-seo/apple-business-connect/SKILL.md",
+      "description": "When the user wants to optimize their Apple Maps listing, set up Apple Business Connect, or improve visibility in Apple's ecosystem. Also use when the user mentions \"Apple Maps,\" \"Apple Business Connect,\" \"Siri local,\" \"Apple listings,\" \"Apple Intelligence local,\" or \"Maps on iPhone.\" For Google Bus",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "bing-places",
+      "category": "local-seo",
+      "path": "skills/local-seo/bing-places/SKILL.md",
+      "description": "When the user wants to optimize their Bing Maps listing, set up Bing Places for Business, or improve visibility in Microsoft's search ecosystem. Also use when the user mentions \"Bing Places,\" \"Bing Maps,\" \"Bing local,\" \"Microsoft local listings,\" or \"Copilot local.\" For Google Business Profile, see ",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "client-deliverables",
+      "category": "local-seo",
+      "path": "skills/local-seo/client-deliverables/SKILL.md",
+      "description": "When the user needs to create a client-facing document such as an SEO audit, proposal, scope of work, competitive analysis report, onboarding document, or market intelligence report. Also use when the user mentions \"audit report,\" \"proposal,\" \"scope of work,\" \"SOW,\" \"pitch deck,\" \"client presentatio",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "gbp-api-automation",
+      "category": "local-seo",
+      "path": "skills/local-seo/gbp-api-automation/SKILL.md",
+      "description": "When the user wants to programmatically manage Google Business Profiles at scale via API, automate GBP updates, build GBP management tools, or integrate GBP data into their systems. Also use when the user mentions \"GBP API,\" \"Google Business Profile API,\" \"bulk GBP management,\" \"automate GBP,\" \"GBP ",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "gbp-optimization",
+      "category": "local-seo",
+      "path": "skills/local-seo/gbp-optimization/SKILL.md",
+      "description": "When the user wants to set up, optimize, or manage a Google Business Profile, or improve visibility in Google's local map pack. Also use when the user mentions \"GBP,\" \"Google Business Profile,\" \"Google My Business,\" \"GMB,\" \"business listing,\" \"Google Maps listing,\" \"optimize my profile,\" \"map pack,\"",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "gbp-posts",
+      "category": "local-seo",
+      "path": "skills/local-seo/gbp-posts/SKILL.md",
+      "description": "When the user wants to create, schedule, or optimize Google Business Profile posts. Also use when the user mentions \"GBP posts,\" \"Google posts,\" \"GMB updates,\" \"business profile posts,\" \"what should I post on Google,\" or \"GBP content calendar.\" For overall GBP optimization, see gbp-optimization.",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "gbp-suspension-recovery",
+      "category": "local-seo",
+      "path": "skills/local-seo/gbp-suspension-recovery/SKILL.md",
+      "description": "When the user's Google Business Profile has been suspended, disabled, or is under review. Also use when the user mentions \"suspended,\" \"GBP suspension,\" \"listing disabled,\" \"profile removed,\" \"reinstatement,\" \"Google suspended my business,\" \"guideline violation,\" or \"my listing disappeared.\" For gen",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "geogrid-analysis",
+      "category": "local-seo",
+      "path": "skills/local-seo/geogrid-analysis/SKILL.md",
+      "description": "When the user wants to analyze local ranking data using geogrid scans, interpret map pack rankings across a geographic area, or understand ARP/ATRP/SoLV metrics. Also use when the user mentions \"geogrid,\" \"rank grid,\" \"local rank tracking,\" \"Local Falcon,\" \"grid scan,\" \"map pack rankings,\" \"ranking ",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "local-citations",
+      "category": "local-seo",
+      "path": "skills/local-seo/local-citations/SKILL.md",
+      "description": "When the user wants to build citations, fix NAP inconsistencies, manage business directory listings, or audit citation presence. Also use when the user mentions \"citations,\" \"NAP consistency,\" \"business directories,\" \"listing management,\" \"data aggregators,\" or \"citation cleanup.\" For GBP profile wo",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "local-competitor-analysis",
+      "category": "local-seo",
+      "path": "skills/local-seo/local-competitor-analysis/SKILL.md",
+      "description": "When the user wants to analyze local search competitors, benchmark against map pack rivals, or understand why competitors outrank them. Also use when the user mentions \"competitor analysis,\" \"who's outranking me,\" \"competitor GBP,\" \"local competition,\" or \"competitive audit.\" For geogrid-specific ra",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "local-content-briefs",
+      "category": "local-seo",
+      "path": "skills/local-seo/local-content-briefs/SKILL.md",
+      "description": "Generate complete semantic content briefs for local SEO content - location pages, service pages, blog posts, FAQ content, and pillar pages. Use this skill when the user needs a content brief for any piece of local SEO content, has a concept cluster from local-content-strategy and needs to brief the ",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "local-content-strategy",
+      "category": "local-seo",
+      "path": "skills/local-seo/local-content-strategy/SKILL.md",
+      "description": "Build a complete local content strategy from keyword research output. Use this skill when the user has completed keyword research and needs to organize keywords into concept clusters, assign each cluster to the right content vehicle (location page, GBP service, blog post, FAQ, near-me GBP signal), s",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "local-keyword-research",
+      "category": "local-seo",
+      "path": "skills/local-seo/local-keyword-research/SKILL.md",
+      "description": "When the user wants to research keywords for a local business, find local search opportunities, build a keyword map for location pages, or understand local search intent. Also use when the user mentions \"local keywords,\" \"keyword research,\" \"service area keywords,\" \"near me keywords,\" \"local search ",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "requires": [
+        "DataForSEO"
+      ],
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "local-landing-pages",
+      "category": "local-seo",
+      "path": "skills/local-seo/local-landing-pages/SKILL.md",
+      "description": "When the user wants to create location pages, service-area pages, city pages, or locally-relevant content for SEO. Also use when the user mentions \"location pages,\" \"city pages,\" \"service area pages,\" \"local landing pages,\" \"[service] in [city] pages,\" \"local content,\" \"local blog,\" \"neighborhood co",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "local-link-building",
+      "category": "local-seo",
+      "path": "skills/local-seo/local-link-building/SKILL.md",
+      "description": "When the user wants to build local backlinks, earn links from community organizations, or develop a local link building strategy. Also use when the user mentions \"local links,\" \"local backlinks,\" \"community links,\" \"sponsor links,\" \"chamber of commerce link,\" or \"local PR.\" For citation building, se",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "local-markets",
+      "category": "local-seo",
+      "path": "skills/local-seo/local-markets/SKILL.md",
+      "description": "Country-specific local SEO facts for businesses outside the United States. Load whenever the business, address, phone number, keyword or brief points to a country other than the US, or the user mentions \"Brazil,\" \"Mexico,\" \"Spain,\" \"UK,\" \"Canada,\" \"Australia,\" \"Germany,\" \"international,\" \"another co",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "local-ppc-ads",
+      "category": "local-seo",
+      "path": "skills/local-seo/local-ppc-ads/SKILL.md",
+      "description": "When the user wants to run geographically targeted Google Ads (PPC) campaigns for a local business. Also use when the user mentions \"local PPC,\" \"geotargeted ads,\" \"radius targeting,\" \"Google Ads for local business,\" \"local search campaigns,\" \"geographic PPC,\" or \"Google Ads location targeting.\" For",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "local-reporting",
+      "category": "local-seo",
+      "path": "skills/local-seo/local-reporting/SKILL.md",
+      "description": "When the user wants to create local SEO reports, track local ranking performance, set up reporting dashboards, or communicate results to clients. Also use when the user mentions \"local SEO report,\" \"client reporting,\" \"local metrics,\" \"KPIs for local,\" \"GBP insights,\" \"how to measure local SEO,\" or ",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "local-schema",
+      "category": "local-seo",
+      "path": "skills/local-seo/local-schema/SKILL.md",
+      "description": "When the user wants to implement LocalBusiness structured data, location schema, or local-specific JSON-LD markup. Also use when the user mentions \"local schema,\" \"LocalBusiness schema,\" \"structured data for local,\" \"JSON-LD for business,\" \"NAP schema,\" or \"local business markup.\" For general schema",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "local-search-ads",
+      "category": "local-seo",
+      "path": "skills/local-seo/local-search-ads/SKILL.md",
+      "description": "When the user wants to run ads that appear inside the Google Maps local pack / map pack results. Also use when the user mentions \"local search ads,\" \"map pack ads,\" \"ads in the map results,\" \"local pack ads,\" \"Google Maps ads,\" \"location extensions ads,\" or \"promoted pins on Google Maps.\" For LSAs (",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "local-seo-audit",
+      "category": "local-seo",
+      "path": "skills/local-seo/local-seo-audit/SKILL.md",
+      "description": "When the user wants to audit, review, or diagnose a business's local search presence. Also use when the user mentions \"local SEO audit,\" \"why am I not showing up on Google Maps,\" \"local search issues,\" \"local ranking problems,\" \"GBP audit,\" or \"local presence check.\" For geogrid-specific analysis, s",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "lsa-ads",
+      "category": "local-seo",
+      "path": "skills/local-seo/lsa-ads/SKILL.md",
+      "description": "When the user wants help with Google Local Services Ads (LSAs), the pay-per-lead ad format with the Google Verified badge. Also use when the user mentions \"LSA,\" \"Local Services Ads,\" \"Google Verified,\" \"Google Guaranteed\" or \"Google Screened\" (the old badge names), \"pay per lead,\" \"LSA ranking,\" \"L",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "multi-location-seo",
+      "category": "local-seo",
+      "path": "skills/local-seo/multi-location-seo/SKILL.md",
+      "description": "When the user manages SEO across multiple business locations (10-500+). Also use when the user mentions \"multi-location,\" \"franchise SEO,\" \"enterprise local SEO,\" \"managing multiple GBPs,\" \"chain store SEO,\" \"location at scale,\" or \"bulk GBP management.\" For single-location GBP work, see gbp-optimiz",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "review-management",
+      "category": "local-seo",
+      "path": "skills/local-seo/review-management/SKILL.md",
+      "description": "When the user wants to generate more reviews, respond to reviews, build a review strategy, or manage online reputation. Also use when the user mentions \"reviews,\" \"reputation management,\" \"review generation,\" \"review response,\" \"star rating,\" \"negative reviews,\" or \"get more Google reviews.\" For GBP",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "service-area-seo",
+      "category": "local-seo",
+      "path": "skills/local-seo/service-area-seo/SKILL.md",
+      "description": "When the user operates a service-area business (SAB) without a public storefront. Also use when the user mentions \"service area business,\" \"SAB,\" \"no storefront,\" \"hide my address,\" \"mobile business,\" \"home-based business SEO,\" or \"I go to the customer.\" For location page creation, see local-landing",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "garrettjsmith/localseoskills",
+      "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
       "name": "ab-testing",
       "category": "marketing",
       "path": "skills/marketing/ab-testing/SKILL.md",
@@ -9270,6 +9559,17 @@
       "addedDate": "2026-12-07",
       "source": "onewave-ai/claude-skills",
       "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "vendor-contract-review",
+      "category": "marketing",
+      "path": "skills/marketing/vendor-contract-review/SKILL.md",
+      "description": "Review, redline, and draft marketing vendor agreements from the customer's side - MSAs, SaaS subscription terms, order forms, SLAs, DPAs, agency SOWs, creator agreements, and media insertion orders for martech platforms (ESP/SMS, CDP, analytics, ad tech) and marketing service providers. Flags auto-r",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "thatrebeccarae/claude-marketing",
+      "sourceUrl": "https://github.com/thatrebeccarae/claude-marketing",
       "license": "MIT"
     },
     {
@@ -10711,6 +11011,28 @@
       "addedDate": "2026-04-12"
     },
     {
+      "name": "cold-email-deliverability",
+      "category": "sales",
+      "path": "skills/sales/cold-email-deliverability/SKILL.md",
+      "description": "Reviews a cold email draft and its sending setup for deliverability - SPF/DKIM/DMARC alignment, sender reputation and complaint risk, body mechanics (length, links, images, tracking pixels, HTML vs plain text, opt-out), and legal compliance by region. Covers B2B cold outbound and B2C bulk/lifecycle ",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "mbfinotti/sales-skills",
+      "sourceUrl": "https://github.com/mbfinotti/sales-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "cold-email-subject-line-tester",
+      "category": "sales",
+      "path": "skills/sales/cold-email-subject-line-tester/SKILL.md",
+      "description": "Generates, scores, and split-tests email subject lines, producing angle-distinct variants, a numeric scorecard, and a test plan with sample size and decision metric. Covers B2B cold outbound and B2C lifecycle/promotional email, and flags spam-trigger words inside the subject line only. Use whenever ",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "mbfinotti/sales-skills",
+      "sourceUrl": "https://github.com/mbfinotti/sales-skills",
+      "license": "MIT"
+    },
+    {
       "name": "competitive-intelligence",
       "category": "sales",
       "path": "skills/sales/competitive-intelligence/SKILL.md",
@@ -10775,6 +11097,50 @@
       "addedDate": "2026-04-12"
     },
     {
+      "name": "sales-discovery-questions",
+      "category": "sales",
+      "path": "skills/sales/sales-discovery-questions/SKILL.md",
+      "description": "Builds a sequenced sales discovery question set - pain, root cause, impact, urgency - for a specific deal or persona, sized to the call length, with follow-up ladders, branch triggers, and a do-not-ask list. Covers B2B (SDR qualification through multi-stakeholder AE discovery) and high-ticket B2C co",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "mbfinotti/sales-skills",
+      "sourceUrl": "https://github.com/mbfinotti/sales-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "sales-icp-definition",
+      "category": "sales",
+      "path": "skills/sales/sales-icp-definition/SKILL.md",
+      "description": "Defines the company's ideal customer profile (ICP) at sales-leadership altitude - the firmographic, technographic, behavioral and intent criteria, a weighted scoring rubric with explicit disqualifiers, and the refresh cadence that targeting keys off. Works from closed-won/lost deal data, or from fou",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "mbfinotti/sales-skills",
+      "sourceUrl": "https://github.com/mbfinotti/sales-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "sales-outbound-sequence",
+      "category": "sales",
+      "path": "skills/sales/sales-outbound-sequence/SKILL.md",
+      "description": "Plans a touch-by-touch outbound cadence - which channel on which day, touch count, spacing, channel mix, multi-threading, exit and stop rules, recycle and re-entry, and the capacity math behind it, with pre-committed metric thresholds. Use whenever the user mentions a sequence, cadence, follow-up ti",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "mbfinotti/sales-skills",
+      "sourceUrl": "https://github.com/mbfinotti/sales-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "sales-outreach-personalization",
+      "category": "sales",
+      "path": "skills/sales/sales-outreach-personalization/SKILL.md",
+      "description": "Turns prospect signals into 2-3 ranked personalization angles for outreach, each pairing a dated, sourced signal with the problem it implies, a one-line hook, the ask it justifies, and a confidence/recency label. Covers B2B and B2C signals and 1:1 vs 1:few vs 1:many effort tiers, and never invents a",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "mbfinotti/sales-skills",
+      "sourceUrl": "https://github.com/mbfinotti/sales-skills",
+      "license": "MIT"
+    },
+    {
       "name": "aeo-geo-optimizer",
       "category": "seo",
       "path": "skills/seo/aeo-geo-optimizer/SKILL.md",
@@ -10797,6 +11163,17 @@
       ],
       "source": "coreyhaines31/marketingskills",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills",
+      "license": "MIT"
+    },
+    {
+      "name": "content-refresh-system",
+      "category": "seo",
+      "path": "skills/seo/content-refresh-system/SKILL.md",
+      "description": "Systematic content refresh discipline. Quarterly audits, refresh prioritization (which pieces, when, how deep), refresh-vs-merge-vs-delete decisions, the lifecycle that distinguishes intentional refresh from set-and-forget decay. Builds on the refresh sections of pillar-content-architecture and edit",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "rampstackco/claude-skills",
+      "sourceUrl": "https://github.com/rampstackco/claude-skills",
       "license": "MIT"
     },
     {
@@ -10829,6 +11206,39 @@
       "license": "MIT"
     },
     {
+      "name": "eeat-signals",
+      "category": "seo",
+      "path": "skills/seo/eeat-signals/SKILL.md",
+      "description": "Evaluates and plans verifiable E-E-A-T trust, experience, and authorship signals for YMYL and competitive content. Use when auditing credibility, author attribution, citations, or review authenticity. For JSON-LD implementation, use schema-markup.",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "kostja94/marketing-skills",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "entity-seo",
+      "category": "seo",
+      "path": "skills/seo/entity-seo/SKILL.md",
+      "description": "Audits and strengthens brand, product, and author entity recognition via Entity Home alignment, reciprocal sameAs corroboration, and Knowledge Panel hygiene. For JSON-LD code use schema-markup; for multi-domain brands use multi-domain-brand-seo.",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "kostja94/marketing-skills",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "featured-snippet",
+      "category": "seo",
+      "path": "skills/seo/featured-snippet/SKILL.md",
+      "description": "Optimizes page copy and semantic HTML for Featured Snippets (Position Zero), PAA, and snippet controls. Use when targeting paragraph, list, or table extractions. For broader SERP features or JSON-LD, use serp-features or schema-markup.",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "kostja94/marketing-skills",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills",
+      "license": "MIT"
+    },
+    {
       "name": "geo-optimizer",
       "category": "seo",
       "path": "skills/seo/geo-optimizer/SKILL.md",
@@ -10837,6 +11247,20 @@
       "addedDate": "2026-12-04",
       "source": "infrasity-labs/dev-gtm-claude-skills",
       "sourceUrl": "https://github.com/infrasity-labs/dev-gtm-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "indexnow",
+      "category": "seo",
+      "path": "skills/seo/indexnow/SKILL.md",
+      "description": "Configures IndexNow URL notifications for Bing, Yandex, Naver, and Seznam via /{key}.txt verification and GET/POST batches. Use when setting up IndexNow, syncing CI/CD deploys, or debugging 403/422 errors; use xml-sitemap for sitemap SSOT.",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "requires": [
+        "API key: INDEXNOW_KEY"
+      ],
+      "source": "kostja94/marketing-skills",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills",
       "license": "MIT"
     },
     {
@@ -10955,6 +11379,20 @@
       "addedDate": "2026-12-04",
       "source": "thatrebeccarae/claude-marketing",
       "sourceUrl": "https://github.com/thatrebeccarae/claude-marketing",
+      "license": "MIT"
+    },
+    {
+      "name": "rendering-strategies",
+      "category": "seo",
+      "path": "skills/seo/rendering-strategies/SKILL.md",
+      "description": "Audits and selects web rendering strategies (SSG, SSR, ISR, RSC, CSR) for search engine and AI crawler visibility. Use for initial-HTML checks, JavaScript SEO debugging, streaming SSR, and component renderability. For crawl access use site-crawlability.",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "requires": [
+        "Playwright"
+      ],
+      "source": "kostja94/marketing-skills",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills",
       "license": "MIT"
     },
     {
@@ -11430,6 +11868,17 @@
       "license": "MIT"
     },
     {
+      "name": "serp-features",
+      "category": "seo",
+      "path": "skills/seo/serp-features/SKILL.md",
+      "description": "Audits SERP feature layouts, rich-result eligibility, AI answer summaries, and zero-click tradeoffs to guide keyword and page strategy. Use for SERP diagnosis and routing. For JSON-LD use schema-markup; for snippet copy use featured-snippet.",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "kostja94/marketing-skills",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills",
+      "license": "MIT"
+    },
+    {
       "name": "site-architecture",
       "category": "seo",
       "path": "skills/seo/site-architecture/SKILL.md",
@@ -11657,6 +12106,21 @@
       "license": "MIT"
     },
     {
+      "name": "shot-sheet-qc",
+      "category": "video",
+      "path": "skills/video/shot-sheet-qc/SKILL.md",
+      "description": "Use when producing a rendered video that has to match a plan - a narrated documentary, explainer, or demo built in Remotion or any MP4 pipeline. Lock the ingredients, write a timed shot sheet, then verify the finished render against the sheet with a contact-sheet check before delivery.",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "requires": [
+        "ffmpeg",
+        "Remotion"
+      ],
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
       "name": "synthetic-ui-demo",
       "category": "video",
       "path": "skills/video/synthetic-ui-demo/SKILL.md",
@@ -11864,6 +12328,39 @@
       "license": "MIT"
     },
     {
+      "name": "astro-best-practices",
+      "category": "web-development",
+      "path": "skills/web-development/astro-best-practices/SKILL.md",
+      "description": "Apply performant, accessible, and maintainable defaults when building or reviewing Astro projects.",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "incluud/astro-agent-skills",
+      "sourceUrl": "https://github.com/incluud/astro-agent-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "astro-framework",
+      "category": "web-development",
+      "path": "skills/web-development/astro-framework/SKILL.md",
+      "description": "Astro framework specialist for building fast, content-driven websites with islands architecture. Use when creating Astro components, configuring hydration (client:load/idle/visible/media), using server:defer (server islands), Content Layer API (glob/file loaders, live loaders), sessions, astro:env, ",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "delineas/astro-framework-agents",
+      "sourceUrl": "https://github.com/delineas/astro-framework-agents",
+      "license": "MIT"
+    },
+    {
+      "name": "backup-and-disaster-recovery",
+      "category": "web-development",
+      "path": "skills/web-development/backup-and-disaster-recovery/SKILL.md",
+      "description": "Plan and run backups, set recovery objectives, and run disaster recovery drills. Use this skill when defining RPO/RTO targets, designing backup architecture, deciding what to back up and how often, planning for full-region or platform outages, or running a restoration drill. Triggers on backup, rest",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "rampstackco/claude-skills",
+      "sourceUrl": "https://github.com/rampstackco/claude-skills",
+      "license": "MIT"
+    },
+    {
       "name": "brand-landingpage",
       "category": "web-development",
       "path": "skills/web-development/brand-landingpage/SKILL.md",
@@ -11912,6 +12409,31 @@
       "addedDate": "2026-12-04",
       "source": "vercel-labs/agent-skills",
       "sourceUrl": "https://github.com/vercel-labs/agent-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "content-collection",
+      "category": "web-development",
+      "path": "skills/web-development/content-collection/SKILL.md",
+      "description": "Set up and evolve Astro content collections with typed schemas and reliable querying patterns.",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "requires": [
+        "Node.js/npx"
+      ],
+      "source": "incluud/astro-agent-skills",
+      "sourceUrl": "https://github.com/incluud/astro-agent-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "content-migration",
+      "category": "web-development",
+      "path": "skills/web-development/content-migration/SKILL.md",
+      "description": "Move content between platforms, domains, or URL structures while preserving SEO equity, user bookmarks, and integrations. Use this skill when planning a CMS migration, replatforming, consolidating sites, changing URL structures, or merging content from multiple sources. Triggers on content migration",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "rampstackco/claude-skills",
+      "sourceUrl": "https://github.com/rampstackco/claude-skills",
       "license": "MIT"
     },
     {
@@ -11999,6 +12521,28 @@
       ],
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
       "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "license": "MIT"
+    },
+    {
+      "name": "domain-strategy",
+      "category": "web-development",
+      "path": "skills/web-development/domain-strategy/SKILL.md",
+      "description": "Plan, manage, and optimize a domain portfolio. Use this skill for DNS architecture decisions, redirect strategies, registrar choice, parking unused domains, multi-site setups, and domain consolidation or split planning. Triggers on DNS, domain, registrar, redirect, parking, subdomain, apex, www vs n",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "rampstackco/claude-skills",
+      "sourceUrl": "https://github.com/rampstackco/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "email-deliverability",
+      "category": "web-development",
+      "path": "skills/web-development/email-deliverability/SKILL.md",
+      "description": "Make sure email actually reaches inboxes. Use this skill when setting up email authentication (SPF, DKIM, DMARC), diagnosing emails landing in spam, planning a domain reputation strategy, monitoring sender reputation, or hardening against email spoofing. Triggers on email deliverability, SPF, DKIM, ",
+      "quality": "community",
+      "addedDate": "2026-12-15",
+      "source": "rampstackco/claude-skills",
+      "sourceUrl": "https://github.com/rampstackco/claude-skills",
       "license": "MIT"
     },
     {
@@ -13092,6 +13636,14 @@
       "source": "mralaminahamed/wp-dev-skills",
       "sourceUrl": "https://github.com/mralaminahamed/wp-dev-skills",
       "license": "MIT"
+    },
+    {
+      "name": "wp-hacked-site-repair",
+      "category": "wordpress",
+      "path": "skills/wordpress/wp-hacked-site-repair/SKILL.md",
+      "description": "Guide a non developer, one small step at a time, through cleaning hacked WordPress sites and fixing broken ones on cPanel hosting, without ever logging in: injected code, spam links and comments, unknown files, HTTP 500 and 403, blank pages, wrong canonicals, redirects, robots.txt, open directory li",
+      "quality": "verified",
+      "addedDate": "2026-12-12"
     },
     {
       "name": "wp-headless-and-wpgraphql",
