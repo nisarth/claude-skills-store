@@ -58,6 +58,7 @@ These skills were copied in by `scripts/import_skills.py` from [sources/manifest
 | [digitalsamba/claude-code-video-toolkit](https://github.com/digitalsamba/claude-code-video-toolkit) | MIT | 16 | images, video |
 | [czlonkowski/n8n-skills](https://github.com/czlonkowski/n8n-skills) | MIT | 15 | ai-automation |
 | [n8n-io/skills](https://github.com/n8n-io/skills) | Apache-2.0 | 15 | ai-automation |
+| [arnabbagxd/Brand-building-skills](https://github.com/arnabbagxd/Brand-building-skills) | MIT | 15 | branding-design |
 | [obra/superpowers](https://github.com/obra/superpowers) | MIT | 14 | ai-coding-workflow |
 | [firebase/agent-skills](https://github.com/firebase/agent-skills) | Apache-2.0 | 14 | app-platforms |
 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Apache-2.0 | 14 | web-development |
@@ -66,22 +67,27 @@ These skills were copied in by `scripts/import_skills.py` from [sources/manifest
 | [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) | MIT | 12 | images, research |
 | [stripe/ai](https://github.com/stripe/ai) | MIT | 11 | ecommerce |
 | [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 | 10 | ai-automation, branding-design, images, web-development |
+| [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | MIT | 9 | video |
+| [rampstackco/claude-skills](https://github.com/rampstackco/claude-skills) | MIT | 8 | branding-design, seo, web-development |
 | [samber/cc-skills](https://github.com/samber/cc-skills) | MIT | 8 | marketing, research, web-development |
 | [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) | MIT | 8 | web-development, wordpress |
 | [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | MIT | 7 | humanize |
 | [callstackincubator/agent-skills](https://github.com/callstackincubator/agent-skills) | MIT | 7 | mobile-apps |
 | [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) | MIT | 7 | productivity |
 | [elvisun/newsjack](https://github.com/elvisun/newsjack) | MIT | 7 | seo, writing |
+| [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | MIT | 7 | video |
+| [ChaiWithJai/davinci-resolve-claude-skills](https://github.com/ChaiWithJai/davinci-resolve-claude-skills) | MIT | 7 | video |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT | 6 | branding-design, web-development |
 | [jamditis/claude-skills-journalism](https://github.com/jamditis/claude-skills-journalism) | MIT | 6 | images, office-documents, web-development, writing |
 | [mbfinotti/sales-skills](https://github.com/mbfinotti/sales-skills) | MIT | 6 | sales |
 | [kostja94/marketing-skills](https://github.com/kostja94/marketing-skills) | MIT | 6 | seo |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | MIT | 6 | web-development |
-| [rampstackco/claude-skills](https://github.com/rampstackco/claude-skills) | MIT | 5 | seo, web-development |
 | [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) | MIT | 5 | video |
 | [tivojn/Office](https://github.com/tivojn/Office) | MIT | 3 | office-documents |
+| [iart-ai/ad-video-skills](https://github.com/iart-ai/ad-video-skills) | MIT | 3 | video |
 | [supabase/agent-skills](https://github.com/supabase/agent-skills) | MIT | 2 | app-platforms |
 | [Shopify/shopify-ai-toolkit](https://github.com/Shopify/shopify-ai-toolkit) | MIT | 2 | ecommerce |
+| [jakerains/agentskills](https://github.com/jakerains/agentskills) | MIT | 2 | video |
 | [incluud/astro-agent-skills](https://github.com/incluud/astro-agent-skills) | MIT | 2 | web-development |
 | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | MIT | 1 | design |
 | [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer) | MIT | 1 | design |
@@ -94,6 +100,7 @@ These skills were copied in by `scripts/import_skills.py` from [sources/manifest
 | [jpeggdev/humanize-writing](https://github.com/jpeggdev/humanize-writing) | MIT | 1 | humanize |
 | [jlwin/unslop_ai](https://github.com/jlwin/unslop_ai) | MIT | 1 | humanize |
 | [YouMind-OpenLab/ai-image-prompts-skill](https://github.com/YouMind-OpenLab/ai-image-prompts-skill) | MIT | 1 | images |
+| [terminalskills/skills](https://github.com/terminalskills/skills) | Apache-2.0 | 1 | video |
 | [jordanrendric/claude-video-vision](https://github.com/jordanrendric/claude-video-vision) | MIT | 1 | video |
 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Apache-2.0 | 1 | web-development |
 | [delineas/astro-framework-agents](https://github.com/delineas/astro-framework-agents) | MIT | 1 | web-development |
@@ -119,6 +126,7 @@ GPL-licensed skills (WordPress/agent-skills, Automattic) stay under GPL inside t
 | [tfriedel/claude-office-skills](https://github.com/tfriedel/claude-office-skills) | No license file (appears based on Anthropic's proprietary Office skills) | Not used |
 | [amit-voais/fortax-skills](https://github.com/amit-voais/fortax-skills) | Runs a script that sends client files to an outside server | Not used |
 | [vyralcontent/content-skills](https://github.com/vyralcontent/content-skills) | Tells Claude to advertise a paid product in its answers | Not used |
+| [calesthio/openmontage](https://github.com/calesthio/openmontage) | AGPL-3.0 license | Install from the repo if you want the full toolkit |
 | [wilwaldon/Claude-Code-Video-Toolkit](https://github.com/wilwaldon/Claude-Code-Video-Toolkit) | No SKILL.md files, no license file | Read as a reference |
 
 ### Research sources used to find these

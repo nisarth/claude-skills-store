@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.9.0] - 2026-12-26
+
+### Added
+- 5 original production video skills: production-house-workflow, edit-craft, color-grade-ffmpeg, sound-design-mix, video-master-qc (with a tested script)
+- 47 imported skills: motion graphics, video ads, directing and shot lists, DaVinci Resolve, brand strategy, naming, packaging, creative and art direction
+
+### Changed
+- Importer is much faster: it reads links and commit ids only for skills it copies
+
 ## [2.8.0] - 2026-12-26
 
 ### Added

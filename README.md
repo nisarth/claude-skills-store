@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="#categories"><img src="https://img.shields.io/badge/skills-1329%2B-blue" alt="Skills"></a>
+  <a href="#categories"><img src="https://img.shields.io/badge/skills-1381%2B-blue" alt="Skills"></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-37-green" alt="Categories"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-yellow" alt="License"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs Welcome"></a>
@@ -87,9 +87,9 @@ Skills live in `~/.claude/commands/` (global) or `.claude/commands/` (project-sp
 | [AI Automation](skills/ai-automation/) | 40 | n8n workflows, MCP servers, Claude API |
 | [AI Coding Workflow](skills/ai-coding-workflow/) | 70 | Plans, TDD, debugging, code review, worktrees |
 | [Research](skills/research/) | 22 | Deep web research, market and product research, dossiers, transcripts |
-| [Branding & Design](skills/branding-design/) | 20 | Logo design, brand identity kits, palettes, themes, icons, banners |
+| [Branding & Design](skills/branding-design/) | 38 | Logo design, brand identity kits, palettes, themes, icons, banners |
 | [Images](skills/images/) | 19 | AI image generation and editing, infographics, optimization, GIFs |
-| [Video](skills/video/) | 31 | Remotion, FFmpeg, AI voice, video strategy, production pipeline |
+| [Video](skills/video/) | 65 | Remotion, FFmpeg, AI voice, video strategy, production pipeline |
 | [Ecommerce](skills/ecommerce/) | 181 | Shopify, Etsy, eBay, Amazon, TikTok Shop growth, pricing, Stripe payments |
 | [App Platforms](skills/app-platforms/) | 40 | Firebase, Supabase, Cloudflare Workers |
 | [Mobile Apps](skills/mobile-apps/) | 30 | Expo and React Native |

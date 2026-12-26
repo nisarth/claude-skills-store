@@ -22,6 +22,18 @@ The store has 1100+ skills. These are the ones the community installs most or th
 | `meeting-to-tasks`, `cowork-inbox-triage`, `cowork-invoice-chaser` | OneWave AI | Meetings to tasks, inbox triage, invoice follow-ups (use with local data) |
 | `pptx-quality-gates`, `spreadsheet-qa` | wshobson, OneWave AI | Check decks and spreadsheets before they go to a client |
 
+## Production-level video
+| Skill | Creator | Use it for |
+|---|---|---|
+| `production-house-workflow` | this store | Brand films and ad films in stages, with approval gates |
+| `edit-craft` | this store | Rhythm, J and L cuts, transitions, fixing a weak edit |
+| `color-grade-ffmpeg`, `sound-design-mix` | this store | Colour and sound with free tools, commands tested |
+| `video-master-qc` | this store | Script that checks the final file and masters the audio |
+| `video-director`, `shot-list` | Jake Rains | Guided direction, shot lists from scripts |
+| `motion-art-direction`, `talking-head-b-roll`, `ad-creative-video` | iart.ai | Motion graphics, b-roll and video ads |
+| `motion-effects`, `reference-to-motion`, `title-sequence-3d` | Charlie Hills | Premium motion effects and 3D titles |
+| `davinci-resolve` and helpers | Terminal Skills, ChaiWithJai | Resolve grading, titles, export, troubleshooting |
+
 ## Built from real recurring work (this store)
 | Skill | Use it for |
 |---|---|

@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "totalSkills": 1329,
+  "totalSkills": 1381,
   "categories": 37,
   "skills": [
     {
@@ -2716,6 +2716,17 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "art-direction-ramp",
+      "category": "branding-design",
+      "path": "skills/branding-design/art-direction-ramp/SKILL.md",
+      "description": "Direct visual and creative work for campaigns, photography, illustration, video, and branded experiences. Use this skill whenever the user wants to brief a photographer, direct illustrators, plan a creative campaign, develop visual concepts, or evaluate creative work for fit. Triggers on art directi",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "rampstackco/claude-skills",
+      "sourceUrl": "https://github.com/rampstackco/claude-skills",
+      "license": "MIT"
+    },
+    {
       "name": "banner-design",
       "category": "branding-design",
       "path": "skills/branding-design/banner-design/SKILL.md",
@@ -2738,6 +2749,28 @@
       "license": "MIT"
     },
     {
+      "name": "brand-architecture",
+      "category": "branding-design",
+      "path": "skills/branding-design/brand-architecture/SKILL.md",
+      "description": "Define how multiple brands, sub-brands, and product lines relate to each other under one organization. Use when the user says \"brand architecture\", \"sub-brand\", \"brand portfolio\", \"master brand\", \"house of brands\", \"branded house\", \"product naming system\", \"how do our brands relate\", \"parent brand\",",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "arnabbagxd/Brand-building-skills",
+      "sourceUrl": "https://github.com/arnabbagxd/Brand-building-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "brand-audit",
+      "category": "branding-design",
+      "path": "skills/branding-design/brand-audit/SKILL.md",
+      "description": "Assess the health and consistency of an existing brand - identity, messaging, voice, positioning, and market perception. Use when the user says \"brand audit\", \"brand review\", \"assess our brand\", \"is our brand consistent\", \"brand health check\", \"brand analysis\", \"something's off with our brand\", \"our",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "arnabbagxd/Brand-building-skills",
+      "sourceUrl": "https://github.com/arnabbagxd/Brand-building-skills",
+      "license": "MIT"
+    },
+    {
       "name": "brand-consistency-checker",
       "category": "branding-design",
       "path": "skills/branding-design/brand-consistency-checker/SKILL.md",
@@ -2746,6 +2779,17 @@
       "addedDate": "2026-12-07",
       "source": "onewave-ai/claude-skills",
       "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "brand-context",
+      "category": "branding-design",
+      "path": "skills/branding-design/brand-context/SKILL.md",
+      "description": "Foundation skill that captures and stores core brand context - identity, audience, positioning, values, and voice. Use when the user says \"set brand context\", \"save my brand info\", \"store brand details\", \"brand profile\", \"create brand context file\", \"update brand context\", or when starting any brand",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "arnabbagxd/Brand-building-skills",
+      "sourceUrl": "https://github.com/arnabbagxd/Brand-building-skills",
       "license": "MIT"
     },
     {
@@ -2779,6 +2823,116 @@
       "addedDate": "2026-12-04"
     },
     {
+      "name": "brand-launch",
+      "category": "branding-design",
+      "path": "skills/branding-design/brand-launch/SKILL.md",
+      "description": "Plan and execute a new brand launch - from internal rollout to public debut. Use when the user says \"launch the brand\", \"brand launch plan\", \"how do we introduce the brand\", \"brand reveal\", \"brand debut\", \"going public with the brand\", \"announcing the new brand\", \"brand launch strategy\", \"pre-launch",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "arnabbagxd/Brand-building-skills",
+      "sourceUrl": "https://github.com/arnabbagxd/Brand-building-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "brand-manifesto",
+      "category": "branding-design",
+      "path": "skills/branding-design/brand-manifesto/SKILL.md",
+      "description": "Write a brand manifesto - a bold, belief-driven declaration of what the brand stands for, fights against, and exists to change. Use when the user says \"brand manifesto\", \"manifesto\", \"what we believe\", \"brand declaration\", \"brand belief statement\", \"rally the team around the brand\", \"inspire the tea",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "arnabbagxd/Brand-building-skills",
+      "sourceUrl": "https://github.com/arnabbagxd/Brand-building-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "brand-measurement",
+      "category": "branding-design",
+      "path": "skills/branding-design/brand-measurement/SKILL.md",
+      "description": "Define KPIs, metrics, and tracking systems to measure brand health, awareness, perception, and equity over time. Use when the user says \"brand measurement\", \"brand metrics\", \"how do we measure the brand\", \"brand KPIs\", \"brand health tracking\", \"brand awareness metrics\", \"brand equity measurement\", \"",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "arnabbagxd/Brand-building-skills",
+      "sourceUrl": "https://github.com/arnabbagxd/Brand-building-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "brand-messaging",
+      "category": "branding-design",
+      "path": "skills/branding-design/brand-messaging/SKILL.md",
+      "description": "Build a brand's messaging hierarchy - taglines, value propositions, key messages, and proof points for each audience. Use when the user says \"brand messaging\", \"messaging framework\", \"value proposition\", \"tagline\", \"brand tagline\", \"key messages\", \"messaging hierarchy\", \"what should we say about our",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "arnabbagxd/Brand-building-skills",
+      "sourceUrl": "https://github.com/arnabbagxd/Brand-building-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "brand-naming",
+      "category": "branding-design",
+      "path": "skills/branding-design/brand-naming/SKILL.md",
+      "description": "Full brand naming workflow for founders, agencies, and businesses. Use this skill whenever the user says \"help me name this brand\", \"brand naming\", \"I need a name for\", \"name ideas for\", \"what should I call my brand/company/product\", \"naming a startup\", \"brand name suggestions\", \"help with naming\", ",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "arnabbagxd/Brand-building-skills",
+      "sourceUrl": "https://github.com/arnabbagxd/Brand-building-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "brand-packaging",
+      "category": "branding-design",
+      "path": "skills/branding-design/brand-packaging/SKILL.md",
+      "description": "Create a packaging design brief - structure, visual direction, hierarchy, materials, and unboxing experience. Use when the user says \"packaging design\", \"packaging brief\", \"product packaging\", \"packaging direction\", \"label design\", \"packaging identity\", \"unboxing experience\", \"packaging look and fee",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "arnabbagxd/Brand-building-skills",
+      "sourceUrl": "https://github.com/arnabbagxd/Brand-building-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "brand-partnerships",
+      "category": "branding-design",
+      "path": "skills/branding-design/brand-partnerships/SKILL.md",
+      "description": "Build brand partnership strategy - co-branding campaigns, brand collaborations, licensing deals, partner brand alignment, and joint marketing. Use when the user says \"brand partnership\", \"brand collab\", \"co-branding\", \"brand collaboration\", \"partnership marketing\", \"brand alliance\", \"co-branded prod",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "arnabbagxd/Brand-building-skills",
+      "sourceUrl": "https://github.com/arnabbagxd/Brand-building-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "brand-positioning",
+      "category": "branding-design",
+      "path": "skills/branding-design/brand-positioning/SKILL.md",
+      "description": "Define and sharpen a brand's market positioning - where it sits relative to competitors, what it owns, and how it differentiates. Use when the user says \"brand positioning\", \"positioning statement\", \"where do we sit in the market\", \"how are we different\", \"differentiation strategy\", \"positioning map",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "arnabbagxd/Brand-building-skills",
+      "sourceUrl": "https://github.com/arnabbagxd/Brand-building-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "brand-story",
+      "category": "branding-design",
+      "path": "skills/branding-design/brand-story/SKILL.md",
+      "description": "Craft a brand's origin story, founder narrative, and \"why we exist\" statement. Use when the user says \"brand story\", \"origin story\", \"founder story\", \"why we exist\", \"about us\", \"our story\", \"company narrative\", \"brand narrative\", \"write our about page\", \"tell our story\", \"founding story\", \"brand hi",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "arnabbagxd/Brand-building-skills",
+      "sourceUrl": "https://github.com/arnabbagxd/Brand-building-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "brand-strategy",
+      "category": "branding-design",
+      "path": "skills/branding-design/brand-strategy/SKILL.md",
+      "description": "Full brand strategy workflow for agencies and brand consultants. Acts as a senior brand strategist - collects client information through a structured questionnaire, then generates a complete, polished brand strategy report. Use this skill whenever a user says \"brand strategy\", \"create a brand report",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "arnabbagxd/Brand-building-skills",
+      "sourceUrl": "https://github.com/arnabbagxd/Brand-building-skills",
+      "license": "MIT"
+    },
+    {
       "name": "canvas-design",
       "category": "branding-design",
       "path": "skills/branding-design/canvas-design/SKILL.md",
@@ -2798,6 +2952,28 @@
       "addedDate": "2026-12-04",
       "source": "jezweb/claude-skills",
       "sourceUrl": "https://github.com/jezweb/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "creative-brief",
+      "category": "branding-design",
+      "path": "skills/branding-design/creative-brief/SKILL.md",
+      "description": "Create or refine a creative brief that bridges discovery and execution. Use this skill whenever the user is starting a new project, kicking off a website, beginning a brand build or redesign, briefing a designer or developer or AI agent, or trying to align a team before building. Triggers on creativ",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "rampstackco/claude-skills",
+      "sourceUrl": "https://github.com/rampstackco/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "creative-direction",
+      "category": "branding-design",
+      "path": "skills/branding-design/creative-direction/SKILL.md",
+      "description": "Walk the user through four directional axes (tone register, aesthetic philosophy, audience relationship, sensory ambition) and produce a structured aesthetic brief that downstream content, copy, design, and art-direction skills consume as required input. The aesthetic depth layer, distinct from `cre",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "rampstackco/claude-skills",
+      "sourceUrl": "https://github.com/rampstackco/claude-skills",
       "license": "MIT"
     },
     {
@@ -2885,6 +3061,28 @@
       "addedDate": "2026-12-05",
       "source": "softaworks/agent-toolkit",
       "sourceUrl": "https://github.com/softaworks/agent-toolkit",
+      "license": "MIT"
+    },
+    {
+      "name": "personal-brand",
+      "category": "branding-design",
+      "path": "skills/branding-design/personal-brand/SKILL.md",
+      "description": "Build a personal brand strategy for founders, executives, creators, and consultants. Use when the user says \"personal brand\", \"personal branding\", \"build my brand\", \"founder brand\", \"executive brand\", \"thought leadership\", \"I want to be known for\", \"grow my personal brand\", \"LinkedIn presence\", \"cre",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "arnabbagxd/Brand-building-skills",
+      "sourceUrl": "https://github.com/arnabbagxd/Brand-building-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "rebranding",
+      "category": "branding-design",
+      "path": "skills/branding-design/rebranding/SKILL.md",
+      "description": "Plan and execute a brand transformation - from diagnosis to new brand definition to rollout. Use when the user says \"rebrand\", \"rebranding\", \"brand refresh\", \"update the brand\", \"modernize the brand\", \"our brand is outdated\", \"we've outgrown our brand\", \"the brand needs to change\", \"brand transforma",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "arnabbagxd/Brand-building-skills",
+      "sourceUrl": "https://github.com/arnabbagxd/Brand-building-skills",
       "license": "MIT"
     },
     {
@@ -4599,6 +4797,7 @@
       "quality": "verified",
       "addedDate": "2026-12-04",
       "requires": [
+        "ffmpeg",
         "Remotion"
       ]
     },
@@ -12069,6 +12268,47 @@
       "license": "MIT"
     },
     {
+      "name": "ad-creative-video",
+      "category": "video",
+      "path": "skills/video/ad-creative-video/SKILL.md",
+      "description": "This skill should be used when the user asks to \"make a video ad\", \"create an animated ad\", \"build a performance/UGC-style ad\", \"batch-produce ad creative variations\", \"generate ad variants for A/B testing\", \"swap headline/offer/CTA across many ad versions\", or \"export one ad in multiple aspect rati",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Node.js/npx",
+        "Remotion"
+      ],
+      "source": "iart-ai/ad-video-skills",
+      "sourceUrl": "https://github.com/iart-ai/ad-video-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "animated-infographic",
+      "category": "video",
+      "path": "skills/video/animated-infographic/SKILL.md",
+      "description": "This skill should be used when the user asks to \"make an animated infographic\", \"create an infographic video\", \"build an infographic animation\", \"animate an explainer infographic\", \"do a sequenced reveal of icons and stats\", \"animate icons with key numbers and connectors\", or \"lay out a designed inf",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Node.js/npx",
+        "Remotion"
+      ],
+      "source": "iart-ai/motion-skills",
+      "sourceUrl": "https://github.com/iart-ai/motion-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "animation-principles-iart",
+      "category": "video",
+      "path": "skills/video/animation-principles-iart/SKILL.md",
+      "description": "This skill should be used when the user asks to \"make this animation feel natural\", \"fix motion that feels stiff/floaty/cheap\", \"my animation looks robotic\", \"choose an easing curve\", \"how do I use the Graph Editor\", \"add overshoot or bounce\", \"Easy Ease isn't enough\", \"make snappy motion\", \"pick a ",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "iart-ai/motion-skills",
+      "sourceUrl": "https://github.com/iart-ai/motion-skills",
+      "license": "MIT"
+    },
+    {
       "name": "blender",
       "category": "video",
       "path": "skills/video/blender/SKILL.md",
@@ -12086,6 +12326,32 @@
       "license": "MIT"
     },
     {
+      "name": "brand-intake",
+      "category": "video",
+      "path": "skills/video/brand-intake/SKILL.md",
+      "description": "The setup step every other skill in this pack reads. A short interview plus 3 to 5 reference frames becomes two files in your project, brand.md (who you are, what you sell, your assets) and MOTION.md (your colours, type, timing and motion rules), plus a rule in CLAUDE.md so Claude reads them before ",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "charlie947/motion-graphics-skills",
+      "sourceUrl": "https://github.com/charlie947/motion-graphics-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "chart-animation",
+      "category": "video",
+      "path": "skills/video/chart-animation/SKILL.md",
+      "description": "This skill should be used when the user asks to \"make a bar chart race\", \"turn a CSV into a video\", \"make a motion graphic from these numbers/percentages/statistics\" (any short video whose subject is a set of figures), \"build an animated data visualization\", \"create an animated statistics video\", \"a",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Node.js/npx",
+        "Remotion"
+      ],
+      "source": "iart-ai/motion-skills",
+      "sourceUrl": "https://github.com/iart-ai/motion-skills",
+      "license": "MIT"
+    },
+    {
       "name": "cinematic-shot-prompting",
       "category": "video",
       "path": "skills/video/cinematic-shot-prompting/SKILL.md",
@@ -12098,6 +12364,116 @@
       "source": "alirezarezvani/claude-skills",
       "sourceUrl": "https://github.com/alirezarezvani/claude-skills",
       "license": "MIT"
+    },
+    {
+      "name": "color-grade-ffmpeg",
+      "category": "video",
+      "path": "skills/video/color-grade-ffmpeg/SKILL.md",
+      "description": "Colour correct and grade footage to a consistent, cinematic look with free tools: fix exposure and white balance, match shots, protect skin tones, apply a look or LUT, read scopes, and export with correct colour tags. FFmpeg commands are tested; the same order works in DaVinci Resolve. Use when the ",
+      "quality": "verified",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "ffmpeg"
+      ]
+    },
+    {
+      "name": "davinci-resolve",
+      "category": "video",
+      "path": "skills/video/davinci-resolve/SKILL.md",
+      "description": "Automate and script DaVinci Resolve workflows. Use when a user asks to script DaVinci Resolve via Python/Lua API, automate color grading, batch render projects, manage timelines programmatically, automate media import, build render queues, create Fusion compositions via script, automate Fairlight au",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "terminalskills/skills",
+      "sourceUrl": "https://github.com/terminalskills/skills",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "davinci-resolve-audio-cleanup-podcast",
+      "category": "video",
+      "path": "skills/video/davinci-resolve-audio-cleanup-podcast/SKILL.md",
+      "description": "Use when a user has podcast, interview, or talking-head audio that needs cleanup - denoise, de-hum, level dialogue, and duck music under voice. Triggering symptoms include phrases like \"podcast audio is noisy\", \"background hum in interview\", \"music too loud under voice\", \"level out my voiceover\", \"f",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "ChaiWithJai/davinci-resolve-claude-skills",
+      "sourceUrl": "https://github.com/ChaiWithJai/davinci-resolve-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "davinci-resolve-color-grade-webcam",
+      "category": "video",
+      "path": "skills/video/davinci-resolve-color-grade-webcam/SKILL.md",
+      "description": "Use when a user wants webcam, interview, or talking-head footage to look broadcast-quality - corrects exposure, white balance, skin tones, and overall color. Triggering symptoms include phrases like \"my webcam footage looks dull\", \"skin tones look orange/green\", \"wash out background\", \"make the face",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "ChaiWithJai/davinci-resolve-claude-skills",
+      "sourceUrl": "https://github.com/ChaiWithJai/davinci-resolve-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "davinci-resolve-cut-screen-recording",
+      "category": "video",
+      "path": "skills/video/davinci-resolve-cut-screen-recording/SKILL.md",
+      "description": "Use when a user has a long screen recording, tutorial, conference talk, or demo recording and needs to cut it down to a tight watchable version - removes dead air, mistakes, \"ums\", and silences. Triggering symptoms include phrases like \"raw recording is too long\", \"edit out the bad takes\", \"fix the ",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "ChaiWithJai/davinci-resolve-claude-skills",
+      "sourceUrl": "https://github.com/ChaiWithJai/davinci-resolve-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "davinci-resolve-export-multi-platform",
+      "category": "video",
+      "path": "skills/video/davinci-resolve-export-multi-platform/SKILL.md",
+      "description": "Use when a user needs to export the same DaVinci Resolve edit for multiple platforms - YouTube (16:9), LinkedIn (square 1:1), Reels/Shorts/TikTok (9:16) - with correct dimensions, loudness, and optionally batch automation. Triggering symptoms include phrases like \"export for YouTube and LinkedIn\", \"",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "ChaiWithJai/davinci-resolve-claude-skills",
+      "sourceUrl": "https://github.com/ChaiWithJai/davinci-resolve-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "davinci-resolve-setup",
+      "category": "video",
+      "path": "skills/video/davinci-resolve-setup/SKILL.md",
+      "description": "Use when a user is installing DaVinci Resolve for the first time, switching machines, configuring a media drive for video editing, or asking about backup/proxy settings. Triggering symptoms include phrases like \"just installed Resolve\", \"set up DaVinci Resolve\", \"drop frames during playback\", \"where",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "ChaiWithJai/davinci-resolve-claude-skills",
+      "sourceUrl": "https://github.com/ChaiWithJai/davinci-resolve-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "davinci-resolve-titles-and-lower-thirds",
+      "category": "video",
+      "path": "skills/video/davinci-resolve-titles-and-lower-thirds/SKILL.md",
+      "description": "Use when a user needs branded titles, animated lower-thirds, or a logo intro for their video - uses Resolve's Text+ node and Fusion's animation modifiers to create reusable title templates. Triggering symptoms include phrases like \"add a name lower third\", \"animated logo intro\", \"title card with gra",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "ChaiWithJai/davinci-resolve-claude-skills",
+      "sourceUrl": "https://github.com/ChaiWithJai/davinci-resolve-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "davinci-resolve-troubleshooting",
+      "category": "video",
+      "path": "skills/video/davinci-resolve-troubleshooting/SKILL.md",
+      "description": "Use when DaVinci Resolve is broken in some specific way - red playback indicator, missing media, clips offline, audio out of sync, GPU/render crashes, or render queue stuck. Triggering symptoms include phrases like \"Resolve is dropping frames\", \"media offline\", \"clips show red diagonal\", \"audio drif",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "ChaiWithJai/davinci-resolve-claude-skills",
+      "sourceUrl": "https://github.com/ChaiWithJai/davinci-resolve-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "edit-craft",
+      "category": "video",
+      "path": "skills/video/edit-craft/SKILL.md",
+      "description": "Edit like a professional editor: choose the best moments, build the story cut, set rhythm, use J and L cuts, match cuts, speed ramps and transitions with restraint, and tighten reels, ads, interviews and brand films. Includes an edit decision list format and tested FFmpeg commands. Use when the user",
+      "quality": "verified",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "ffmpeg"
+      ]
     },
     {
       "name": "elevenlabs",
@@ -12116,6 +12492,21 @@
       "license": "MIT"
     },
     {
+      "name": "explainer-video",
+      "category": "video",
+      "path": "skills/video/explainer-video/SKILL.md",
+      "description": "This skill should be used when the user asks to \"make an explainer video\", \"a 30-second explainer\" (any request for an N-second explainer is a video, even without the word), \"turn this into a short explainer\", \"write a script and storyboard for a product video\", \"produce a how-it-works/onboarding vi",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Node.js/npx",
+        "Remotion"
+      ],
+      "source": "iart-ai/motion-skills",
+      "sourceUrl": "https://github.com/iart-ai/motion-skills",
+      "license": "MIT"
+    },
+    {
       "name": "ffmpeg",
       "category": "video",
       "path": "skills/video/ffmpeg/SKILL.md",
@@ -12128,6 +12519,51 @@
       ],
       "source": "digitalsamba/claude-code-video-toolkit",
       "sourceUrl": "https://github.com/digitalsamba/claude-code-video-toolkit",
+      "license": "MIT"
+    },
+    {
+      "name": "launch-video",
+      "category": "video",
+      "path": "skills/video/launch-video/SKILL.md",
+      "description": "This skill should be used when the user asks to \"make a launch video\", \"create a product hype/sizzle film\", \"build a teaser/trailer for a drop\", \"do a reveal montage with an end-card CTA\", \"cut a hero video to the beat\", or \"export a launch film in 16:9/9:16/1:1\". Covers the hook→tease→reveal→featur",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Node.js/npx",
+        "Remotion"
+      ],
+      "source": "iart-ai/ad-video-skills",
+      "sourceUrl": "https://github.com/iart-ai/ad-video-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "loop-cover",
+      "category": "video",
+      "path": "skills/video/loop-cover/SKILL.md",
+      "description": "Turn a newsletter or blog cover into a seamless looping GIF at 896 x 640, 180 frames at 20fps. Only the one element you name moves, the loop is rotated so frame 1 shows the finished picture, and the seam is measured, not eyeballed. Use when someone says \"animated cover\", \"make my cover move\", \"loopi",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "ffmpeg"
+      ],
+      "source": "charlie947/motion-graphics-skills",
+      "sourceUrl": "https://github.com/charlie947/motion-graphics-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "lower-thirds",
+      "category": "video",
+      "path": "skills/video/lower-thirds/SKILL.md",
+      "description": "Make animated lower thirds and other broadcast overlays (name straps, corner bugs, subscribe reminders, scripture or song titles) as transparent video files, drawn frame by frame in JavaScript on a canvas and rendered to WebM with alpha for OBS and browsers, or ProRes 4444 for Premiere Pro, DaVinci ",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "ffmpeg",
+        "Node.js/npx",
+        "Playwright"
+      ],
+      "source": "iart-ai/motion-skills",
+      "sourceUrl": "https://github.com/iart-ai/motion-skills",
       "license": "MIT"
     },
     {
@@ -12144,6 +12580,56 @@
       ],
       "source": "digitalsamba/claude-code-video-toolkit",
       "sourceUrl": "https://github.com/digitalsamba/claude-code-video-toolkit",
+      "license": "MIT"
+    },
+    {
+      "name": "milestone-reveal",
+      "category": "video",
+      "path": "skills/video/milestone-reveal/SKILL.md",
+      "description": "Make a 12-second looping milestone clip in code with Claude Code. Thousands of tiny points drift like a night sky, pull together into your real number (followers, subscribers, revenue, customers), a line draws underneath and the label settles in. Premium, not a party. Use when someone says \"mileston",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Node.js/npx"
+      ],
+      "source": "charlie947/motion-graphics-skills",
+      "sourceUrl": "https://github.com/charlie947/motion-graphics-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "motion-art-direction",
+      "category": "video",
+      "path": "skills/video/motion-art-direction/SKILL.md",
+      "description": "This skill should be used when the user asks to \"direct a motion graphics video\", \"do creative/art direction for a video\", \"define a motion language\", \"set the tone and pacing\", \"make the animation feel consistent\", \"decide what to animate (and what not to)\", \"turn a brief/brand into motion choices\"",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "iart-ai/motion-skills",
+      "sourceUrl": "https://github.com/iart-ai/motion-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "motion-brief-writer",
+      "category": "video",
+      "path": "skills/video/motion-brief-writer/SKILL.md",
+      "description": "Turns a rough idea for an animated graphic into a precise build brief for Claude Code, in your own brand. Asks for anything essential first (exact numbers, size, length, brand), keeps real results apart from sample data, and never invents a figure. Use when someone says \"brief this animation\", \"writ",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "charlie947/motion-graphics-skills",
+      "sourceUrl": "https://github.com/charlie947/motion-graphics-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "motion-effects",
+      "category": "video",
+      "path": "skills/video/motion-effects/SKILL.md",
+      "description": "Build any of 16 premium motion effects from scratch in your own brand, as one 8-second looping HTML file with window.seek(seconds) so it exports frame-exact to MP4 or GIF. Interfaces (button to player, search to results, card to workspace, tabs to panels), data (chart morph, dashboard zoom, spring s",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Node.js/npx"
+      ],
+      "source": "charlie947/motion-graphics-skills",
+      "sourceUrl": "https://github.com/charlie947/motion-graphics-skills",
       "license": "MIT"
     },
     {
@@ -12190,6 +12676,42 @@
       ],
       "source": "digitalsamba/claude-code-video-toolkit",
       "sourceUrl": "https://github.com/digitalsamba/claude-code-video-toolkit",
+      "license": "MIT"
+    },
+    {
+      "name": "production-house-workflow",
+      "category": "video",
+      "path": "skills/video/production-house-workflow/SKILL.md",
+      "description": "Run a video project the way a production house does: brief, creative idea, treatment, script, storyboard, shoot or asset plan, offline edit, picture lock, colour, sound, graphics, master and versions, with an approval gate between stages. For brand films, ad films, product films, launch videos and p",
+      "quality": "verified",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "ffmpeg"
+      ]
+    },
+    {
+      "name": "reel-export",
+      "category": "video",
+      "path": "skills/video/reel-export/SKILL.md",
+      "description": "Turn any horizontal or square motion video into a 1080 x 1920 Instagram Reel or TikTok that uploads cleanly. Headline and logos inside the safe zone, H.264, yuv420p, limited colour range, bt709, a silent audio track when there is no sound, and an ffprobe check before upload. Use when someone says \"m",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "ffmpeg"
+      ],
+      "source": "charlie947/motion-graphics-skills",
+      "sourceUrl": "https://github.com/charlie947/motion-graphics-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "reference-to-motion",
+      "category": "video",
+      "path": "skills/video/reference-to-motion/SKILL.md",
+      "description": "Turn references you admire into a scene-by-scene Claude Motion prompt for your own topic and brand. Takes a video for the moves (screenshots, frames or a contact sheet of a reel or ad) and, optionally, a look reference for the style (a website, a brand, a moodboard). Use when someone says \"make me s",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "charlie947/motion-graphics-skills",
+      "sourceUrl": "https://github.com/charlie947/motion-graphics-skills",
       "license": "MIT"
     },
     {
@@ -12262,6 +12784,17 @@
       ]
     },
     {
+      "name": "shot-list",
+      "category": "video",
+      "path": "skills/video/shot-list/SKILL.md",
+      "description": "Generate professional shot lists from screenplays and scripts. Use when user uploads a screenplay (.fountain, .fdx, .txt, .pdf, .docx) or describes scenes for production planning. Parses scripts to extract scenes, helps determine camera setups, shot types, framing, and movement through collaborative",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "jakerains/agentskills",
+      "sourceUrl": "https://github.com/jakerains/agentskills",
+      "license": "MIT"
+    },
+    {
       "name": "shot-sheet-qc",
       "category": "video",
       "path": "skills/video/shot-sheet-qc/SKILL.md",
@@ -12275,6 +12808,18 @@
       "source": "wshobson/agents",
       "sourceUrl": "https://github.com/wshobson/agents",
       "license": "MIT"
+    },
+    {
+      "name": "sound-design-mix",
+      "category": "video",
+      "path": "skills/video/sound-design-mix/SKILL.md",
+      "description": "Design and mix sound for reels, ads and brand films: clean the voice, choose and edit music, add ambience, effects and silence, duck music under speech, build a sonic logo, and master to online loudness. FFmpeg commands are tested. Use when the user says \"sound design\", \"mix the audio\", \"music is to",
+      "quality": "verified",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "ffmpeg",
+        "Python"
+      ]
     },
     {
       "name": "synthetic-ui-demo",
@@ -12291,6 +12836,52 @@
       ],
       "source": "digitalsamba/claude-code-video-toolkit",
       "sourceUrl": "https://github.com/digitalsamba/claude-code-video-toolkit",
+      "license": "MIT"
+    },
+    {
+      "name": "talking-head-b-roll",
+      "category": "video",
+      "path": "skills/video/talking-head-b-roll/SKILL.md",
+      "description": "Add b-roll motion graphics to a talking-head video. Transcribes the recording with word timings, decides line by line when the speaker is shown, when a graphic is laid over them and when a full-frame graphic covers them, draws each graphic from what is actually said (numbers, comparisons, steps, key",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "ffmpeg",
+        "Node.js/npx",
+        "Playwright",
+        "API key: ELEVENLABS_API_KEY"
+      ],
+      "source": "iart-ai/motion-skills",
+      "sourceUrl": "https://github.com/iart-ai/motion-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "testimonial-video",
+      "category": "video",
+      "path": "skills/video/testimonial-video/SKILL.md",
+      "description": "This skill should be used when the user asks to \"make an animated testimonial\", \"create a quote video\", \"build a review video\", \"turn a customer testimonial into a graphic\", \"animate a customer review\", \"make a social proof video\", \"add an animated star rating\", or \"turn a list of reviews into video",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Node.js/npx",
+        "Remotion"
+      ],
+      "source": "iart-ai/ad-video-skills",
+      "sourceUrl": "https://github.com/iart-ai/ad-video-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "title-sequence-3d",
+      "category": "video",
+      "path": "skills/video/title-sequence-3d/SKILL.md",
+      "description": "Make a cinematic 3D title sequence (8-15 seconds) in code with Claude Code and Three.js. A camera moves through a lit scene, such as a rainy street at night with brand names as neon signs, then a big question or title lands. Use when someone wants a scroll-stopping opener, a film-style intro, \"3D in",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Node.js/npx"
+      ],
+      "source": "charlie947/motion-graphics-skills",
+      "sourceUrl": "https://github.com/charlie947/motion-graphics-skills",
       "license": "MIT"
     },
     {
@@ -12392,6 +12983,34 @@
       "license": "MIT"
     },
     {
+      "name": "video-director-rains",
+      "category": "video",
+      "path": "skills/video/video-director-rains/SKILL.md",
+      "description": "Direct and refine agent-made videos with a guided brief, reference analysis, story beats, purposeful motion, sound design, and evidence-based review. Use for product films, launch videos, UI demos, explainers, motion graphics, or requests to make an AI video feel less generic, more cinematic, or mor",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "ffmpeg",
+        "Python",
+        "Remotion"
+      ],
+      "source": "jakerains/agentskills",
+      "sourceUrl": "https://github.com/jakerains/agentskills",
+      "license": "MIT"
+    },
+    {
+      "name": "video-master-qc",
+      "category": "video",
+      "path": "skills/video/video-master-qc/SKILL.md",
+      "description": "Check a finished video before it goes to a client or a platform: size, length, codec, colour tags, black or frozen frames, silence, loudness and true peak, with a script that can also master the audio into a new file. Then a human watch-through checklist. Use when the user says \"is this video ready\"",
+      "quality": "verified",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "ffmpeg",
+        "Python"
+      ]
+    },
+    {
       "name": "video-perception",
       "category": "video",
       "path": "skills/video/video-perception/SKILL.md",
@@ -12417,6 +13036,20 @@
         "Remotion",
         "Playwright"
       ]
+    },
+    {
+      "name": "vox-explainer",
+      "category": "video",
+      "path": "skills/video/vox-explainer/SKILL.md",
+      "description": "Make a short Vox-style documentary explainer (30-60 seconds) entirely in code with Claude Code. Torn paper, halftone texture, bold condensed type, motion on twos. Use when someone says \"make a Vox-style video\", \"explainer video about...\", \"why does X happen\", or wants a documentary-style motion grap",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Node.js/npx"
+      ],
+      "source": "charlie947/motion-graphics-skills",
+      "sourceUrl": "https://github.com/charlie947/motion-graphics-skills",
+      "license": "MIT"
     },
     {
       "name": "youtube-stats",

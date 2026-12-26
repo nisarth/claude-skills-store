@@ -44,6 +44,13 @@ Name the domain(s) and the deliverable. Big tasks usually span several domains (
 | Listings and address fixes in India | `india-local-listings` |
 | FSSAI or other Indian registration papers | `india-registration-paperwork` |
 | Cheap small site, go live, domain and email | `low-cost-site-go-live` |
+| Brand film, ad film or premium reel, start to finish | `production-house-workflow` |
+| Better editing, pacing, transitions | `edit-craft`, `talking-head-b-roll` |
+| Colour, cinematic look | `color-grade-ffmpeg`, `davinci-resolve` |
+| Sound, music, mix | `sound-design-mix` |
+| Motion graphics, titles, video ads | `motion-art-direction`, `motion-effects`, `lower-thirds`, `ad-creative-video` |
+| Is this video ready to deliver | `video-master-qc` |
+| Brand strategy, naming, packaging, rebrand | `brand-strategy`, `brand-positioning`, `brand-naming`, `brand-packaging`, `rebranding` |
 | Batch of Shorts or Reels | `shorts-batch-qa`, `yt-package`, `yt-retention` |
 | LinkedIn plan for a quarter | `linkedin-content-quarter` |
 | Daily outreach routine | `outreach-daily-run` |

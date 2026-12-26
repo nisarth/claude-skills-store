@@ -1916,6 +1916,133 @@
     "yt-audit",
     "yt-shorts"
    ]
+  },
+  {
+   "id": "iart",
+   "repo": "iart-ai/motion-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "video",
+   "base": "skills",
+   "include": [
+    "animated-infographic",
+    "animation-principles",
+    "chart-animation",
+    "explainer-video",
+    "lower-thirds",
+    "motion-art-direction",
+    "talking-head-b-roll"
+   ]
+  },
+  {
+   "id": "iart",
+   "repo": "iart-ai/ad-video-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "video",
+   "base": "skills",
+   "include": [
+    "ad-creative-video",
+    "launch-video",
+    "testimonial-video"
+   ]
+  },
+  {
+   "id": "hills",
+   "repo": "charlie947/motion-graphics-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "video",
+   "base": "skills",
+   "include": [
+    "motion-effects",
+    "reference-to-motion",
+    "motion-brief-writer",
+    "brand-intake",
+    "title-sequence-3d",
+    "vox-explainer",
+    "milestone-reveal",
+    "reel-export",
+    "loop-cover"
+   ]
+  },
+  {
+   "id": "rains",
+   "repo": "jakerains/agentskills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "video",
+   "base": "skills",
+   "include": [
+    "shot-list",
+    "video-director"
+   ]
+  },
+  {
+   "id": "chai",
+   "repo": "ChaiWithJai/davinci-resolve-claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "video",
+   "base": "skills",
+   "include": [
+    "davinci-resolve-audio-cleanup-podcast",
+    "davinci-resolve-color-grade-webcam",
+    "davinci-resolve-cut-screen-recording",
+    "davinci-resolve-export-multi-platform",
+    "davinci-resolve-setup",
+    "davinci-resolve-titles-and-lower-thirds",
+    "davinci-resolve-troubleshooting"
+   ]
+  },
+  {
+   "id": "terminal",
+   "repo": "terminalskills/skills",
+   "license": "Apache-2.0",
+   "tier": "community",
+   "category": "video",
+   "base": "skills",
+   "include": [
+    "davinci-resolve"
+   ]
+  },
+  {
+   "id": "arnab",
+   "repo": "arnabbagxd/Brand-building-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "branding-design",
+   "base": "skills",
+   "include": [
+    "brand-architecture",
+    "brand-audit",
+    "brand-context",
+    "brand-launch",
+    "brand-manifesto",
+    "brand-measurement",
+    "brand-messaging",
+    "brand-naming",
+    "brand-packaging",
+    "brand-partnerships",
+    "brand-positioning",
+    "brand-story",
+    "brand-strategy",
+    "personal-brand",
+    "rebranding"
+   ]
+  },
+  {
+   "id": "ramp",
+   "repo": "rampstackco/claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "branding-design",
+   "base": "skills",
+   "include": [
+    "creative-direction",
+    "art-direction",
+    "creative-brief"
+   ]
   }
  ],
  "_archived": {

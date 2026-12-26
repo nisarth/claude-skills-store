@@ -26,6 +26,7 @@ import shutil
 import subprocess
 import sys
 from datetime import date
+from functools import lru_cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -80,6 +81,7 @@ def clone(repo: str) -> None:
                    check=True)
 
 
+@lru_cache(maxsize=None)  # several manifest entries share one repo
 def commit_of(path: Path) -> str:
     try:
         return subprocess.run(["git", "-C", str(path), "rev-parse", "--short", "HEAD"],
@@ -252,8 +254,7 @@ def main() -> int:
             candidates = [(src["as"], base)] if (base / "SKILL.md").exists() else []
         else:
             pattern = "**/SKILL.md" if src.get("recursive") else "*/SKILL.md"
-            candidates = [(p.parent.name, resolve_symlink_dir(p.parent)) for p in sorted(base.glob(pattern))]
-        sha = commit_of(rpath)
+            candidates = [(p.parent.name, p.parent) for p in sorted(base.glob(pattern))]
         lic_file = upstream_license(rpath)
         for orig, skill_dir in candidates:
             if not any(fnmatch.fnmatch(orig, pat) for pat in src["include"]):
@@ -271,6 +272,7 @@ def main() -> int:
             dest = SKILLS / src["category"] / name
             if args.new_only and dest.exists():
                 continue
+            skill_dir = resolve_symlink_dir(skill_dir)
             rel_src = skill_dir.relative_to(rpath).as_posix() if skill_dir != rpath else "."
             imported.append({"name": name, "orig": orig, "src": src, "dest": dest, "rel": rel_src})
             if args.dry_run:
@@ -289,7 +291,7 @@ def main() -> int:
             (dest / "SOURCE.md").write_text(
                 f"# Source\n\n"
                 f"- Upstream: https://github.com/{repo}/tree/HEAD/{rel_src}\n"
-                f"- Commit: {sha}\n"
+                f"- Commit: {commit_of(rpath)}\n"
                 f"- License: {src['license']} (see LICENSE.txt)\n"
                 f"- Imported: {today} by scripts/import_skills.py\n"
                 f"- Changes: em dashes replaced with hyphens, frontmatter name normalized.{renamed}\n",
