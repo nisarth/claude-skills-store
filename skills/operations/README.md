@@ -31,7 +31,7 @@ cp skills/operations/runbook/SKILL.md ~/.claude/commands/runbook.md
 ```
 
 <!-- skills-index:start -->
-## Full Skill Index (11)
+## Full Skill Index (12)
 
 | Skill | What it does | Source |
 |---|---|---|
@@ -39,6 +39,7 @@ cp skills/operations/runbook/SKILL.md ~/.claude/commands/runbook.md
 | [change-request](change-request/SKILL.md) | Create a change management request with impact analysis, rollback plan, and CAB review preparation. Use when proposing a system or process change needing app... | store original |
 | [compliance-tracking](compliance-tracking/SKILL.md) | Track compliance requirements and audit readiness across SOC 2, ISO 27001, GDPR, and other regulatory frameworks. Use when preparing for an audit, tracking c... | store original |
 | [incident-postmortem](incident-postmortem/SKILL.md) | Write blameless postmortem reports covering timeline reconstruction, root cause analysis, contributing factors, and action items. Use after a production inci... | store original |
+| [india-registration-paperwork](india-registration-paperwork/SKILL.md) | Help a business owner prepare documents for an Indian government registration or licence (food business registration as the worked example): official checkli... | store original |
 | [process-doc](process-doc/SKILL.md) | Document business processes -- flowcharts, RACI matrices, SOPs, and exception handling. Use when formalizing a process that lives in someone's head, building... | store original |
 | [process-optimization](process-optimization/SKILL.md) | Analyze and improve business processes by identifying bottlenecks, eliminating waste, and measuring improvements. Use when a process is slow, has too many st... | store original |
 | [risk-assessment](risk-assessment/SKILL.md) | Identify, assess, and plan mitigations for operational risks using a risk register with likelihood and impact scoring. Use when evaluating risks for a projec... | store original |

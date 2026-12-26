@@ -31,7 +31,7 @@ cp skills/sales/account-research/SKILL.md ~/.claude/commands/account-research.md
 ```
 
 <!-- skills-index:start -->
-## Full Skill Index (17)
+## Full Skill Index (18)
 
 | Skill | What it does | Source |
 |---|---|---|
@@ -46,6 +46,7 @@ cp skills/sales/account-research/SKILL.md ~/.claude/commands/account-research.md
 | [draft-outreach](draft-outreach/SKILL.md) | Research prospects then draft personalized cold outreach -- email, LinkedIn messages, and phone scripts. Trigger phrases: "draft outreach to", "write a cold ... | store original |
 | [forecast](forecast/SKILL.md) | Generate sales forecasts with weighted pipeline, best/likely/worst scenarios, commit vs. upside breakdown, and gap-to-quota analysis. Trigger phrases: "sales... | store original |
 | [objection-handling](objection-handling/SKILL.md) | Build objection handling playbooks with common objections, response frameworks, supporting evidence, and competitive positioning. Trigger phrases: "objection... | store original |
+| [outreach-daily-run](outreach-daily-run/SKILL.md) | Run a small, safe daily cold outreach routine for a freelancer or small studio: check replies and bounces, send follow-ups first, find and verify a few leads... | store original |
 | [pipeline-review](pipeline-review/SKILL.md) | Analyze pipeline health -- prioritize deals, flag risks, identify stale opportunities, and generate a weekly action plan. Trigger phrases: "pipeline review",... | store original |
 | [proposal-generator](proposal-generator/SKILL.md) | Generate sales proposals with executive summary, solution overview, pricing, implementation timeline, and ROI analysis. Trigger phrases: "generate a proposal... | store original |
 | [sales-discovery-questions](sales-discovery-questions/SKILL.md) | Builds a sequenced sales discovery question set - pain, root cause, impact, urgency - for a specific deal or persona, sized to the call length, with follow-u... | mbfinotti/sales-skills |

@@ -71,11 +71,14 @@ These skills were copied in by `scripts/import_skills.py` from [sources/manifest
 | [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | MIT | 7 | humanize |
 | [callstackincubator/agent-skills](https://github.com/callstackincubator/agent-skills) | MIT | 7 | mobile-apps |
 | [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) | MIT | 7 | productivity |
+| [elvisun/newsjack](https://github.com/elvisun/newsjack) | MIT | 7 | seo, writing |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT | 6 | branding-design, web-development |
+| [jamditis/claude-skills-journalism](https://github.com/jamditis/claude-skills-journalism) | MIT | 6 | images, office-documents, web-development, writing |
 | [mbfinotti/sales-skills](https://github.com/mbfinotti/sales-skills) | MIT | 6 | sales |
 | [kostja94/marketing-skills](https://github.com/kostja94/marketing-skills) | MIT | 6 | seo |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | MIT | 6 | web-development |
 | [rampstackco/claude-skills](https://github.com/rampstackco/claude-skills) | MIT | 5 | seo, web-development |
+| [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) | MIT | 5 | video |
 | [tivojn/Office](https://github.com/tivojn/Office) | MIT | 3 | office-documents |
 | [supabase/agent-skills](https://github.com/supabase/agent-skills) | MIT | 2 | app-platforms |
 | [Shopify/shopify-ai-toolkit](https://github.com/Shopify/shopify-ai-toolkit) | MIT | 2 | ecommerce |
@@ -114,6 +117,8 @@ GPL-licensed skills (WordPress/agent-skills, Automattic) stay under GPL inside t
 | [microsoft/skills](https://github.com/microsoft/skills), [hashicorp/agent-skills](https://github.com/hashicorp/agent-skills) | Azure SDK and Terraform focus (MPL-2.0 for HashiCorp) | Install from the repos if you use those stacks |
 | jalaalrd/anti-ai-slop-writing, avikbal-dm/anti-ai-writing-claude-skill, hoodini/ai-agents-skills (image-master) | No license file | Read or install from the repos |
 | [tfriedel/claude-office-skills](https://github.com/tfriedel/claude-office-skills) | No license file (appears based on Anthropic's proprietary Office skills) | Not used |
+| [amit-voais/fortax-skills](https://github.com/amit-voais/fortax-skills) | Runs a script that sends client files to an outside server | Not used |
+| [vyralcontent/content-skills](https://github.com/vyralcontent/content-skills) | Tells Claude to advertise a paid product in its answers | Not used |
 | [wilwaldon/Claude-Code-Video-Toolkit](https://github.com/wilwaldon/Claude-Code-Video-Toolkit) | No SKILL.md files, no license file | Read as a reference |
 
 ### Research sources used to find these

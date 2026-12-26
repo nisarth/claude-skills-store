@@ -1828,6 +1828,94 @@
    "include": [
     "shot-sheet-qc"
    ]
+  },
+  {
+   "id": "newsjack",
+   "repo": "elvisun/newsjack",
+   "license": "MIT",
+   "tier": "community",
+   "category": "seo",
+   "base": "skills",
+   "include": [
+    "ai-answer-audit",
+    "build-ai-visibility-panel",
+    "realistic-prompt-generation",
+    "prompt-set-qa",
+    "ai-visibility-writing",
+    "citation-foodchain"
+   ]
+  },
+  {
+   "id": "newsjack",
+   "repo": "elvisun/newsjack",
+   "license": "MIT",
+   "tier": "community",
+   "category": "writing",
+   "base": "skills",
+   "include": [
+    "meanest-editor"
+   ]
+  },
+  {
+   "id": "journo",
+   "repo": "jamditis/claude-skills-journalism",
+   "license": "MIT",
+   "tier": "community",
+   "category": "writing",
+   "base": "journalism-core/skills",
+   "include": [
+    "fact-check-workflow",
+    "source-verification"
+   ]
+  },
+  {
+   "id": "journo",
+   "repo": "jamditis/claude-skills-journalism",
+   "license": "MIT",
+   "tier": "community",
+   "category": "images",
+   "base": "journalism-core/skills",
+   "include": [
+    "photo-metadata"
+   ]
+  },
+  {
+   "id": "journo",
+   "repo": "jamditis/claude-skills-journalism",
+   "license": "MIT",
+   "tier": "community",
+   "category": "office-documents",
+   "base": "pdf-playground/skills",
+   "include": [
+    "document-design"
+   ]
+  },
+  {
+   "id": "journo",
+   "repo": "jamditis/claude-skills-journalism",
+   "license": "MIT",
+   "tier": "community",
+   "category": "web-development",
+   "base": "dev-toolkit/skills",
+   "include": [
+    "zero-build-frontend",
+    "surface-completeness"
+   ]
+  },
+  {
+   "id": "jakes",
+   "repo": "Jakeschincariol/youtube-agent-skill",
+   "license": "MIT",
+   "tier": "community",
+   "category": "video",
+   "base": "skills",
+   "include": [
+    "yt-package",
+    "yt-retention",
+    "yt-script",
+    "yt-audit",
+    "yt-shorts"
+   ]
   }
  ],
  "_archived": {

@@ -2,7 +2,7 @@
 
 Logos, brand identity kits, brand guidelines, color palettes, themes, icons, banners
 
-19 skills.
+20 skills.
 
 <!-- skills-index:start -->
 | Skill | What it does | Source |
@@ -21,6 +21,7 @@ Logos, brand identity kits, brand guidelines, color palettes, themes, icons, ban
 | [favicon-gen](favicon-gen/SKILL.md) | Generate custom favicons from logos, text, or brand colours. Produces favicon.svg, favicon.ico, apple-touch-icon.png, icon-192/512.png, and web manifest. Use... | jezweb/claude-skills |
 | [font-pairing-suggester](font-pairing-suggester/SKILL.md) | Recommend font combinations for different use cases. Provide Google Fonts alternatives to premium fonts with hierarchy examples. | onewave-ai/claude-skills |
 | [icon-set-generator](icon-set-generator/SKILL.md) | Generate cohesive, project-specific SVG icon sets for websites and applications. Use this skill whenever the user needs custom icons, an icon set for a websi... | jezweb/claude-skills |
+| [label-print-files](label-print-files/SKILL.md) | Make branded product labels and small print jobs for a shop that already uses label software such as BarTender: measure the existing templates, set safe zone... | store original |
 | [logo-design](logo-design/SKILL.md) | Design a professional logo from a brief and deliver production-ready SVG files, color and mono variants, favicon and social sizes, and a one-page usage guide... | store original |
 | [naming-analyzer](naming-analyzer/SKILL.md) | Suggest better variable, function, and class names based on context and conventions. | softaworks/agent-toolkit |
 | [stock-photo-finder](stock-photo-finder/SKILL.md) | Search multiple free stock photo sites simultaneously. Filter by license type, orientation, and color scheme. | onewave-ai/claude-skills |

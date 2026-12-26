@@ -26,12 +26,16 @@ cp skills/seo/seo-audit/SKILL.md ~/.claude/commands/seo-audit.md
 ```
 
 <!-- skills-index:start -->
-## Full Skill Index (63)
+## Full Skill Index (70)
 
 | Skill | What it does | Source |
 |---|---|---|
 | [aeo-geo-optimizer](aeo-geo-optimizer/SKILL.md) | Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) specialist. Optimize content and websites to appear in AI-generated answers from Ch... | thatrebeccarae/claude-marketing |
+| [ai-answer-audit](ai-answer-audit/SKILL.md) | Audit how major AI engines repeat a brand's user-supplied verified facts, score accuracy and coverage by engine, trace every wrong or outdated claim to its c... | elvisun/newsjack |
 | [ai-seo](ai-seo/SKILL.md) | When the user wants to get cited and recommended in AI answers (ChatGPT, Perplexity, AI Overviews), or asks why AI cites a competitor, which content gets cit... | coreyhaines31/marketingskills |
+| [ai-visibility-writing](ai-visibility-writing/SKILL.md) | Audit, question, suggest, or fact-preservingly revise a press release, blog post, contributed article, or expert explainer so AI answer systems can more easi... | elvisun/newsjack |
+| [build-ai-visibility-panel](build-ai-visibility-panel/SKILL.md) | Research any company, product, or service from a URL plus description and build a comprehensive, evidence-bound AEO/GEO/AI-visibility prompt panel across buy... | elvisun/newsjack |
+| [citation-foodchain](citation-foodchain/SKILL.md) | Trace where an AI answer's information actually comes from. Split the answer into claims, check which cited page really supports each one, then follow every ... | elvisun/newsjack |
 | [content-refresh-system](content-refresh-system/SKILL.md) | Systematic content refresh discipline. Quarterly audits, refresh prioritization (which pieces, when, how deep), refresh-vs-merge-vs-delete decisions, the lif... | rampstackco/claude-skills |
 | [directory-submissions](directory-submissions/SKILL.md) | When the user wants to list a product in startup, SaaS, AI, MCP, and review directories, or asks which directories are worth it or whether listings are worki... | coreyhaines31/marketingskills |
 | [docs-auditor](docs-auditor/SKILL.md) | Audits any developer documentation site across 33 checks in 7 categories and produces a scored report (out of 100) with Pass / Warn / Fail status per check. ... | infrasity-labs/dev-gtm-claude-skills |
@@ -50,10 +54,13 @@ cp skills/seo/seo-audit/SKILL.md ~/.claude/commands/seo-audit.md
 | [orphan-pages-internal-linking-opportunities](orphan-pages-internal-linking-opportunities/SKILL.md) | Audit any domain for orphan blog pages, map internal links across all blog posts, generate keyword-backed interlinking briefs via DataForSEO, and produce a s... | infrasity-labs/dev-gtm-claude-skills |
 | [programmatic-seo](programmatic-seo/SKILL.md) | When the user wants SEO pages at scale from templates and data, or asks whether a page set will rank or look thin: location, integration, comparison, directo... | coreyhaines31/marketingskills |
 | [programmatic-seo-rm](programmatic-seo-rm/SKILL.md) | Template-based page generation at scale for SEO. Data-driven content, internal linking architecture, and automated optimization for large-scale content opera... | thatrebeccarae/claude-marketing |
+| [prompt-set-qa](prompt-set-qa/SKILL.md) | Gate a prompt universe for schema and provenance completeness, target or campaign contamination, evidence entailment, naturalness, one-concept clarity, archi... | elvisun/newsjack |
+| [realistic-prompt-generation](realistic-prompt-generation/SKILL.md) | Generate natural, controlled prompt variants from a target-blind design brief and prompt architecture while preserving approved jobs, acts, journeys, constra... | elvisun/newsjack |
 | [rendering-strategies](rendering-strategies/SKILL.md) | Audits and selects web rendering strategies (SSG, SSR, ISR, RSC, CSR) for search engine and AI crawler visibility. Use for initial-HTML checks, JavaScript SE... | kostja94/marketing-skills |
 | [schema](schema/SKILL.md) | When the user wants to add, fix, or validate schema markup (JSON-LD), or asks which type fits a page or whether some markup is allowed: product, review, reci... | coreyhaines31/marketingskills |
 | [schema-markup-generator](schema-markup-generator/SKILL.md) | Generate structured data markup (JSON-LD) for rich results, AI search visibility, and enhanced SERP features. Supports Article, FAQ, HowTo, Product, Review, ... | thatrebeccarae/claude-marketing |
 | [sdk-docs-auditor](sdk-docs-auditor/SKILL.md) | Audits any SDK documentation site and produces a fully scored, downloadable HTML report. Use this skill whenever a user provides a documentation URL and asks... | infrasity-labs/dev-gtm-claude-skills |
+| [search-audit-report](search-audit-report/SKILL.md) | Produce a client-ready website audit covering SEO, AEO and GEO (classic search and AI answers), delivered as a designed Word file plus PDF, with evidence for... | store original |
 | [seo](seo/SKILL.md) | Comprehensive SEO analysis for any website or business type. Full site audits, single-page analysis, technical SEO (crawlability, indexability, Core Web Vita... | AgriciDaniel/claude-seo |
 | [seo-agentic](seo-agentic/SKILL.md) | Audit and fix agent readiness: the Lighthouse Agentic Browsing fraction, accessibility tree for agents, robots.txt and Content-Signal for AI agents, WAF trea... | AgriciDaniel/claude-seo |
 | [seo-audit](seo-audit/SKILL.md) | Run a comprehensive SEO audit covering crawl issues, on-page optimization, PageSpeed performance, technical SEO health, and content gaps. Use when assessing ... | store original |

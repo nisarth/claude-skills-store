@@ -38,6 +38,16 @@ Name the domain(s) and the deliverable. Big tasks usually span several domains (
 | Local business (Google Maps, GBP, citations, reviews) | `local-seo-audit`, `gbp-optimization`, `review-management`, `local-reporting` |
 | Cold outreach | `sales-icp-definition`, `sales-outbound-sequence`, `cold-email-deliverability` |
 | Astro site | `astro-framework`, `astro-best-practices` |
+| Check every claim before publishing | `claims-register`, `fact-check-workflow`, `source-verification` |
+| SEO, AEO or GEO audit as a Word or PDF file | `search-audit-report` |
+| What AI assistants say about a business | `ai-answer-audit`, `build-ai-visibility-panel`, `citation-foodchain` |
+| Listings and address fixes in India | `india-local-listings` |
+| FSSAI or other Indian registration papers | `india-registration-paperwork` |
+| Cheap small site, go live, domain and email | `low-cost-site-go-live` |
+| Batch of Shorts or Reels | `shorts-batch-qa`, `yt-package`, `yt-retention` |
+| LinkedIn plan for a quarter | `linkedin-content-quarter` |
+| Daily outreach routine | `outreach-daily-run` |
+| Labels and shop print files | `label-print-files` |
 | Payments | `stripe-best-practices`, `stripe-integration` |
 | App backend (Firebase, Supabase, Cloudflare) | `firebase-basics`, `supabase`, `cloudflare` |
 | Mobile app | `expo-overview`, `react-native-best-practices` |

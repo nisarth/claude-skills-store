@@ -2,7 +2,7 @@
 
 Remotion, FFmpeg, AI voice and video, video strategy and production pipeline
 
-25 skills.
+31 skills.
 
 <!-- skills-index:start -->
 | Skill | What it does | Source |
@@ -20,6 +20,7 @@ Remotion, FFmpeg, AI voice and video, video strategy and production pipeline
 | [remotion-official](remotion-official/SKILL.md) | Router for all Remotion skills | digitalsamba/claude-code-video-toolkit |
 | [remotion-video](remotion-video/SKILL.md) | Remotion video production best practices - spring animations, interpolation patterns, SVG draw-on effects, scene transitions, chart animations, audio integra... | thatrebeccarae/claude-marketing |
 | [runpod](runpod/SKILL.md) | Cloud GPU processing via RunPod serverless. Use when setting up RunPod endpoints, deploying Docker images, managing GPU resources, troubleshooting endpoint i... | digitalsamba/claude-code-video-toolkit |
+| [shorts-batch-qa](shorts-batch-qa/SKILL.md) | Produce faceless Shorts and Reels in batches with a synthetic voice and get them through review: topic batch, sourced script, on-screen cards hedged like the... | store original |
 | [shot-sheet-qc](shot-sheet-qc/SKILL.md) | Use when producing a rendered video that has to match a plan - a narrated documentary, explainer, or demo built in Remotion or any MP4 pipeline. Lock the ing... | wshobson/agents |
 | [synthetic-ui-demo](synthetic-ui-demo/SKILL.md) | Product demo and release-notes videos with no screen recording. Rebuild the app's screens as static React from its source code, then drive them in Remotion w... | digitalsamba/claude-code-video-toolkit |
 | [video](video/SKILL.md) | When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to mak... | coreyhaines31/marketingskills |
@@ -32,3 +33,8 @@ Remotion, FFmpeg, AI voice and video, video strategy and production pipeline
 | [video-perception](video-perception/SKILL.md) | Use when the user mentions a video file (.mp4, .mov, .avi, .mkv, .webm), a YouTube URL, asks to watch/analyze/review a video, or references video content in ... | jordanrendric/claude-video-vision |
 | [video-production-pipeline](video-production-pipeline/SKILL.md) | Produce marketing, explainer, social or product videos end to end with code and AI tools: concept, script, storyboard, assets, voiceover, assembly in Remotio... | store original |
 | [youtube-stats](youtube-stats/SKILL.md) | How published videos are doing on YouTube, and what to learn from it. Views, likes, comments and subscribers per video, plus watch time, retention and traffi... | digitalsamba/claude-code-video-toolkit |
+| [yt-audit](yt-audit/SKILL.md) | Audit a YouTube channel end to end - packaging, consistency, the first fifteen seconds, and what to fix first. Use for "audit my channel", "why isn't my chan... | Jakeschincariol/youtube-agent-skill |
+| [yt-package](yt-package/SKILL.md) | Write and lint the title and thumbnail for a YouTube video as one pairing, checking truncation, duplication and vagueness before publish. Use for "title idea... | Jakeschincariol/youtube-agent-skill |
+| [yt-retention](yt-retention/SKILL.md) | Read a YouTube Studio audience-retention export and find where viewers actually leave, then say what to change. Use for "why do people stop watching", "my re... | Jakeschincariol/youtube-agent-skill |
+| [yt-script](yt-script/SKILL.md) | Write a YouTube video script from a raw idea - hook options off 21 formulas, scored, then the full spoken script with the retention beats marked. Use wheneve... | Jakeschincariol/youtube-agent-skill |
+| [yt-shorts](yt-shorts/SKILL.md) | Find the Shorts hiding inside a long video and write them, using the transcript to pick self-contained moments. Use for "cut this into shorts", "clip this", ... | Jakeschincariol/youtube-agent-skill |

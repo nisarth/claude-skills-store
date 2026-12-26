@@ -22,6 +22,19 @@ The store has 1100+ skills. These are the ones the community installs most or th
 | `meeting-to-tasks`, `cowork-inbox-triage`, `cowork-invoice-chaser` | OneWave AI | Meetings to tasks, inbox triage, invoice follow-ups (use with local data) |
 | `pptx-quality-gates`, `spreadsheet-qa` | wshobson, OneWave AI | Check decks and spreadsheets before they go to a client |
 
+## Built from real recurring work (this store)
+| Skill | Use it for |
+|---|---|
+| `claims-register` | Proving every factual claim before and after publishing |
+| `search-audit-report` | Client-ready SEO, AEO and GEO audit as Word and PDF |
+| `linkedin-content-quarter` | Three months of LinkedIn posts and articles |
+| `india-local-listings` | Consistent name, address and phone across Indian listings |
+| `india-registration-paperwork` | FSSAI-style documents and officer queries |
+| `low-cost-site-go-live` | Small site, domain, email and handover |
+| `shorts-batch-qa` | Batches of voiced Shorts that pass review |
+| `outreach-daily-run` | Small, safe daily cold outreach |
+| `label-print-files` | Branded labels for BarTender and thermal printers |
+
 ## Make it human (not AI-looking)
 | Skill | Creator | Why |
 |---|---|---|

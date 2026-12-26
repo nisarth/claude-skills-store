@@ -32,7 +32,7 @@ cp skills/marketing/campaign-plan/SKILL.md ~/.claude/commands/campaign-plan.md
 ```
 
 <!-- skills-index:start -->
-## Full Skill Index (126)
+## Full Skill Index (127)
 
 | Skill | What it does | Source |
 |---|---|---|
@@ -108,6 +108,7 @@ cp skills/marketing/campaign-plan/SKILL.md ~/.claude/commands/campaign-plan.md
 | [launch](launch/SKILL.md) | When the user wants to plan a product or feature launch, or asks whether it's ready, when to announce, or how to get noticed: Product Hunt, beta and early ac... | coreyhaines31/marketingskills |
 | [lead-magnets](lead-magnets/SKILL.md) | When the user wants to plan or improve a lead magnet, or asks what to give away for emails or how much to ask in return (gating, form fields): checklists, te... | coreyhaines31/marketingskills |
 | [linkedin-ads](linkedin-ads/SKILL.md) | LinkedIn Ads platform expertise. Audit campaigns, optimize targeting (job title, company, seniority, industry), creative strategy, Lead Gen Forms, conversion... | thatrebeccarae/claude-marketing |
+| [linkedin-content-quarter](linkedin-content-quarter/SKILL.md) | Plan, write, QA and schedule a quarter of LinkedIn posts, carousels and articles for a freelancer or small studio: profile audit first, goals from a real bas... | store original |
 | [linkedin-ghostwriting](linkedin-ghostwriting/SKILL.md) | B2B LinkedIn ghostwriting - hooks, post structures, and copywriting frameworks for conversion-focused posts. Use when the user wants to write LinkedIn conten... | samber/cc-skills |
 | [linkedin-post-optimizer](linkedin-post-optimizer/SKILL.md) | Professional narrative style with line breaks, hashtag strategy, and hooks in first 2 lines to avoid truncation | onewave-ai/claude-skills |
 | [local-seo-manager](local-seo-manager/SKILL.md) | Use for any local business's Google Business Profile, Maps ranking, service-area pages, citations or review replies, before writing. Checks NAP consistency w... | alirezarezvani/claude-skills |

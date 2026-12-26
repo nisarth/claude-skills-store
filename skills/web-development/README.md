@@ -2,7 +2,7 @@
 
 Frontend design, UI/UX, React and Next.js, testing, accessibility, deployment
 
-66 skills.
+69 skills.
 
 <!-- skills-index:start -->
 | Skill | What it does | Source |
@@ -38,6 +38,7 @@ Frontend design, UI/UX, React and Next.js, testing, accessibility, deployment
 | [generate-design](generate-design/SKILL.md) | Generate new screens from text prompts or images, edit existing screens with prompts and design system tokens, and generate design variants using Stitch MCP.... | google-labs-code/stitch-skills |
 | [impeccable](impeccable/SKILL.md) | Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, ... | pbakaus/impeccable |
 | [landing-page](landing-page/SKILL.md) | Generate a complete, deployable landing page from a brief. Produces a single self-contained HTML file with Tailwind CSS (via CDN), responsive design, dark mo... | jezweb/claude-skills |
+| [low-cost-site-go-live](low-cost-site-go-live/SKILL.md) | Build or rescue a small brochure, charity or shop-demo website at the lowest running cost and hand it to a non-technical owner: confirmed-facts file, needed-... | store original |
 | [manage-design-system](manage-design-system/SKILL.md) | Manage design systems in Stitch using MCP tools. Includes retrieval of assets, creating/updating design systems in Stitch, and applying them to screens. | google-labs-code/stitch-skills |
 | [nextjs-app-router-patterns](nextjs-app-router-patterns/SKILL.md) | Master Next.js 14+ App Router with Server Components, streaming, parallel routes, and advanced data fetching. Use when building Next.js applications, impleme... | wshobson/agents |
 | [nextjs-developer](nextjs-developer/SKILL.md) | Use when building Next.js 15+ applications with App Router, server components, or server actions. Invoke to configure route handlers, implement middleware, s... | Jeffallan/claude-skills |
@@ -59,6 +60,7 @@ Frontend design, UI/UX, React and Next.js, testing, accessibility, deployment
 | [site-launch-checklist](site-launch-checklist/SKILL.md) | Pre-launch checklist for shipping a new website or web app. Scope: analytics (GA4, PostHog, Google Search Console, Ahrefs), DNS, TLS and backups, legal and C... | samber/cc-skills |
 | [site-md](site-md/SKILL.md) | Analyze a project description or site requirements and synthesize a project constitution into SITE.md for the Stitch Build Loop | google-labs-code/stitch-skills |
 | [stitch-loop](stitch-loop/SKILL.md) | Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern | google-labs-code/stitch-skills |
+| [surface-completeness](surface-completeness/SKILL.md) | Use to verify interface changes across affected surfaces, user states, quality signals, and documentation. | jamditis/claude-skills-journalism |
 | [tailwind-design-system](tailwind-design-system/SKILL.md) | Build scalable design systems with Tailwind CSS v4, design tokens, component libraries, and responsive patterns. Use when creating component libraries, imple... | wshobson/agents |
 | [tailwind-theme-builder](tailwind-theme-builder/SKILL.md) | Set up Tailwind v4 + shadcn/ui themed UI with dark mode. Install deps, configure CSS variables via @theme inline, wire dark mode toggle, verify. Use whenever... | jezweb/claude-skills |
 | [taste-design](taste-design/SKILL.md) | Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-generic UI standards - strict typography,... | google-labs-code/stitch-skills |
@@ -73,3 +75,4 @@ Frontend design, UI/UX, React and Next.js, testing, accessibility, deployment
 | [web-design-guidelines](web-design-guidelines/SKILL.md) | Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility", "audit design", "review UX", or "check my si... | vercel-labs/agent-skills |
 | [webapp-testing](webapp-testing/SKILL.md) | Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing... | anthropics/skills |
 | [websocket-engineer](websocket-engineer/SKILL.md) | Use when building real-time communication systems with WebSockets or Socket.IO. Invoke for bidirectional messaging, horizontal scaling with Redis, presence t... | Jeffallan/claude-skills |
+| [zero-build-frontend](zero-build-frontend/SKILL.md) | Zero-build frontend development for static apps, browser extensions, maps, and lightweight data-backed interfaces. Use when deployment must not require a bui... | jamditis/claude-skills-journalism |

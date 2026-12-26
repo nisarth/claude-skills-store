@@ -2,7 +2,7 @@
 
 AI image generation and editing, infographics, optimization, GIFs
 
-18 skills.
+19 skills.
 
 <!-- skills-index:start -->
 | Skill | What it does | Source |
@@ -21,6 +21,7 @@ AI image generation and editing, infographics, optimization, GIFs
 | [image](image/SKILL.md) | When the user wants to create, generate, edit, or optimize marketing images, or asks which approach to take (generate, design, or photograph): blog heroes, s... | coreyhaines31/marketingskills |
 | [image-asset-pipeline](image-asset-pipeline/SKILL.md) | Create, edit and optimize every image a website or campaign needs: AI generation with strong prompts, brand-consistent styling, resizing for each platform, W... | store original |
 | [image-processing](image-processing/SKILL.md) | Process images for web development - resize, crop, trim whitespace, convert formats (PNG/WebP/JPG), optimise file size, generate thumbnails, create OG card i... | jezweb/claude-skills |
+| [photo-metadata](photo-metadata/SKILL.md) | Embeds photo IPTC/EXIF/XMP metadata, caption, credit, alt text, license, AI-source label, GPS stripping, and C2PA credentials. | jamditis/claude-skills-journalism |
 | [qwen-edit](qwen-edit/SKILL.md) | AI image editing prompting patterns for Qwen-Image (Qwen-Image-Edit-2511 by default, Qwen-Image-2.1 as a non-commercial Modal opt-in). Use when editing photo... | digitalsamba/claude-code-video-toolkit |
 | [slack-gif-creator](slack-gif-creator/SKILL.md) | Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users reques... | anthropics/skills |
 | [social-preview](social-preview/SKILL.md) | Generate Open Graph social preview images (1280x640) for GitHub repositories. Creates branded OG images that display when repos are shared on Twitter, Linked... | thatrebeccarae/claude-marketing |

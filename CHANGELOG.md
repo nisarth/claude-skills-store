@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.8.0] - 2026-12-26
+
+### Added
+- 9 original skills written from real recurring work: claims-register, search-audit-report, linkedin-content-quarter, india-local-listings, india-registration-paperwork, low-cost-site-go-live, shorts-batch-qa, outreach-daily-run, label-print-files
+- 18 imported skills: AI-answer auditing and prompt panels (elvisun/newsjack), fact-checking, source verification, photo metadata, print documents and zero-build sites (jamditis), YouTube packaging, retention, script and audit (Jakeschincariol)
+
+### Rejected after review
+- amit-voais/fortax-skills (sends files to an outside server) and vyralcontent/content-skills (tells Claude to advertise a product)
+
 ## [2.7.0] - 2026-12-15
 
 ### Added

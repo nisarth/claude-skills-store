@@ -2,7 +2,7 @@
 
 Google Business Profile, map pack, citations, reviews, service-area and multi-location SEO, local ads and reporting
 
-26 skills.
+27 skills.
 
 <!-- skills-index:start -->
 | Skill | What it does | Source |
@@ -16,6 +16,7 @@ Google Business Profile, map pack, citations, reviews, service-area and multi-lo
 | [gbp-posts](gbp-posts/SKILL.md) | When the user wants to create, schedule, or optimize Google Business Profile posts. Also use when the user mentions "GBP posts," "Google posts," "GMB updates... | garrettjsmith/localseoskills |
 | [gbp-suspension-recovery](gbp-suspension-recovery/SKILL.md) | When the user's Google Business Profile has been suspended, disabled, or is under review. Also use when the user mentions "suspended," "GBP suspension," "lis... | garrettjsmith/localseoskills |
 | [geogrid-analysis](geogrid-analysis/SKILL.md) | When the user wants to analyze local ranking data using geogrid scans, interpret map pack rankings across a geographic area, or understand ARP/ATRP/SoLV metr... | garrettjsmith/localseoskills |
+| [india-local-listings](india-local-listings/SKILL.md) | Run a business listings and NAP consistency campaign for a small Indian business: one canonical name, address and phone record, audit of existing listings, p... | store original |
 | [local-citations](local-citations/SKILL.md) | When the user wants to build citations, fix NAP inconsistencies, manage business directory listings, or audit citation presence. Also use when the user menti... | garrettjsmith/localseoskills |
 | [local-competitor-analysis](local-competitor-analysis/SKILL.md) | When the user wants to analyze local search competitors, benchmark against map pack rivals, or understand why competitors outrank them. Also use when the use... | garrettjsmith/localseoskills |
 | [local-content-briefs](local-content-briefs/SKILL.md) | Generate complete semantic content briefs for local SEO content - location pages, service pages, blog posts, FAQ content, and pillar pages. Use this skill wh... | garrettjsmith/localseoskills |

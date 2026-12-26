@@ -2,7 +2,7 @@
 
 Word, Excel and PowerPoint files (python-docx, openpyxl, python-pptx), decks and file conversion
 
-18 skills.
+19 skills.
 
 <!-- skills-index:start -->
 | Skill | What it does | Source |
@@ -10,6 +10,7 @@ Word, Excel and PowerPoint files (python-docx, openpyxl, python-pptx), decks and
 | [architecture-decision-records](architecture-decision-records/SKILL.md) | Write and maintain Architecture Decision Records (ADRs) following best practices for technical decision documentation. Use when documenting significant techn... | wshobson/agents |
 | [changelog-automation](changelog-automation/SKILL.md) | Automate changelog generation from commits, PRs, and releases following Keep a Changelog format. Use when setting up release workflows, generating release no... | wshobson/agents |
 | [csv-excel-merger](csv-excel-merger/SKILL.md) | Merges, appends, joins, and deduplicates multiple CSV, TSV, and Excel files (including multi-sheet workbooks) with pandas - mapping mismatched column names t... | onewave-ai/claude-skills |
+| [document-design](document-design/SKILL.md) | Creates print-ready HTML that exports to PDF. Use to make a proposal, report, one-pager, newsletter, slides, or flyer. | jamditis/claude-skills-journalism |
 | [docx-design-agent](docx-design-agent/SKILL.md) | Expert Word document design agent for macOS using python-docx and AppleScript. Creates and edits stunning, professional documents with premium design quality... | tivojn/Office |
 | [file-conversion](file-conversion/SKILL.md) | Use when the user needs a local file converted between common image, audio, video, document, or data formats. Select installed tools, preserve originals, and... | wshobson/agents |
 | [office-files-playbook](office-files-playbook/SKILL.md) | Create and edit real Microsoft Office files on Windows: Word (.docx), Excel (.xlsx) and PowerPoint (.pptx), with professional design, using python-docx, open... | store original |

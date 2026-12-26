@@ -27,7 +27,7 @@ cp skills/writing/blog-post/SKILL.md ~/.claude/commands/blog-post.md
 ```
 
 <!-- skills-index:start -->
-## Full Skill Index (49)
+## Full Skill Index (53)
 
 | Skill | What it does | Source |
 |---|---|---|
@@ -65,16 +65,20 @@ cp skills/writing/blog-post/SKILL.md ~/.claude/commands/blog-post.md
 | [blog-translate](blog-translate/SKILL.md) | Translate existing blog posts into one or more target languages with SEO-optimized localization. Produces native-quality translations that preserve markdown ... | infrasity-labs/dev-gtm-claude-skills |
 | [blog-write](blog-write/SKILL.md) | Write new blog articles from scratch optimized for Google rankings and AI citations. Generates full articles with template selection, answer-first formatting... | infrasity-labs/dev-gtm-claude-skills |
 | [blog-writing-guide](blog-writing-guide/SKILL.md) | Write, review, and improve blog posts for the Sentry engineering blog following Sentry's specific writing standards, voice, and quality bar. Use this skill w... | getsentry/skills |
+| [claims-register](claims-register/SKILL.md) | Keep a register of every factual claim in published content: evidence, status, confidence, date checked, re-check date, and what to do when a source changes.... | store original |
 | [crafting-effective-readmes](crafting-effective-readmes/SKILL.md) | Use when writing or improving README files. Not all READMEs are the same - provides templates and guidance matched to your audience and project type. | softaworks/agent-toolkit |
 | [creative-writing](creative-writing/SKILL.md) | Creative writing assistance for stories, scripts, dialogue, world-building, character development, and narrative structure. Trigger with "write a story", "he... | store original |
 | [editing](editing/SKILL.md) | Edit and proofread text for grammar, clarity, structure, tone, and readability. Trigger with "edit this", "proofread", "review my writing", "improve this dra... | store original |
+| [fact-check-workflow](fact-check-workflow/SKILL.md) | Structured fact-checking workflow. Use when verifying claims for publication, rating claims, or setting pre-publication checks. | jamditis/claude-skills-journalism |
 | [humanizer](humanizer/SKILL.md) | Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, ... | blader/humanizer |
+| [meanest-editor](meanest-editor/SKILL.md) | Roast a pitch or press release with the eye of a veteran PR director. Honest, sharp, constructive - never cruel for its own sake. | elvisun/newsjack |
 | [newsletter](newsletter/SKILL.md) | Write email newsletters with curated content, summaries, formatted sections, compelling subject lines, and preview text. Trigger with "write a newsletter", "... | store original |
 | [ogilvy-copywriting](ogilvy-copywriting/SKILL.md) | Apply David Ogilvy's advertising principles when writing or reviewing copy, headlines, product descriptions, landing pages, ads, emails, or any persuasive te... | infrasity-labs/dev-gtm-claude-skills |
 | [professional-communication](professional-communication/SKILL.md) | Guide technical communication for software developers. Covers email structure, team messaging etiquette, meeting agendas, and adapting messages for technical... | softaworks/agent-toolkit |
 | [reddit-comments](reddit-comments/SKILL.md) | Draft, review, and refactor Reddit comments for any company by providing a domain URL and a Reddit thread. Dynamically extracts product knowledge, approved t... | infrasity-labs/dev-gtm-claude-skills |
 | [resume-cover-letter](resume-cover-letter/SKILL.md) | Write and optimize resumes and cover letters tailored to specific job descriptions. Trigger with "write a resume", "update my CV", "cover letter for", "tailo... | store original |
 | [social-media-posts](social-media-posts/SKILL.md) | Create platform-specific social media posts for LinkedIn, Facebook, Instagram, and Reddit. Handles character limits, hashtag strategies, hook placement, and ... | infrasity-labs/dev-gtm-claude-skills |
+| [source-verification](source-verification/SKILL.md) | Verify sources, claims, images, video, documents, interviews, and synthetic media with SIFT and a durable evidence trail. Use before relying on uncertain mat... | jamditis/claude-skills-journalism |
 | [stop-slop](stop-slop/SKILL.md) | Remove AI writing patterns from prose. Use when drafting, editing, or reviewing text to eliminate predictable AI tells and produce more human-like writing. | infrasity-labs/dev-gtm-claude-skills |
 | [stop-slop-stopslop](stop-slop-stopslop/SKILL.md) | Remove AI writing patterns from prose. Use when drafting, editing, or reviewing text to eliminate predictable AI tells. | hardikpandya/stop-slop |
 | [technical-writing](technical-writing/SKILL.md) | Write technical documentation including API docs, architecture guides, tutorials, migration guides, and READMEs. Trigger with "write docs for", "document thi... | store original |

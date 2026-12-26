@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "totalSkills": 1302,
+  "totalSkills": 1329,
   "categories": 37,
   "skills": [
     {
@@ -2859,6 +2859,14 @@
       "source": "jezweb/claude-skills",
       "sourceUrl": "https://github.com/jezweb/claude-skills",
       "license": "MIT"
+    },
+    {
+      "name": "label-print-files",
+      "category": "branding-design",
+      "path": "skills/branding-design/label-print-files/SKILL.md",
+      "description": "Make branded product labels and small print jobs for a shop that already uses label software such as BarTender: measure the existing templates, set safe zones, render a fixed background picture while the software keeps the variable text, export at exact size and printer DPI, preview sheet, placement",
+      "quality": "verified",
+      "addedDate": "2026-12-26"
     },
     {
       "name": "logo-design",
@@ -7790,6 +7798,20 @@
       "license": "MIT"
     },
     {
+      "name": "photo-metadata",
+      "category": "images",
+      "path": "skills/images/photo-metadata/SKILL.md",
+      "description": "Embeds photo IPTC/EXIF/XMP metadata, caption, credit, alt text, license, AI-source label, GPS stripping, and C2PA credentials.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Python"
+      ],
+      "source": "jamditis/claude-skills-journalism",
+      "sourceUrl": "https://github.com/jamditis/claude-skills-journalism",
+      "license": "MIT"
+    },
+    {
       "name": "qwen-edit",
       "category": "images",
       "path": "skills/images/qwen-edit/SKILL.md",
@@ -8018,6 +8040,14 @@
       "source": "garrettjsmith/localseoskills",
       "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
       "license": "MIT"
+    },
+    {
+      "name": "india-local-listings",
+      "category": "local-seo",
+      "path": "skills/local-seo/india-local-listings/SKILL.md",
+      "description": "Run a business listings and NAP consistency campaign for a small Indian business: one canonical name, address and phone record, audit of existing listings, priority order, copy-paste signup kit, status tracker, review request kit, tracking links and a monthly AI-visibility check. Use when the user s",
+      "quality": "verified",
+      "addedDate": "2026-12-26"
     },
     {
       "name": "local-citations",
@@ -9011,6 +9041,14 @@
       "source": "thatrebeccarae/claude-marketing",
       "sourceUrl": "https://github.com/thatrebeccarae/claude-marketing",
       "license": "MIT"
+    },
+    {
+      "name": "linkedin-content-quarter",
+      "category": "marketing",
+      "path": "skills/marketing/linkedin-content-quarter/SKILL.md",
+      "description": "Plan, write, QA and schedule a quarter of LinkedIn posts, carousels and articles for a freelancer or small studio: profile audit first, goals from a real baseline, content pillars, calendar, two-pass article QA, rolling scheduling and weekly measurement. Use when the user says \"LinkedIn plan\", \"3 mo",
+      "quality": "verified",
+      "addedDate": "2026-12-26"
     },
     {
       "name": "linkedin-ghostwriting",
@@ -10133,6 +10171,20 @@
       "license": "MIT"
     },
     {
+      "name": "document-design",
+      "category": "office-documents",
+      "path": "skills/office-documents/document-design/SKILL.md",
+      "description": "Creates print-ready HTML that exports to PDF. Use to make a proposal, report, one-pager, newsletter, slides, or flyer.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Playwright"
+      ],
+      "source": "jamditis/claude-skills-journalism",
+      "sourceUrl": "https://github.com/jamditis/claude-skills-journalism",
+      "license": "MIT"
+    },
+    {
       "name": "docx-design-agent",
       "category": "office-documents",
       "path": "skills/office-documents/docx-design-agent/SKILL.md",
@@ -10349,6 +10401,14 @@
       "description": "Write blameless postmortem reports covering timeline reconstruction, root cause analysis, contributing factors, and action items. Use after a production incident, service disruption, or near-miss. Trigger with \"postmortem\", \"incident review\", \"write a post-mortem\", \"lessons learned\", or \"blameless r",
       "quality": "verified",
       "addedDate": "2026-04-12"
+    },
+    {
+      "name": "india-registration-paperwork",
+      "category": "operations",
+      "path": "skills/operations/india-registration-paperwork/SKILL.md",
+      "description": "Help a business owner prepare documents for an Indian government registration or licence (food business registration as the worked example): official checklist first, facts sheet, declarations for signature, replying to an officer query, safe handling of ID documents, status log. The owner signs and",
+      "quality": "verified",
+      "addedDate": "2026-12-26"
     },
     {
       "name": "process-doc",
@@ -11081,6 +11141,14 @@
       "addedDate": "2026-04-12"
     },
     {
+      "name": "outreach-daily-run",
+      "category": "sales",
+      "path": "skills/sales/outreach-daily-run/SKILL.md",
+      "description": "Run a small, safe daily cold outreach routine for a freelancer or small studio: check replies and bounces, send follow-ups first, find and verify a few leads, qualify and score them, send within daily caps and warm-up, log right after sending, keep a suppression list and review weekly. Sending needs",
+      "quality": "verified",
+      "addedDate": "2026-12-26"
+    },
+    {
       "name": "pipeline-review",
       "category": "sales",
       "path": "skills/sales/pipeline-review/SKILL.md",
@@ -11152,6 +11220,17 @@
       "license": "MIT"
     },
     {
+      "name": "ai-answer-audit",
+      "category": "seo",
+      "path": "skills/seo/ai-answer-audit/SKILL.md",
+      "description": "Audit how major AI engines repeat a brand's user-supplied verified facts, score accuracy and coverage by engine, trace every wrong or outdated claim to its cited page and upstream root, and rank the pages to correct. Use when a user wants a point-in-time AI answer accuracy audit, not verification of",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "elvisun/newsjack",
+      "sourceUrl": "https://github.com/elvisun/newsjack",
+      "license": "MIT"
+    },
+    {
       "name": "ai-seo",
       "category": "seo",
       "path": "skills/seo/ai-seo/SKILL.md",
@@ -11163,6 +11242,42 @@
       ],
       "source": "coreyhaines31/marketingskills",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills",
+      "license": "MIT"
+    },
+    {
+      "name": "ai-visibility-writing",
+      "category": "seo",
+      "path": "skills/seo/ai-visibility-writing/SKILL.md",
+      "description": "Audit, question, suggest, or fact-preservingly revise a press release, blog post, contributed article, or expert explainer so AI answer systems can more easily retrieve, understand, quote, and cite its useful information. Use when someone asks for AI visibility, AI search, answer-engine, AEO, GEO, A",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "elvisun/newsjack",
+      "sourceUrl": "https://github.com/elvisun/newsjack",
+      "license": "MIT"
+    },
+    {
+      "name": "build-ai-visibility-panel",
+      "category": "seo",
+      "path": "skills/seo/build-ai-visibility-panel/SKILL.md",
+      "description": "Research any company, product, or service from a URL plus description and build a comprehensive, evidence-bound AEO/GEO/AI-visibility prompt panel across buyer jobs, information acts, journey states, B0-B5 proximity, aided status, roles, locales, variants, partitions, surfaces, and measurement lanes",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "elvisun/newsjack",
+      "sourceUrl": "https://github.com/elvisun/newsjack",
+      "license": "MIT"
+    },
+    {
+      "name": "citation-foodchain",
+      "category": "seo",
+      "path": "skills/seo/citation-foodchain/SKILL.md",
+      "description": "Trace where an AI answer's information actually comes from. Split the answer into claims, check which cited page really supports each one, then follow every page's own sources hop by hop - press release, wire, outlet, Wikipedia, Reddit, content farm - until you reach the root. AI sources are a food ",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Playwright"
+      ],
+      "source": "elvisun/newsjack",
+      "sourceUrl": "https://github.com/elvisun/newsjack",
       "license": "MIT"
     },
     {
@@ -11382,6 +11497,28 @@
       "license": "MIT"
     },
     {
+      "name": "prompt-set-qa",
+      "category": "seo",
+      "path": "skills/seo/prompt-set-qa/SKILL.md",
+      "description": "Gate a prompt universe for schema and provenance completeness, target or campaign contamination, evidence entailment, naturalness, one-concept clarity, architecture consistency, aided status, answer leakage, and semantic duplicates. Use after realistic prompt generation and before human panel select",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "elvisun/newsjack",
+      "sourceUrl": "https://github.com/elvisun/newsjack",
+      "license": "MIT"
+    },
+    {
+      "name": "realistic-prompt-generation",
+      "category": "seo",
+      "path": "skills/seo/realistic-prompt-generation/SKILL.md",
+      "description": "Generate natural, controlled prompt variants from a target-blind design brief and prompt architecture while preserving approved jobs, acts, journeys, constraints, roles, locales, proximity bands, and evidence language. Use after architecture design and before contamination or semantic QA.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "elvisun/newsjack",
+      "sourceUrl": "https://github.com/elvisun/newsjack",
+      "license": "MIT"
+    },
+    {
       "name": "rendering-strategies",
       "category": "seo",
       "path": "skills/seo/rendering-strategies/SKILL.md",
@@ -11427,6 +11564,14 @@
       "source": "infrasity-labs/dev-gtm-claude-skills",
       "sourceUrl": "https://github.com/infrasity-labs/dev-gtm-claude-skills",
       "license": "MIT"
+    },
+    {
+      "name": "search-audit-report",
+      "category": "seo",
+      "path": "skills/seo/search-audit-report/SKILL.md",
+      "description": "Produce a client-ready website audit covering SEO, AEO and GEO (classic search and AI answers), delivered as a designed Word file plus PDF, with evidence for every finding and prioritised fixes, built by a script. Use when the user says \"audit report for a client\", \"SEO audit document\", \"AEO GEO aud",
+      "quality": "verified",
+      "addedDate": "2026-12-26"
     },
     {
       "name": "seo",
@@ -12106,6 +12251,17 @@
       "license": "MIT"
     },
     {
+      "name": "shorts-batch-qa",
+      "category": "video",
+      "path": "skills/video/shorts-batch-qa/SKILL.md",
+      "description": "Produce faceless Shorts and Reels in batches with a synthetic voice and get them through review: topic batch, sourced script, on-screen cards hedged like the narration, pronunciation respellings, how years, dates, money and units are voiced, caption chunk length, safe zones, cover checks, and an app",
+      "quality": "verified",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "ffmpeg"
+      ]
+    },
+    {
       "name": "shot-sheet-qc",
       "category": "video",
       "path": "skills/video/shot-sheet-qc/SKILL.md",
@@ -12271,6 +12427,70 @@
       "addedDate": "2026-12-04",
       "source": "digitalsamba/claude-code-video-toolkit",
       "sourceUrl": "https://github.com/digitalsamba/claude-code-video-toolkit",
+      "license": "MIT"
+    },
+    {
+      "name": "yt-audit",
+      "category": "video",
+      "path": "skills/video/yt-audit/SKILL.md",
+      "description": "Audit a YouTube channel end to end - packaging, consistency, the first fifteen seconds, and what to fix first. Use for \"audit my channel\", \"why isn't my channel growing\", \"review my videos\", or a pasted channel URL.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "Jakeschincariol/youtube-agent-skill",
+      "sourceUrl": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "license": "MIT"
+    },
+    {
+      "name": "yt-package",
+      "category": "video",
+      "path": "skills/video/yt-package/SKILL.md",
+      "description": "Write and lint the title and thumbnail for a YouTube video as one pairing, checking truncation, duplication and vagueness before publish. Use for \"title ideas\", \"what should I call this\", \"thumbnail text\", \"my CTR is bad\", packaging, or any request to rename or repackage an existing video.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Python"
+      ],
+      "source": "Jakeschincariol/youtube-agent-skill",
+      "sourceUrl": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "license": "MIT"
+    },
+    {
+      "name": "yt-retention",
+      "category": "video",
+      "path": "skills/video/yt-retention/SKILL.md",
+      "description": "Read a YouTube Studio audience-retention export and find where viewers actually leave, then say what to change. Use for \"why do people stop watching\", \"my retention is bad\", a pasted retention chart or CSV, or \"fix my pacing\".",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Python"
+      ],
+      "source": "Jakeschincariol/youtube-agent-skill",
+      "sourceUrl": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "license": "MIT"
+    },
+    {
+      "name": "yt-script",
+      "category": "video",
+      "path": "skills/video/yt-script/SKILL.md",
+      "description": "Write a YouTube video script from a raw idea - hook options off 21 formulas, scored, then the full spoken script with the retention beats marked. Use whenever the user wants a video script, a hook, an opening line, \"what should I say\", \"write my next video\", or is about to record and does not have t",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Python"
+      ],
+      "source": "Jakeschincariol/youtube-agent-skill",
+      "sourceUrl": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "license": "MIT"
+    },
+    {
+      "name": "yt-shorts",
+      "category": "video",
+      "path": "skills/video/yt-shorts/SKILL.md",
+      "description": "Find the Shorts hiding inside a long video and write them, using the transcript to pick self-contained moments. Use for \"cut this into shorts\", \"clip this\", \"repurpose this video\", \"what should I clip\".",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "Jakeschincariol/youtube-agent-skill",
+      "sourceUrl": "https://github.com/Jakeschincariol/youtube-agent-skill",
       "license": "MIT"
     },
     {
@@ -12665,6 +12885,14 @@
       "license": "MIT"
     },
     {
+      "name": "low-cost-site-go-live",
+      "category": "web-development",
+      "path": "skills/web-development/low-cost-site-go-live/SKILL.md",
+      "description": "Build or rescue a small brochure, charity or shop-demo website at the lowest running cost and hand it to a non-technical owner: confirmed-facts file, needed-from-client list, static build and zip, hosting choice, click-by-click go-live guide, DNS and email safety, post-launch checks and handover. Us",
+      "quality": "verified",
+      "addedDate": "2026-12-26"
+    },
+    {
       "name": "manage-design-system",
       "category": "web-development",
       "path": "skills/web-development/manage-design-system/SKILL.md",
@@ -12948,6 +13176,17 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "surface-completeness",
+      "category": "web-development",
+      "path": "skills/web-development/surface-completeness/SKILL.md",
+      "description": "Use to verify interface changes across affected surfaces, user states, quality signals, and documentation.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "jamditis/claude-skills-journalism",
+      "sourceUrl": "https://github.com/jamditis/claude-skills-journalism",
+      "license": "MIT"
+    },
+    {
       "name": "tailwind-design-system",
       "category": "web-development",
       "path": "skills/web-development/tailwind-design-system/SKILL.md",
@@ -13132,6 +13371,17 @@
       ],
       "source": "Jeffallan/claude-skills",
       "sourceUrl": "https://github.com/Jeffallan/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "zero-build-frontend",
+      "category": "web-development",
+      "path": "skills/web-development/zero-build-frontend/SKILL.md",
+      "description": "Zero-build frontend development for static apps, browser extensions, maps, and lightweight data-backed interfaces. Use when deployment must not require a build step.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "jamditis/claude-skills-journalism",
+      "sourceUrl": "https://github.com/jamditis/claude-skills-journalism",
       "license": "MIT"
     },
     {
@@ -15290,6 +15540,14 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "claims-register",
+      "category": "writing",
+      "path": "skills/writing/claims-register/SKILL.md",
+      "description": "Keep a register of every factual claim in published content: evidence, status, confidence, date checked, re-check date, and what to do when a source changes. Covers the first sweep, QA passes before publishing and scheduled re-checks. Use when the user says \"claims register\", \"fact check this site\",",
+      "quality": "verified",
+      "addedDate": "2026-12-26"
+    },
+    {
       "name": "crafting-effective-readmes",
       "category": "writing",
       "path": "skills/writing/crafting-effective-readmes/SKILL.md",
@@ -15317,6 +15575,17 @@
       "addedDate": "2026-04-12"
     },
     {
+      "name": "fact-check-workflow",
+      "category": "writing",
+      "path": "skills/writing/fact-check-workflow/SKILL.md",
+      "description": "Structured fact-checking workflow. Use when verifying claims for publication, rating claims, or setting pre-publication checks.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "jamditis/claude-skills-journalism",
+      "sourceUrl": "https://github.com/jamditis/claude-skills-journalism",
+      "license": "MIT"
+    },
+    {
       "name": "humanizer",
       "category": "writing",
       "path": "skills/writing/humanizer/SKILL.md",
@@ -15325,6 +15594,17 @@
       "addedDate": "2026-12-05",
       "source": "blader/humanizer",
       "sourceUrl": "https://github.com/blader/humanizer",
+      "license": "MIT"
+    },
+    {
+      "name": "meanest-editor",
+      "category": "writing",
+      "path": "skills/writing/meanest-editor/SKILL.md",
+      "description": "Roast a pitch or press release with the eye of a veteran PR director. Honest, sharp, constructive - never cruel for its own sake.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "elvisun/newsjack",
+      "sourceUrl": "https://github.com/elvisun/newsjack",
       "license": "MIT"
     },
     {
@@ -15385,6 +15665,17 @@
       "addedDate": "2026-12-04",
       "source": "infrasity-labs/dev-gtm-claude-skills",
       "sourceUrl": "https://github.com/infrasity-labs/dev-gtm-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "source-verification",
+      "category": "writing",
+      "path": "skills/writing/source-verification/SKILL.md",
+      "description": "Verify sources, claims, images, video, documents, interviews, and synthetic media with SIFT and a durable evidence trail. Use before relying on uncertain material.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "jamditis/claude-skills-journalism",
+      "sourceUrl": "https://github.com/jamditis/claude-skills-journalism",
       "license": "MIT"
     },
     {
