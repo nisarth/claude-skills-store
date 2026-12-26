@@ -22,6 +22,15 @@ The store has 1100+ skills. These are the ones the community installs most or th
 | `meeting-to-tasks`, `cowork-inbox-triage`, `cowork-invoice-chaser` | OneWave AI | Meetings to tasks, inbox triage, invoice follow-ups (use with local data) |
 | `pptx-quality-gates`, `spreadsheet-qa` | wshobson, OneWave AI | Check decks and spreadsheets before they go to a client |
 
+## Small business in India and client work
+| Skill | Creator | Use it for |
+|---|---|---|
+| `whatsapp-business-playbook` | this store | Profile, quick replies, orders and offers within WhatsApp's own rules |
+| `indian-language-content` | this store | Hindi, Gujarati and Hinglish that reads naturally and displays correctly |
+| `phone-product-shoot` | this store | Real product photos with a phone, plus a guide to send the client |
+| `scope-creep-response`, `the-price-pushback`, `late-invoice-escalation`, `client-red-flags` | Mohit Aggarwal | Handling difficult client moments |
+| `case-for-support`, `impact-report`, `donor-update` | Mohit Aggarwal | Trust and NGO communication |
+
 ## Production-level video
 | Skill | Creator | Use it for |
 |---|---|---|

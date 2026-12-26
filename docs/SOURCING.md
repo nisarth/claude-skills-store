@@ -37,13 +37,14 @@ These skills were copied in by `scripts/import_skills.py` from [sources/manifest
 |-----------|---------|--------|-----------|
 | [nexscope-ai/ecommerce-skills](https://github.com/nexscope-ai/ecommerce-skills) | MIT | 162 | ecommerce |
 | [infrasity-labs/dev-gtm-claude-skills](https://github.com/infrasity-labs/dev-gtm-claude-skills) | MIT | 142 | design, seo, writing |
+| [wshobson/agents](https://github.com/wshobson/agents) | MIT | 69 | ai-agents, ai-automation, design, ecommerce, humanize, marketing, office-documents, python-backend, research, trading-software, video, web-development |
 | [respira-press/agent-skills-wordpress](https://github.com/respira-press/agent-skills-wordpress) | MIT | 56 | wordpress, wordpress-page-builders |
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | 53 | images, marketing, seo, video |
-| [wshobson/agents](https://github.com/wshobson/agents) | MIT | 50 | ai-agents, ai-automation, design, ecommerce, humanize, marketing, office-documents, research, video, web-development |
 | [thatrebeccarae/claude-marketing](https://github.com/thatrebeccarae/claude-marketing) | MIT | 50 | ecommerce, images, marketing, seo, video, web-development |
 | [onewave-ai/claude-skills](https://github.com/onewave-ai/claude-skills) | MIT | 49 | agency-ops, branding-design, marketing, office-documents |
 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | MIT | 36 | ai-agents, branding-design, marketing, research, video |
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | MIT | 29 | seo |
+| [mohitagw15856/pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) | MIT | 27 | agency-ops, ecommerce, legal, local-seo, nonprofit |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | 26 | ai-coding-workflow, web-development |
 | [garrettjsmith/localseoskills](https://github.com/garrettjsmith/localseoskills) | MIT | 26 | local-seo |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | 25 | ai-coding-workflow, productivity |
@@ -82,7 +83,9 @@ These skills were copied in by `scripts/import_skills.py` from [sources/manifest
 | [mbfinotti/sales-skills](https://github.com/mbfinotti/sales-skills) | MIT | 6 | sales |
 | [kostja94/marketing-skills](https://github.com/kostja94/marketing-skills) | MIT | 6 | seo |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | MIT | 6 | web-development |
+| [shakeebshaan/claude-code-quant-skills](https://github.com/shakeebshaan/claude-code-quant-skills) | MIT | 5 | trading-software |
 | [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) | MIT | 5 | video |
+| [sanky369/vibe-building-skills](https://github.com/sanky369/vibe-building-skills) | MIT | 3 | images, video |
 | [tivojn/Office](https://github.com/tivojn/Office) | MIT | 3 | office-documents |
 | [iart-ai/ad-video-skills](https://github.com/iart-ai/ad-video-skills) | MIT | 3 | video |
 | [supabase/agent-skills](https://github.com/supabase/agent-skills) | MIT | 2 | app-platforms |
@@ -100,6 +103,8 @@ These skills were copied in by `scripts/import_skills.py` from [sources/manifest
 | [jpeggdev/humanize-writing](https://github.com/jpeggdev/humanize-writing) | MIT | 1 | humanize |
 | [jlwin/unslop_ai](https://github.com/jlwin/unslop_ai) | MIT | 1 | humanize |
 | [YouMind-OpenLab/ai-image-prompts-skill](https://github.com/YouMind-OpenLab/ai-image-prompts-skill) | MIT | 1 | images |
+| [temporalio/skill-temporal-developer](https://github.com/temporalio/skill-temporal-developer) | MIT | 1 | python-backend |
+| [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | MIT | 1 | trading-software |
 | [terminalskills/skills](https://github.com/terminalskills/skills) | Apache-2.0 | 1 | video |
 | [jordanrendric/claude-video-vision](https://github.com/jordanrendric/claude-video-vision) | MIT | 1 | video |
 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Apache-2.0 | 1 | web-development |

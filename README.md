@@ -4,8 +4,8 @@
 </p>
 
 <p align="center">
-  <a href="#categories"><img src="https://img.shields.io/badge/skills-1381%2B-blue" alt="Skills"></a>
-  <a href="#categories"><img src="https://img.shields.io/badge/categories-37-green" alt="Categories"></a>
+  <a href="#categories"><img src="https://img.shields.io/badge/skills-1440%2B-blue" alt="Skills"></a>
+  <a href="#categories"><img src="https://img.shields.io/badge/categories-40-green" alt="Categories"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-yellow" alt="License"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs Welcome"></a>
 </p>
@@ -66,19 +66,19 @@ Skills live in `~/.claude/commands/` (global) or `.claude/commands/` (project-sp
 | [Data](skills/data/) | 12 | Analysis, dashboards, SQL, visualization, statistics, ETL |
 | [Product Management](skills/product-management/) | 12 | Specs, roadmaps, sprints, brainstorming, metrics, research |
 | [Design](skills/design/) | 124 | UX copy, accessibility, design systems, critique, handoff |
-| [Marketing](skills/marketing/) | 127 | Campaigns, content, email sequences, SEO, competitive analysis |
+| [Marketing](skills/marketing/) | 128 | Campaigns, content, email sequences, SEO, competitive analysis |
 | [Sales](skills/sales/) | 18 | Outreach, pipeline, forecasting, call prep, competitive intel |
 | [Finance](skills/finance/) | 9 | Statements, journal entries, reconciliation, SOX, variance |
 | [Customer Support](skills/customer-support/) | 7 | Triage, escalation, KB articles, response drafting |
 | [Human Resources](skills/human-resources/) | 10 | Hiring, onboarding, comp analysis, performance reviews |
-| [Legal](skills/legal/) | 10 | Contract review, compliance, NDA triage, risk assessment |
+| [Legal](skills/legal/) | 13 | Contract review, compliance, NDA triage, risk assessment |
 | [Operations](skills/operations/) | 12 | Runbooks, process docs, capacity planning, risk, vendor review |
 | [SEO](skills/seo/) | 70 | Audits, keyword research, content briefs, technical SEO |
 | [Productivity](skills/productivity/) | 22 | Task management, meeting notes, daily planning, focus mode |
 | [DevTools](skills/devtools/) | 13 | Skill creation, MCP servers, prompt engineering, agents |
 | [Bio-Research](skills/bio-research/) | 6 | Single-cell RNA, Nextflow, scientific problem selection |
 | [Brand Voice](skills/brand-voice/) | 3 | Brand discovery, voice enforcement, guideline generation |
-| [Writing](skills/writing/) | 53 | Blog posts, technical writing, newsletters, academic papers |
+| [Writing](skills/writing/) | 54 | Blog posts, technical writing, newsletters, academic papers |
 | [Education](skills/education/) | 5 | Lesson planning, quizzes, tutoring, curriculum design |
 | [WordPress](skills/wordpress/) | 80 | Themes, plugins, blocks, WP-CLI, REST, WooCommerce, security, website build playbook |
 | [WordPress Page Builders](skills/wordpress-page-builders/) | 55 | Elementor, Bricks, Divi, Oxygen, Breakdance builds and migrations |
@@ -88,17 +88,20 @@ Skills live in `~/.claude/commands/` (global) or `.claude/commands/` (project-sp
 | [AI Coding Workflow](skills/ai-coding-workflow/) | 70 | Plans, TDD, debugging, code review, worktrees |
 | [Research](skills/research/) | 22 | Deep web research, market and product research, dossiers, transcripts |
 | [Branding & Design](skills/branding-design/) | 38 | Logo design, brand identity kits, palettes, themes, icons, banners |
-| [Images](skills/images/) | 19 | AI image generation and editing, infographics, optimization, GIFs |
-| [Video](skills/video/) | 65 | Remotion, FFmpeg, AI voice, video strategy, production pipeline |
-| [Ecommerce](skills/ecommerce/) | 181 | Shopify, Etsy, eBay, Amazon, TikTok Shop growth, pricing, Stripe payments |
+| [Images](skills/images/) | 22 | AI image generation and editing, infographics, optimization, GIFs |
+| [Video](skills/video/) | 66 | Remotion, FFmpeg, AI voice, video strategy, production pipeline |
+| [Ecommerce](skills/ecommerce/) | 182 | Shopify, Etsy, eBay, Amazon, TikTok Shop growth, pricing, Stripe payments |
 | [App Platforms](skills/app-platforms/) | 40 | Firebase, Supabase, Cloudflare Workers |
 | [Mobile Apps](skills/mobile-apps/) | 30 | Expo and React Native |
 | [Humanize](skills/humanize/) | 16 | Make AI-made writing, design, images and video read and look human |
-| [Agency Ops](skills/agency-ops/) | 32 | Daily client admin: proposals, SOWs, contracts, inbox, invoices, meetings, reports |
+| [Agency Ops](skills/agency-ops/) | 46 | Daily client admin: proposals, SOWs, contracts, inbox, invoices, meetings, reports |
 | [Office Documents](skills/office-documents/) | 19 | Word, Excel, PowerPoint files, decks, file conversion |
 | [Daily Commands](skills/daily-commands/) | 6 | /today, /inbox, /eod, /week, /client-report, /new-proposal |
 | [My Business](skills/my-business/) | 6 | Learns your voice, services, prices, proposal and report formats, client context |
-| [Local SEO](skills/local-seo/) | 27 | Google Business Profile, map pack, citations, reviews, local ads and reports |
+| [Local SEO](skills/local-seo/) | 28 | Google Business Profile, map pack, citations, reviews, local ads and reports |
+| [Python Backend](skills/python-backend/) | 18 | Python services, testing, PostgreSQL, login, Temporal |
+| [Nonprofit](skills/nonprofit/) | 8 | Donors, grants, impact reports, volunteers, events |
+| [Trading Software](skills/trading-software/) | 8 | Checking market data, indicators and backtests (not investment advice) |
 
 ---
 

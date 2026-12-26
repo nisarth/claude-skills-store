@@ -2,7 +2,7 @@
 
 Remotion, FFmpeg, AI voice and video, video strategy and production pipeline
 
-65 skills.
+66 skills.
 
 <!-- skills-index:start -->
 | Skill | What it does | Source |
@@ -39,6 +39,7 @@ Remotion, FFmpeg, AI voice and video, video strategy and production pipeline
 | [moviepy](moviepy/SKILL.md) | Python video composition with moviepy 2.x - overlaying deterministic text on AI-generated video (LTX-2, SadTalker), compositing clips, single-file build.py v... | digitalsamba/claude-code-video-toolkit |
 | [parody-short](parody-short/SKILL.md) | Comedy shorts about a group's own life - a team's launch, quarter end, office move or leaving do; a club's season; a class's year; a family's Christmas - or ... | digitalsamba/claude-code-video-toolkit |
 | [playwright-recording](playwright-recording/SKILL.md) | Record browser interactions as video using Playwright. Use for capturing demo videos, app walkthroughs, and UI flows for Remotion videos. Triggers include re... | digitalsamba/claude-code-video-toolkit |
+| [product-video](product-video/SKILL.md) | Plan an animated product video end-to-end: pick the video type, define the animation style and pacing, write a beat-by-beat shot list, and produce ready-to-r... | sanky369/vibe-building-skills |
 | [production-house-workflow](production-house-workflow/SKILL.md) | Run a video project the way a production house does: brief, creative idea, treatment, script, storyboard, shoot or asset plan, offline edit, picture lock, co... | store original |
 | [reel-export](reel-export/SKILL.md) | Turn any horizontal or square motion video into a 1080 x 1920 Instagram Reel or TikTok that uploads cleanly. Headline and logos inside the safe zone, H.264, ... | charlie947/motion-graphics-skills |
 | [reference-to-motion](reference-to-motion/SKILL.md) | Turn references you admire into a scene-by-scene Claude Motion prompt for your own topic and brand. Takes a video for the moves (screenshots, frames or a con... | charlie947/motion-graphics-skills |

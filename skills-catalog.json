@@ -1,8 +1,41 @@
 {
   "version": "1.0.0",
-  "totalSkills": 1381,
-  "categories": 37,
+  "totalSkills": 1440,
+  "categories": 40,
   "skills": [
+    {
+      "name": "apology-letter",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/apology-letter/SKILL.md",
+      "description": "Write a sincere, effective apology to a customer, group, or the public. Use when asked to write an apology, say sorry to a customer or community, make amends after a mistake, or respond to a complaint with an apology. Produces a genuine apology - acknowledgement, taking responsibility, empathy for t",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "case-study-writeup",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/case-study-writeup/SKILL.md",
+      "description": "Write a client case study that sells future work - challenge, approach, results. Use when asked to write a case study, a client success story, a project write-up, or a portfolio case for consulting/agency work. Produces a results-led case study - the client & challenge, your approach, quantified out",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "client-discovery",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/client-discovery/SKILL.md",
+      "description": "Run a consulting client discovery session - uncover the real problem, scope, and decision process. Use when asked to prepare for a client discovery call, qualify a consulting lead, scope an engagement, or run a kickoff. Produces a discovery plan - the questions that surface the real problem (not the",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
+      "license": "MIT"
+    },
     {
       "name": "client-health-dashboard",
       "category": "agency-ops",
@@ -15,6 +48,28 @@
       "license": "MIT"
     },
     {
+      "name": "client-offboarding",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/client-offboarding/SKILL.md",
+      "description": "Wrap up a client project the right way - a clean handoff, a strong final impression, and the moves that turn a finished project into referrals and repeat work. Use when asked to wrap up a client project, offboard a client, end a client relationship well, or project handoff. Produces a closeout check",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "client-onboarding-kit",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/client-onboarding-kit/SKILL.md",
+      "description": "Build a smooth client-onboarding process that starts projects on the right foot - clear expectations, the info you need, and a professional first impression that prevents problems later. Use when asked to onboard a new client, create an onboarding process, kick off a client project, or client welcom",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
+      "license": "MIT"
+    },
+    {
       "name": "client-proposal-generator",
       "category": "agency-ops",
       "path": "skills/agency-ops/client-proposal-generator/SKILL.md",
@@ -23,6 +78,17 @@
       "addedDate": "2026-12-07",
       "source": "onewave-ai/claude-skills",
       "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "client-red-flags",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/client-red-flags/SKILL.md",
+      "description": "Spot a bad client before you sign - the warning signs of the projects that turn into unpaid, scope-creeping nightmares, and how to screen, price, or decline them. Use when asked is this client a red flag, should I take this client, screening a difficult client, or how to avoid bad clients. Produces ",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
       "license": "MIT"
     },
     {
@@ -196,6 +262,17 @@
       "license": "MIT"
     },
     {
+      "name": "difficult-conversation",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/difficult-conversation/SKILL.md",
+      "description": "Prepare for and script a hard conversation - conflict, bad news, a boundary, an apology. Use when asked to prepare for a difficult conversation, address a conflict, deliver bad news, confront a colleague, or have a hard talk with a manager/report/peer. Produces a prep brief - the real goal, the othe",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
+      "license": "MIT"
+    },
+    {
       "name": "email-template-generator",
       "category": "agency-ops",
       "path": "skills/agency-ops/email-template-generator/SKILL.md",
@@ -204,6 +281,17 @@
       "addedDate": "2026-12-07",
       "source": "onewave-ai/claude-skills",
       "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "first-client-contract",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/first-client-contract/SKILL.md",
+      "description": "Put your first client agreement in writing - the eight clauses a simple service contract must have, in plain language a non-lawyer can use, with the blanks filled from your actual deal. Use when asked write my first client contract, what should a freelance agreement include, my client wants to start",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
       "license": "MIT"
     },
     {
@@ -248,6 +336,17 @@
       "addedDate": "2026-12-07",
       "source": "onewave-ai/claude-skills",
       "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "late-invoice-escalation",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/late-invoice-escalation/SKILL.md",
+      "description": "Collect overdue invoices with a graduated escalation ladder - friendly nudge to firm notice to work-stop to final demand, each with send-ready wording and timing, plus the prevention terms that stop the next one. Use when asked my client hasn't paid me, write a payment reminder email, invoice is 60 ",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
       "license": "MIT"
     },
     {
@@ -306,6 +405,17 @@
       "license": "MIT"
     },
     {
+      "name": "price-increase-announcement",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/price-increase-announcement/SKILL.md",
+      "description": "Announce a price increase without triggering a churn spike - the rationale, grandfathering, effective dates, the FAQ, and the internal brief so support isn't blindsided. Use when asked to announce a price increase, write pricing change comms, raise prices to customers, or communicate new pricing. Pr",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
+      "license": "MIT"
+    },
+    {
       "name": "review-response-writer",
       "category": "agency-ops",
       "path": "skills/agency-ops/review-response-writer/SKILL.md",
@@ -328,6 +438,28 @@
       "license": "MIT"
     },
     {
+      "name": "scope-creep-response",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/scope-creep-response/SKILL.md",
+      "description": "Handle scope creep on client work without torching the relationship - classify the ask against the agreement, respond with the goodwill/change-order/renegotiate move that fits, and install the prevention language for next time. Use when asked my client keeps adding requests, is this scope creep, how",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "service-complaint-recovery",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/service-complaint-recovery/SKILL.md",
+      "description": "Handle a customer complaint for a local service business: understand what went wrong from both sides, decide the remedy, and write the reply and the follow-up, with a note for the business on what to change. Use when asked to reply to this unhappy customer, deal with a complaint about our work, deci",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
+      "license": "MIT"
+    },
+    {
       "name": "slack-message-formatter",
       "category": "agency-ops",
       "path": "skills/agency-ops/slack-message-formatter/SKILL.md",
@@ -347,6 +479,28 @@
       "addedDate": "2026-12-07",
       "source": "onewave-ai/claude-skills",
       "sourceUrl": "https://github.com/onewave-ai/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "testimonial-request",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/testimonial-request/SKILL.md",
+      "description": "Ask happy clients for a testimonial or review the right way - timed well, easy to give, and specific enough to actually persuade future clients. Use when asked to get testimonials, ask for a review, how to request a testimonial, or get social proof from clients. Produces the right moment and channel",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "the-price-pushback",
+      "category": "agency-ops",
+      "path": "skills/agency-ops/the-price-pushback/SKILL.md",
+      "description": "Simulate the client who grinds on your price - the budget theater, the competitor quote, the scope squeeze - against your actual offer, with a debrief on where you caved and what holding would have sounded like. Use when asked simulate a client negotiating my rate, practice price pushback, they said",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
       "license": "MIT"
     },
     {
@@ -5840,6 +5994,17 @@
       "license": "MIT"
     },
     {
+      "name": "menu-cost-engineer",
+      "category": "ecommerce",
+      "path": "skills/ecommerce/menu-cost-engineer/SKILL.md",
+      "description": "Cost a menu item to a plate cost and food-cost percentage, then price it for a target margin. Use when asked to cost a dish, calculate food cost percentage, price a menu item, or engineer a menu for profitability. Produces a plate-cost breakdown (ingredient × yield × price), the food-cost %, a sugge",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
+      "license": "MIT"
+    },
+    {
       "name": "metronome",
       "category": "ecommerce",
       "path": "skills/ecommerce/metronome/SKILL.md",
@@ -7997,6 +8162,14 @@
       "license": "MIT"
     },
     {
+      "name": "phone-product-shoot",
+      "category": "images",
+      "path": "skills/images/phone-product-shoot/SKILL.md",
+      "description": "Plan and finish a product shoot with only a phone, a window and white card: shot list, light, set-up, consistent framing, food, packets, jars, fabric and shiny items, a guide the shop owner can follow, then clean-up, background and export for website, catalogue, marketplaces and reels. Use when the ",
+      "quality": "verified",
+      "addedDate": "2026-12-26"
+    },
+    {
       "name": "photo-metadata",
       "category": "images",
       "path": "skills/images/photo-metadata/SKILL.md",
@@ -8008,6 +8181,21 @@
       ],
       "source": "jamditis/claude-skills-journalism",
       "sourceUrl": "https://github.com/jamditis/claude-skills-journalism",
+      "license": "MIT"
+    },
+    {
+      "name": "product-photography",
+      "category": "images",
+      "path": "skills/images/product-photography/SKILL.md",
+      "description": "Produces professional AI product photography - clean e-commerce shots, lifestyle scenes, hero images, macro detail shots, and flat lays - as generation-ready prompt specs, and generates the files via FAL.ai fal-ai/nano-banana-pro when the automation is configured. Use when the user says 'product pho",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Python",
+        "API key: FAL_API_KEY, FAL_KEY"
+      ],
+      "source": "sanky369/vibe-building-skills",
+      "sourceUrl": "https://github.com/sanky369/vibe-building-skills",
       "license": "MIT"
     },
     {
@@ -8036,6 +8224,21 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "social-graphics",
+      "category": "images",
+      "path": "skills/images/social-graphics/SKILL.md",
+      "description": "Produce platform-correct social media graphics: pick the right dimensions and layout per platform, write the headline/body/CTA copy, build the generation prompt, and generate the image via the repo's FAL.ai pipeline. Use whenever the user wants a social post visual, Instagram post/story/carousel, Li",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Python",
+        "API key: FAL_API_KEY, FAL_KEY"
+      ],
+      "source": "sanky369/vibe-building-skills",
+      "sourceUrl": "https://github.com/sanky369/vibe-building-skills",
+      "license": "MIT"
+    },
+    {
       "name": "social-preview",
       "category": "images",
       "path": "skills/images/social-preview/SKILL.md",
@@ -8059,6 +8262,17 @@
       "addedDate": "2026-12-04",
       "source": "thatrebeccarae/claude-marketing",
       "sourceUrl": "https://github.com/thatrebeccarae/claude-marketing",
+      "license": "MIT"
+    },
+    {
+      "name": "ai-disclosure-policy",
+      "category": "legal",
+      "path": "skills/legal/ai-disclosure-policy/SKILL.md",
+      "description": "Decide when and how your product and communications must (or should) label AI-generated content, and write the disclosure policy - surface-by-surface rules, exact label wording, and the review trigger for regulations like the EU AI Act's transparency obligations. Use when asked 'do we have to label ",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
       "license": "MIT"
     },
     {
@@ -8108,6 +8322,28 @@
       "description": "Prepare structured briefings for meetings with legal relevance. Use when preparing for contract negotiations, board meetings, compliance reviews, or any meeting where legal context and action tracking are needed. Trigger with \"meeting briefing\", \"prep me for the meeting\", \"board meeting prep\", \"nego",
       "quality": "verified",
       "addedDate": "2026-04-12"
+    },
+    {
+      "name": "privacy-policy-drafter",
+      "category": "legal",
+      "path": "skills/legal/privacy-policy-drafter/SKILL.md",
+      "description": "Draft a clear, plain-language privacy policy tailored to what a product actually collects and does with data. Use when asked to write a privacy policy, draft a data-protection notice, or create a GDPR/CCPA-aware privacy statement. Produces a structured policy covering data collected, purposes, legal",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "return-refund-policy",
+      "category": "legal",
+      "path": "skills/legal/return-refund-policy/SKILL.md",
+      "description": "Write a clear, fair returns, refunds & exchanges policy for an online store. Use when asked to write a return policy, refund/exchange policy, or store returns page. Produces a customer-friendly policy - window, conditions, process, refund method/timing, exceptions, and shipping - in plain language t",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
+      "license": "MIT"
     },
     {
       "name": "review-contract",
@@ -8326,6 +8562,17 @@
       "addedDate": "2026-12-15",
       "source": "garrettjsmith/localseoskills",
       "sourceUrl": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT"
+    },
+    {
+      "name": "local-listing-profile-copy",
+      "category": "local-seo",
+      "path": "skills/local-seo/local-listing-profile-copy/SKILL.md",
+      "description": "Write the copy for a local business's listing or profile: a description that says what you do, where and for whom, services in plain words, service area, and answers to the questions customers ask, using only true claims. Use when asked to write my business profile, improve my listing description, w",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
       "license": "MIT"
     },
     {
@@ -9846,6 +10093,14 @@
       "license": "MIT"
     },
     {
+      "name": "whatsapp-business-playbook",
+      "category": "marketing",
+      "path": "skills/marketing/whatsapp-business-playbook/SKILL.md",
+      "description": "Set up and run WhatsApp for a small shop or service: business profile, catalogue, quick replies, labels, order messages, permission-based offers, festival campaigns, website chat links and QR codes, and when to move to the paid platform. Follows WhatsApp's own business policy. Use when the user says",
+      "quality": "verified",
+      "addedDate": "2026-12-26"
+    },
+    {
       "name": "x-twitter-growth",
       "category": "marketing",
       "path": "skills/marketing/x-twitter-growth/SKILL.md",
@@ -10332,6 +10587,94 @@
       "description": "Answer and plan with the user's real services, packages, process and prices from ops/profile/services.md and pricing.md: scope a request, pick the right package, estimate time and cost, spot out-of-scope asks. Use when the user says \"what should I quote\", \"which package fits\", \"scope this\", \"is this",
       "quality": "verified",
       "addedDate": "2026-12-09"
+    },
+    {
+      "name": "annual-meeting-pack",
+      "category": "nonprofit",
+      "path": "skills/nonprofit/annual-meeting-pack/SKILL.md",
+      "description": "Assemble the papers for a community group's annual meeting from what the officers supply: notice and agenda, last year's minutes, a chair's report, a treasurer's summary in plain words, elections, and resolutions. Use when asked to prepare the AGM papers, write the chair's annual report, draft the a",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "case-for-support",
+      "category": "nonprofit",
+      "path": "skills/nonprofit/case-for-support/SKILL.md",
+      "description": "Write a fundraising case for support that makes donors want to give. Use when asked to write a case for support, a fundraising case statement, a major-gift or campaign case, or the core argument for a donation appeal. Produces a persuasive case - the need, your solution and why you, the impact a gif",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "donor-update",
+      "category": "nonprofit",
+      "path": "skills/nonprofit/donor-update/SKILL.md",
+      "description": "Write a warm donor update or stewardship message that makes a supporter feel their gift mattered. Use when asked to write a donor update, a thank-you/stewardship email, a supporter newsletter, or a gift acknowledgement. Produces a donor-centred update - sincere thanks, the specific impact of their s",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "event-run-of-show",
+      "category": "nonprofit",
+      "path": "skills/nonprofit/event-run-of-show/SKILL.md",
+      "description": "Build the minute-by-minute run of show that lets an event run without the planner being asked anything - every cue, who owns it, what happens if it slips, and the version each supplier actually needs. Use when asked to write a run of show, event schedule, show flow, or production schedule, or to pre",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "grant-proposal",
+      "category": "nonprofit",
+      "path": "skills/nonprofit/grant-proposal/SKILL.md",
+      "description": "Write a structured grant proposal or funding application for any grant type. Use when asked to write a grant proposal, funding application, research grant, charitable grant, or innovation fund application. Produces a complete proposal with project summary, rationale, methodology, impact, and budget ",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "impact-report",
+      "category": "nonprofit",
+      "path": "skills/nonprofit/impact-report/SKILL.md",
+      "description": "Write a compelling nonprofit impact or annual report that shows donors what their money achieved. Use when asked to write an impact report, an annual report, a grant outcomes report, or to report results to funders/donors. Produces a structured report - mission and year in brief, outcomes with real ",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "post-event-debrief",
+      "category": "nonprofit",
+      "path": "skills/nonprofit/post-event-debrief/SKILL.md",
+      "description": "Run an event debrief that changes the next event - what the numbers say, what actually went wrong versus what felt stressful, and the specific changes carried into the next brief. Use when asked to run a post-event debrief, write an event wrap report, review how an event went, or capture lessons lea",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "volunteer-rota-and-role",
+      "category": "nonprofit",
+      "path": "skills/nonprofit/volunteer-rota-and-role/SKILL.md",
+      "description": "Build a volunteer rota and a one-page role description for each role from a list of people, their availability and the slots to fill: fair spread, no one doubled up, gaps shown, and a swap rule. Use when asked to do the rota, sort the welcome team rota for next quarter, write a role description for ",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceUrl": "https://github.com/mohitagw15856/pm-claude-skills",
+      "license": "MIT"
     },
     {
       "name": "architecture-decision-records",
@@ -10980,6 +11323,223 @@
       "addedDate": "2026-12-04",
       "source": "mattpocock/skills",
       "sourceUrl": "https://github.com/mattpocock/skills",
+      "license": "MIT"
+    },
+    {
+      "name": "async-python-patterns",
+      "category": "python-backend",
+      "path": "skills/python-backend/async-python-patterns/SKILL.md",
+      "description": "Master Python asyncio, concurrent programming, and async/await patterns for high-performance applications. Use when building async APIs, concurrent systems, or I/O-bound applications requiring non-blocking operations.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "auth-implementation-patterns",
+      "category": "python-backend",
+      "path": "skills/python-backend/auth-implementation-patterns/SKILL.md",
+      "description": "Master authentication and authorization patterns including JWT, OAuth2, session management, and RBAC to build secure, scalable access control systems. Use when implementing auth systems, securing APIs, or debugging security issues.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "e2e-testing-patterns",
+      "category": "python-backend",
+      "path": "skills/python-backend/e2e-testing-patterns/SKILL.md",
+      "description": "Master end-to-end testing with Playwright and Cypress to build reliable test suites that catch bugs, improve confidence, and enable fast deployment. Use when implementing E2E tests, debugging flaky tests, or establishing testing standards.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Node.js/npx",
+        "Playwright"
+      ],
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "postgresql-table-design",
+      "category": "python-backend",
+      "path": "skills/python-backend/postgresql-table-design/SKILL.md",
+      "description": "Use this skill when designing or reviewing a PostgreSQL-specific schema. Covers best-practices, data types, indexing, constraints, performance patterns, and advanced features",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "python-background-jobs",
+      "category": "python-backend",
+      "path": "skills/python-backend/python-background-jobs/SKILL.md",
+      "description": "Python background job patterns including task queues, workers, and event-driven architecture. Use when implementing async task processing, job queues, long-running operations, or decoupling work from request/response cycles.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "python-configuration",
+      "category": "python-backend",
+      "path": "skills/python-backend/python-configuration/SKILL.md",
+      "description": "Python configuration management via environment variables and typed settings. Use when externalizing config, setting up pydantic-settings, managing secrets, or implementing environment-specific behavior.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "API key: API_SECRET_KEY, AUTH_SECRET_KEY"
+      ],
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "python-error-handling",
+      "category": "python-backend",
+      "path": "skills/python-backend/python-error-handling/SKILL.md",
+      "description": "Python error handling patterns including input validation, exception hierarchies, and partial failure handling. Use when implementing validation logic, designing exception strategies, handling batch processing failures, or building robust APIs.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "python-observability",
+      "category": "python-backend",
+      "path": "skills/python-backend/python-observability/SKILL.md",
+      "description": "Python observability patterns including structured logging, metrics, and distributed tracing. Use when adding logging, implementing metrics collection, setting up tracing, or debugging production systems.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "python-performance-optimization",
+      "category": "python-backend",
+      "path": "skills/python-backend/python-performance-optimization/SKILL.md",
+      "description": "Profile and optimize Python code using cProfile, memory profilers, and performance best practices. Use when debugging slow Python code, optimizing bottlenecks, or improving application performance.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "python-project-structure",
+      "category": "python-backend",
+      "path": "skills/python-backend/python-project-structure/SKILL.md",
+      "description": "Python project organization, module architecture, and public API design. Use when setting up new projects, organizing modules, defining public interfaces with __all__, or planning directory layouts.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "python-resilience",
+      "category": "python-backend",
+      "path": "skills/python-backend/python-resilience/SKILL.md",
+      "description": "Python resilience patterns including automatic retries, exponential backoff, timeouts, and fault-tolerant decorators. Use when adding retry logic, implementing timeouts, building fault-tolerant services, or handling transient failures.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "python-testing-patterns",
+      "category": "python-backend",
+      "path": "skills/python-backend/python-testing-patterns/SKILL.md",
+      "description": "Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven development. Use when writing Python tests, setting up test suites, or implementing testing best practices.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Python"
+      ],
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "python-type-safety",
+      "category": "python-backend",
+      "path": "skills/python-backend/python-type-safety/SKILL.md",
+      "description": "Python type safety with type hints, generics, protocols, and strict type checking. Use when adding type annotations, implementing generic classes, defining structural interfaces, or configuring mypy/pyright.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "sql-optimization-patterns",
+      "category": "python-backend",
+      "path": "skills/python-backend/sql-optimization-patterns/SKILL.md",
+      "description": "Master SQL query optimization, indexing strategies, and EXPLAIN analysis to dramatically improve database performance and eliminate slow queries. Use when debugging slow queries, designing database schemas, or optimizing application performance.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "temporal-developer",
+      "category": "python-backend",
+      "path": "skills/python-backend/temporal-developer/SKILL.md",
+      "description": "Develop, debug, and manage Temporal applications across Python, TypeScript, Go, Java, .NET, PHP, Ruby, and Rust. Use when the user is building workflows, activities, workers, or background job queues with a Temporal SDK, debugging issues like non-determinism errors, stuck workflows, or activity retr",
+      "quality": "official",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Docker"
+      ],
+      "source": "temporalio/skill-temporal-developer",
+      "sourceUrl": "https://github.com/temporalio/skill-temporal-developer",
+      "license": "MIT"
+    },
+    {
+      "name": "temporal-python-testing",
+      "category": "python-backend",
+      "path": "skills/python-backend/temporal-python-testing/SKILL.md",
+      "description": "Test Temporal workflows with pytest, time-skipping, and mocking strategies. Covers unit testing, integration testing, replay testing, and local development setup. Use when implementing Temporal workflow tests or debugging test failures.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Docker"
+      ],
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "uv-package-manager",
+      "category": "python-backend",
+      "path": "skills/python-backend/uv-package-manager/SKILL.md",
+      "description": "Master the uv package manager for fast Python dependency management, virtual environments, and modern Python project workflows. Use when setting up Python projects, managing dependencies, or optimizing Python development workflows with uv.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Python"
+      ],
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "workflow-orchestration-patterns",
+      "category": "python-backend",
+      "path": "skills/python-backend/workflow-orchestration-patterns/SKILL.md",
+      "description": "Design durable workflows with Temporal for distributed systems. Covers workflow vs activity separation, saga patterns, state management, and determinism constraints. Use when building long-running processes, distributed transactions, or microservice orchestration.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
       "license": "MIT"
     },
     {
@@ -12253,6 +12813,97 @@
       "license": "MIT"
     },
     {
+      "name": "backtest-expert",
+      "category": "trading-software",
+      "path": "skills/trading-software/backtest-expert/SKILL.md",
+      "description": "Expert guidance for systematic backtesting of trading strategies. Use when developing, testing, stress-testing, or validating quantitative trading strategies. Covers \"beating ideas to death\" methodology, parameter robustness testing, slippage modeling, bias prevention, and interpreting backtest resu",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Python"
+      ],
+      "source": "tradermonty/claude-trading-skills",
+      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "backtest-review",
+      "category": "trading-software",
+      "path": "skills/trading-software/backtest-review/SKILL.md",
+      "description": "Audit a trading-strategy backtest for look-ahead bias, overfitting, unrealistic assumptions, and regime-dependence. Use this skill when reviewing backtest code, backtest results, equity curves, or considering whether to deploy a strategy live.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "shakeebshaan/claude-code-quant-skills",
+      "sourceUrl": "https://github.com/shakeebshaan/claude-code-quant-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "backtesting-frameworks",
+      "category": "trading-software",
+      "path": "skills/trading-software/backtesting-frameworks/SKILL.md",
+      "description": "Build robust backtesting systems for trading strategies with proper handling of look-ahead bias, survivorship bias, and transaction costs. Use when developing trading algorithms, validating strategies, or building backtesting infrastructure.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "data-scrub",
+      "category": "trading-software",
+      "path": "skills/trading-software/data-scrub/SKILL.md",
+      "description": "Audit a market-data CSV for missing bars, timezone drift, weekend handling, stale ticks, duplicate timestamps, and survivorship. Use before running any backtest on new data.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "shakeebshaan/claude-code-quant-skills",
+      "sourceUrl": "https://github.com/shakeebshaan/claude-code-quant-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "indicator-design",
+      "category": "trading-software",
+      "path": "skills/trading-software/indicator-design/SKILL.md",
+      "description": "Interactive skill for designing custom technical indicators from a trading hypothesis. Claude asks about the hypothesis, helps operationalize it, and generates vectorized pandas implementations. Use when starting from a discretionary trading idea and wanting to test it systematically.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "shakeebshaan/claude-code-quant-skills",
+      "sourceUrl": "https://github.com/shakeebshaan/claude-code-quant-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "risk-metrics-calculation",
+      "category": "trading-software",
+      "path": "skills/trading-software/risk-metrics-calculation/SKILL.md",
+      "description": "Calculate portfolio risk metrics including VaR, CVaR, Sharpe, Sortino, and drawdown analysis. Use when measuring portfolio risk, implementing risk limits, or building risk monitoring systems.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "wshobson/agents",
+      "sourceUrl": "https://github.com/wshobson/agents",
+      "license": "MIT"
+    },
+    {
+      "name": "risk-report",
+      "category": "trading-software",
+      "path": "skills/trading-software/risk-report/SKILL.md",
+      "description": "Generate a one-page risk summary from a returns series. Computes Sharpe, Sortino, max DD, CVaR, tail ratio, rolling correlation. Use when analyzing backtest or live P&L output.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "shakeebshaan/claude-code-quant-skills",
+      "sourceUrl": "https://github.com/shakeebshaan/claude-code-quant-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "strategy-critique",
+      "category": "trading-software",
+      "path": "skills/trading-software/strategy-critique/SKILL.md",
+      "description": "Adversarial review of a trading strategy. Claude acts as a skeptical prop-desk risk manager and tries to find why the strategy will blow up. Use when evaluating a new strategy idea, before scaling up capital, or when a backtest looks \"too good.",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "source": "shakeebshaan/claude-code-quant-skills",
+      "sourceUrl": "https://github.com/shakeebshaan/claude-code-quant-skills",
+      "license": "MIT"
+    },
+    {
       "name": "acestep",
       "category": "video",
       "path": "skills/video/acestep/SKILL.md",
@@ -12676,6 +13327,22 @@
       ],
       "source": "digitalsamba/claude-code-video-toolkit",
       "sourceUrl": "https://github.com/digitalsamba/claude-code-video-toolkit",
+      "license": "MIT"
+    },
+    {
+      "name": "product-video",
+      "category": "video",
+      "path": "skills/video/product-video/SKILL.md",
+      "description": "Plan an animated product video end-to-end: pick the video type, define the animation style and pacing, write a beat-by-beat shot list, and produce ready-to-run keyframe prompts. Use whenever the user wants a product video, product animation, launch video, promo or ad video, animated product reveal, ",
+      "quality": "community",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "Python",
+        "Remotion",
+        "API key: FAL_API_KEY, FAL_KEY"
+      ],
+      "source": "sanky369/vibe-building-skills",
+      "sourceUrl": "https://github.com/sanky369/vibe-building-skills",
       "license": "MIT"
     },
     {
@@ -16228,6 +16895,17 @@
       "source": "blader/humanizer",
       "sourceUrl": "https://github.com/blader/humanizer",
       "license": "MIT"
+    },
+    {
+      "name": "indian-language-content",
+      "category": "writing",
+      "path": "skills/writing/indian-language-content/SKILL.md",
+      "description": "Write, adapt and check marketing and website content in Hindi, Gujarati, Hinglish and other Indian languages so it reads like a local person wrote it, and make sure the script displays correctly in images, video captions, PDFs, print and websites. Use when the user says \"in Hindi\", \"in Gujarati\", \"H",
+      "quality": "verified",
+      "addedDate": "2026-12-26",
+      "requires": [
+        "ffmpeg"
+      ]
     },
     {
       "name": "meanest-editor",

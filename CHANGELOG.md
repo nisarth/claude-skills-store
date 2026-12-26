@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.10.0] - 2026-12-26
+
+### Added
+- 3 original skills: whatsapp-business-playbook (from WhatsApp's official policy), indian-language-content (rendering tested), phone-product-shoot
+- 56 imported skills for gaps in active projects, with new categories python-backend, nonprofit and trading-software; also client handling, website policies and product photography
+
+### Changed
+- Importer can remove upstream advert lines (`drop_lines`) and skips `.github` folders
+
 ## [2.9.0] - 2026-12-26
 
 ### Added

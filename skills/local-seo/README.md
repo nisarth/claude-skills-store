@@ -2,7 +2,7 @@
 
 Google Business Profile, map pack, citations, reviews, service-area and multi-location SEO, local ads and reporting
 
-27 skills.
+28 skills.
 
 <!-- skills-index:start -->
 | Skill | What it does | Source |
@@ -24,6 +24,7 @@ Google Business Profile, map pack, citations, reviews, service-area and multi-lo
 | [local-keyword-research](local-keyword-research/SKILL.md) | When the user wants to research keywords for a local business, find local search opportunities, build a keyword map for location pages, or understand local s... | garrettjsmith/localseoskills |
 | [local-landing-pages](local-landing-pages/SKILL.md) | When the user wants to create location pages, service-area pages, city pages, or locally-relevant content for SEO. Also use when the user mentions "location ... | garrettjsmith/localseoskills |
 | [local-link-building](local-link-building/SKILL.md) | When the user wants to build local backlinks, earn links from community organizations, or develop a local link building strategy. Also use when the user ment... | garrettjsmith/localseoskills |
+| [local-listing-profile-copy](local-listing-profile-copy/SKILL.md) | Write the copy for a local business's listing or profile: a description that says what you do, where and for whom, services in plain words, service area, and... | mohitagw15856/pm-claude-skills |
 | [local-markets](local-markets/SKILL.md) | Country-specific local SEO facts for businesses outside the United States. Load whenever the business, address, phone number, keyword or brief points to a co... | garrettjsmith/localseoskills |
 | [local-ppc-ads](local-ppc-ads/SKILL.md) | When the user wants to run geographically targeted Google Ads (PPC) campaigns for a local business. Also use when the user mentions "local PPC," "geotargeted... | garrettjsmith/localseoskills |
 | [local-reporting](local-reporting/SKILL.md) | When the user wants to create local SEO reports, track local ranking performance, set up reporting dashboards, or communicate results to clients. Also use wh... | garrettjsmith/localseoskills |

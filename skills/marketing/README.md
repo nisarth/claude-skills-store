@@ -32,7 +32,7 @@ cp skills/marketing/campaign-plan/SKILL.md ~/.claude/commands/campaign-plan.md
 ```
 
 <!-- skills-index:start -->
-## Full Skill Index (127)
+## Full Skill Index (128)
 
 | Skill | What it does | Source |
 |---|---|---|
@@ -161,5 +161,6 @@ cp skills/marketing/campaign-plan/SKILL.md ~/.claude/commands/campaign-plan.md
 | [wasted-spend-finder](wasted-spend-finder/SKILL.md) | Systematic analysis of Google Ads and Meta advertising spend to identify wasted budget. Produces actionable exclusion lists with thematic categorization and ... | thatrebeccarae/claude-marketing |
 | [webinar-marketing](webinar-marketing/SKILL.md) | Use when planning, promoting or fixing a webinar or virtual event (registrations, show-up, follow-up, conversion). Scores each funnel stage with webinar_funn... | alirezarezvani/claude-skills |
 | [webinar-to-content-multiplier](webinar-to-content-multiplier/SKILL.md) | Convert webinar recordings into blog posts, social snippets, email series. Extract key quotes, statistics, and soundbites. | onewave-ai/claude-skills |
+| [whatsapp-business-playbook](whatsapp-business-playbook/SKILL.md) | Set up and run WhatsApp for a small shop or service: business profile, catalogue, quick replies, labels, order messages, permission-based offers, festival ca... | store original |
 | [x-twitter-growth](x-twitter-growth/SKILL.md) | Use for growing on X/Twitter: tweets, threads, profile audit, competitors or posting plan. Audits the profile with profile_auditor.py, drafts with tweet_comp... | alirezarezvani/claude-skills |
 | [youtube-full](youtube-full/SKILL.md) | Use for any YouTube URL, video ID or @handle, or a request for transcripts, video search, channel, playlist or new-upload monitoring. Fetches them with yt-dl... | alirezarezvani/claude-skills |

@@ -2043,6 +2043,218 @@
     "art-direction",
     "creative-brief"
    ]
+  },
+  {
+   "id": "mohit",
+   "repo": "mohitagw15856/pm-claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "agency-ops",
+   "base": "skills",
+   "include": [
+    "client-discovery",
+    "client-offboarding",
+    "client-onboarding-kit",
+    "client-red-flags",
+    "scope-creep-response",
+    "price-increase-announcement",
+    "the-price-pushback",
+    "difficult-conversation",
+    "testimonial-request",
+    "case-study-writeup",
+    "first-client-contract",
+    "late-invoice-escalation",
+    "service-complaint-recovery",
+    "apology-letter"
+   ],
+   "drop_lines": "mohitagw15856\\.github\\.io"
+  },
+  {
+   "id": "mohit",
+   "repo": "mohitagw15856/pm-claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "legal",
+   "base": "skills",
+   "include": [
+    "privacy-policy-drafter",
+    "return-refund-policy",
+    "ai-disclosure-policy"
+   ],
+   "drop_lines": "mohitagw15856\\.github\\.io"
+  },
+  {
+   "id": "mohit",
+   "repo": "mohitagw15856/pm-claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "nonprofit",
+   "base": "skills",
+   "include": [
+    "donor-update",
+    "case-for-support",
+    "impact-report",
+    "grant-proposal",
+    "volunteer-rota-and-role",
+    "annual-meeting-pack",
+    "event-run-of-show",
+    "post-event-debrief"
+   ],
+   "drop_lines": "mohitagw15856\\.github\\.io"
+  },
+  {
+   "id": "mohit",
+   "repo": "mohitagw15856/pm-claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "local-seo",
+   "base": "skills",
+   "include": [
+    "local-listing-profile-copy"
+   ],
+   "drop_lines": "mohitagw15856\\.github\\.io"
+  },
+  {
+   "id": "mohit",
+   "repo": "mohitagw15856/pm-claude-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "ecommerce",
+   "base": "skills",
+   "include": [
+    "menu-cost-engineer"
+   ],
+   "drop_lines": "mohitagw15856\\.github\\.io"
+  },
+  {
+   "id": "sanky",
+   "repo": "sanky369/vibe-building-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "images",
+   "base": "skills/creative",
+   "include": [
+    "product-photography",
+    "social-graphics"
+   ]
+  },
+  {
+   "id": "sanky",
+   "repo": "sanky369/vibe-building-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "video",
+   "base": "skills/creative",
+   "include": [
+    "product-video"
+   ]
+  },
+  {
+   "id": "monty",
+   "repo": "tradermonty/claude-trading-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "trading-software",
+   "base": "skills",
+   "include": [
+    "backtest-expert"
+   ]
+  },
+  {
+   "id": "shaan",
+   "repo": "shakeebshaan/claude-code-quant-skills",
+   "license": "MIT",
+   "tier": "community",
+   "category": "trading-software",
+   "base": "skills",
+   "include": [
+    "backtest-review",
+    "data-scrub",
+    "indicator-design",
+    "risk-report",
+    "strategy-critique"
+   ]
+  },
+  {
+   "id": "wsh",
+   "repo": "wshobson/agents",
+   "license": "MIT",
+   "tier": "community",
+   "category": "trading-software",
+   "base": "plugins/quantitative-trading/skills",
+   "include": [
+    "backtesting-frameworks",
+    "risk-metrics-calculation"
+   ]
+  },
+  {
+   "id": "wsh",
+   "repo": "wshobson/agents",
+   "license": "MIT",
+   "tier": "community",
+   "category": "python-backend",
+   "base": "plugins/python-development/skills",
+   "include": [
+    "async-python-patterns",
+    "python-testing-patterns",
+    "python-error-handling",
+    "python-resilience",
+    "python-background-jobs",
+    "python-project-structure",
+    "python-configuration",
+    "python-type-safety",
+    "python-observability",
+    "python-performance-optimization",
+    "uv-package-manager"
+   ]
+  },
+  {
+   "id": "wsh",
+   "repo": "wshobson/agents",
+   "license": "MIT",
+   "tier": "community",
+   "category": "python-backend",
+   "base": "plugins/database-design/skills",
+   "include": [
+    "postgresql-table-design"
+   ]
+  },
+  {
+   "id": "wsh",
+   "repo": "wshobson/agents",
+   "license": "MIT",
+   "tier": "community",
+   "category": "python-backend",
+   "base": "plugins/developer-essentials/skills",
+   "include": [
+    "sql-optimization-patterns",
+    "auth-implementation-patterns",
+    "e2e-testing-patterns"
+   ]
+  },
+  {
+   "id": "wsh",
+   "repo": "wshobson/agents",
+   "license": "MIT",
+   "tier": "community",
+   "category": "python-backend",
+   "base": "plugins/backend-development/skills",
+   "include": [
+    "temporal-python-testing",
+    "workflow-orchestration-patterns"
+   ]
+  },
+  {
+   "id": "temporal",
+   "repo": "temporalio/skill-temporal-developer",
+   "license": "MIT",
+   "tier": "official",
+   "category": "python-backend",
+   "base": "",
+   "include": [
+    "*"
+   ],
+   "as": "temporal-developer"
   }
  ],
  "_archived": {

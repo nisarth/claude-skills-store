@@ -55,6 +55,14 @@ Name the domain(s) and the deliverable. Big tasks usually span several domains (
 | LinkedIn plan for a quarter | `linkedin-content-quarter` |
 | Daily outreach routine | `outreach-daily-run` |
 | Labels and shop print files | `label-print-files` |
+| WhatsApp for a shop | `whatsapp-business-playbook` |
+| Hindi, Gujarati or Hinglish content | `indian-language-content` |
+| Product photos with a phone | `phone-product-shoot`; AI scenes: `product-photography` |
+| Client problems: scope, price, late payment, complaints | `scope-creep-response`, `the-price-pushback`, `late-invoice-escalation`, `service-complaint-recovery` |
+| Trust or NGO work | `case-for-support`, `donor-update`, `impact-report`, `grant-proposal` |
+| Python service, database, long-running jobs | `python-testing-patterns`, `postgresql-table-design`, `temporal-developer` |
+| Market data and backtest code | `data-scrub`, `backtest-review`, `backtesting-frameworks` |
+| Privacy or refund policy page | `privacy-policy-drafter`, `return-refund-policy` |
 | Payments | `stripe-best-practices`, `stripe-integration` |
 | App backend (Firebase, Supabase, Cloudflare) | `firebase-basics`, `supabase`, `cloudflare` |
 | Mobile app | `expo-overview`, `react-native-best-practices` |

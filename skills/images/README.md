@@ -2,7 +2,7 @@
 
 AI image generation and editing, infographics, optimization, GIFs
 
-19 skills.
+22 skills.
 
 <!-- skills-index:start -->
 | Skill | What it does | Source |
@@ -21,8 +21,11 @@ AI image generation and editing, infographics, optimization, GIFs
 | [image](image/SKILL.md) | When the user wants to create, generate, edit, or optimize marketing images, or asks which approach to take (generate, design, or photograph): blog heroes, s... | coreyhaines31/marketingskills |
 | [image-asset-pipeline](image-asset-pipeline/SKILL.md) | Create, edit and optimize every image a website or campaign needs: AI generation with strong prompts, brand-consistent styling, resizing for each platform, W... | store original |
 | [image-processing](image-processing/SKILL.md) | Process images for web development - resize, crop, trim whitespace, convert formats (PNG/WebP/JPG), optimise file size, generate thumbnails, create OG card i... | jezweb/claude-skills |
+| [phone-product-shoot](phone-product-shoot/SKILL.md) | Plan and finish a product shoot with only a phone, a window and white card: shot list, light, set-up, consistent framing, food, packets, jars, fabric and shi... | store original |
 | [photo-metadata](photo-metadata/SKILL.md) | Embeds photo IPTC/EXIF/XMP metadata, caption, credit, alt text, license, AI-source label, GPS stripping, and C2PA credentials. | jamditis/claude-skills-journalism |
+| [product-photography](product-photography/SKILL.md) | Produces professional AI product photography - clean e-commerce shots, lifestyle scenes, hero images, macro detail shots, and flat lays - as generation-ready... | sanky369/vibe-building-skills |
 | [qwen-edit](qwen-edit/SKILL.md) | AI image editing prompting patterns for Qwen-Image (Qwen-Image-Edit-2511 by default, Qwen-Image-2.1 as a non-commercial Modal opt-in). Use when editing photo... | digitalsamba/claude-code-video-toolkit |
 | [slack-gif-creator](slack-gif-creator/SKILL.md) | Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users reques... | anthropics/skills |
+| [social-graphics](social-graphics/SKILL.md) | Produce platform-correct social media graphics: pick the right dimensions and layout per platform, write the headline/body/CTA copy, build the generation pro... | sanky369/vibe-building-skills |
 | [social-preview](social-preview/SKILL.md) | Generate Open Graph social preview images (1280x640) for GitHub repositories. Creates branded OG images that display when repos are shared on Twitter, Linked... | thatrebeccarae/claude-marketing |
 | [tech-diagram](tech-diagram/SKILL.md) | Generate technical architecture diagrams, pipeline flows, layer/stack diagrams, and system illustrations as standalone HTML files. Uses a dark-mode design sy... | thatrebeccarae/claude-marketing |

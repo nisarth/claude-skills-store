@@ -35,7 +35,7 @@ SOURCES_DIR = ROOT / ".sources"
 MANIFEST = ROOT / "sources" / "manifest.json"
 CATALOG = ROOT / "skills-catalog.json"
 
-_BASE_IGNORE = shutil.ignore_patterns(".git", "node_modules", "__pycache__", "*.zip", ".DS_Store")
+_BASE_IGNORE = shutil.ignore_patterns(".git", ".github", "node_modules", "__pycache__", "*.zip", ".DS_Store")
 
 
 def IGNORE(directory, names):
@@ -194,6 +194,13 @@ def scrub_example_passwords(folder: Path) -> None:
                 f.write_text(new, encoding="utf-8", newline="")
 
 
+def drop_lines(path: Path, pattern) -> None:
+    """Remove upstream advert lines that match the manifest's `drop_lines` regex."""
+    if pattern:
+        t = path.read_text(encoding="utf-8")
+        path.write_text("".join(x for x in t.splitlines(True) if not re.search(pattern, x)), encoding="utf-8", newline="")
+
+
 def upstream_license(repo_path: Path):
     for pat in ("LICENSE*", "LICENCE*", "COPYING*"):
         hits = sorted(repo_path.glob(pat))
@@ -282,19 +289,21 @@ def main() -> int:
             shutil.copytree(skill_dir, dest, ignore=IGNORE, dirs_exist_ok=True)
             strip_em_dashes(dest)
             scrub_example_passwords(dest)
+            drop_lines(dest / "SKILL.md", src.get("drop_lines"))
             skill_md = dest / "SKILL.md"
             text = skill_md.read_text(encoding="utf-8")
             skill_md.write_text(cap_description(ensure_description(set_name(text, name), name)), encoding="utf-8", newline="")
             if lic_file and not any(dest.glob("LICENSE*")):
                 shutil.copyfile(lic_file, dest / "LICENSE.txt")
             renamed = f"\n- Renamed from `{orig}` to `{name}` to avoid a name clash." if name != orig.lower() else ""
+            dropped = "\n- Upstream advert lines removed." if src.get("drop_lines") else ""
             (dest / "SOURCE.md").write_text(
                 f"# Source\n\n"
                 f"- Upstream: https://github.com/{repo}/tree/HEAD/{rel_src}\n"
                 f"- Commit: {commit_of(rpath)}\n"
                 f"- License: {src['license']} (see LICENSE.txt)\n"
                 f"- Imported: {today} by scripts/import_skills.py\n"
-                f"- Changes: em dashes replaced with hyphens, frontmatter name normalized.{renamed}\n",
+                f"- Changes: em dashes replaced with hyphens, frontmatter name normalized.{renamed}{dropped}\n",
                 encoding="utf-8")
             item = imported[-1]
             item["description"] = get_description(skill_md.read_text(encoding="utf-8"))

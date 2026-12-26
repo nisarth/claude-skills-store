@@ -5,7 +5,7 @@
 180 skills.
 
 <!-- skills-index:start -->
-## Full Skill Index (181)
+## Full Skill Index (182)
 
 | Skill | What it does | Source |
 |---|---|---|
@@ -85,6 +85,7 @@
 | [inventory-tracking-software](inventory-tracking-software/SKILL.md) | AI-powered inventory tracking and monitoring skill for e-commerce businesses. Designs inventory monitoring systems, low-stock alerts, reorder point calculati... | nexscope-ai/ecommerce-skills |
 | [localization-testing](localization-testing/SKILL.md) | AI-powered localization and internationalization testing skill for e-commerce sites. Designs multi-language QA frameworks, currency validation checks, shippi... | nexscope-ai/ecommerce-skills |
 | [market-gap-analysis](market-gap-analysis/SKILL.md) | Identify underserved market gaps and unmet customer needs in e-commerce. Analyzes competitor blind spots, review pain points, search demand without adequate ... | nexscope-ai/ecommerce-skills |
+| [menu-cost-engineer](menu-cost-engineer/SKILL.md) | Cost a menu item to a plate cost and food-cost percentage, then price it for a target margin. Use when asked to cost a dish, calculate food cost percentage, ... | mohitagw15856/pm-claude-skills |
 | [metronome](metronome/SKILL.md) | Guides Metronome usage-based billing integration decisions - event ingestion (single and batch, idempotency, billable metrics), contract design (rate cards, ... | stripe/ai |
 | [minimum-advertised-price](minimum-advertised-price/SKILL.md) | AI-powered MAP (Minimum Advertised Price) policy and enforcement skill. Helps brands create MAP policies, monitor violations across channels, manage dealer c... | nexscope-ai/ecommerce-skills |
 | [multichannel-ecommerce](multichannel-ecommerce/SKILL.md) | Imported skill multichannel-ecommerce. | nexscope-ai/ecommerce-skills |

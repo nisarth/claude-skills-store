@@ -27,7 +27,7 @@ cp skills/writing/blog-post/SKILL.md ~/.claude/commands/blog-post.md
 ```
 
 <!-- skills-index:start -->
-## Full Skill Index (53)
+## Full Skill Index (54)
 
 | Skill | What it does | Source |
 |---|---|---|
@@ -71,6 +71,7 @@ cp skills/writing/blog-post/SKILL.md ~/.claude/commands/blog-post.md
 | [editing](editing/SKILL.md) | Edit and proofread text for grammar, clarity, structure, tone, and readability. Trigger with "edit this", "proofread", "review my writing", "improve this dra... | store original |
 | [fact-check-workflow](fact-check-workflow/SKILL.md) | Structured fact-checking workflow. Use when verifying claims for publication, rating claims, or setting pre-publication checks. | jamditis/claude-skills-journalism |
 | [humanizer](humanizer/SKILL.md) | Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, ... | blader/humanizer |
+| [indian-language-content](indian-language-content/SKILL.md) | Write, adapt and check marketing and website content in Hindi, Gujarati, Hinglish and other Indian languages so it reads like a local person wrote it, and ma... | store original |
 | [meanest-editor](meanest-editor/SKILL.md) | Roast a pitch or press release with the eye of a veteran PR director. Honest, sharp, constructive - never cruel for its own sake. | elvisun/newsjack |
 | [newsletter](newsletter/SKILL.md) | Write email newsletters with curated content, summaries, formatted sections, compelling subject lines, and preview text. Trigger with "write a newsletter", "... | store original |
 | [ogilvy-copywriting](ogilvy-copywriting/SKILL.md) | Apply David Ogilvy's advertising principles when writing or reviewing copy, headlines, product descriptions, landing pages, ads, emails, or any persuasive te... | infrasity-labs/dev-gtm-claude-skills |
