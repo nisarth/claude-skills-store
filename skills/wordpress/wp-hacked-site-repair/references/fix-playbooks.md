@@ -19,8 +19,11 @@ Cause: a hacked PHP file that runs before WordPress, usually one of: `index.php`
 1. Claude scans the copy and names the exact file and line.
 2. Safety copy of that file (rename to `.bak-<date>`), then remove only the injected lines (Claude gives the exact text to remove), or upload a clean file Claude prepared.
 3. For WordPress core files (`wp-admin/`, `wp-includes/`, root `wp-*.php`) that differ from the official ones: reinstall core in WordPress, Dashboard, Updates, **Re-install version x**.
-4. Continue with Playbook P (after a hack).
-- Check: `view-source:` of any page starts with `<!DOCTYPE html>`; `/robots.txt` starts with `User-agent`.
+4. Also clean the DATABASE: injected JavaScript is often stored in post content, SEO plugin fields (meta, Open Graph and Twitter descriptions in `wp_postmeta`) and widgets (`wp_options`, `widget_block`). Search the dump for `_0x`, `fromCharCode`, `atob(`, `eval(` and any strange domain, then clean each page, SEO field or widget (or one SQL statement per field, after backup).
+5. Continue with Playbook P (after a hack).
+- Check: `view-source:` of any page starts with `<!DOCTYPE html>`; `/robots.txt` starts with `User-agent`; no page contains `_0x` or the bad domain.
+
+Warning for whoever checks infected sites: do not open them in a normal browser or on a phone. Fetch pages into memory with a script, and print snippets with brackets swapped, or the antivirus will quarantine the files (that is also a useful sign: check Windows Security, Protection history, for flagged saved pages).
 
 ## C. Hidden spam link in the page (casino, pharmacy, a hidden div)
 

@@ -45,7 +45,8 @@ through applying them on the live site, then checks the result from outside.
 ## Workflow per site
 
 1. **Evidence.** Read what is already known about the site (fix list item, crawl findings).
-   Fetch one affected page with plain HTTP to confirm the problem is still there.
+   Check the affected pages with `python -I scripts/memscan.py <url> [<url> ...]` to confirm
+   the problem is still there. Never open an infected page in a normal browser.
 2. **Backup and copy.** Person follows `references/cpanel-basics.md` section 1 (backup) and
    saves the home directory `.tar.gz` and the `.sql.gz` files in a local `site-copies/` folder.
 3. **Scan the copy.** Extract into a new empty folder (untrusted data), then run
@@ -58,7 +59,8 @@ through applying them on the live site, then checks the result from outside.
 5. **Guide.** Give ONE step (or a very small group) at a time: where to click, what to type,
    what they should see, how to check, what to do if it does not match. Explain each new term
    in one line the first time. Wait for the report back.
-6. **Verify.** Fetch the affected pages again; then a full re-crawl. Mark the status table
+6. **Verify.** Run `scripts/memscan.py` on the affected pages again (no output means no sign
+   found, not proof that the site is clean); then a full re-crawl. Mark the status table
    only after the new data shows the problem gone.
 
 ## Shared server rule
@@ -73,3 +75,5 @@ scan every site in the same home directory backup, and change passwords for all 
 - `references/fix-playbooks.md`: one lettered playbook per problem type, with checks.
 - `references/hosting-request.md`: what to ask the hosting company and when.
 - `scripts/scan_site_copy.py`: offline scanner for an extracted site copy and SQL dumps.
+- `scripts/memscan.py`: reads live pages into memory, never to disk, and lists malware signs.
+  Use it only on sites the person owns or is authorised to check.

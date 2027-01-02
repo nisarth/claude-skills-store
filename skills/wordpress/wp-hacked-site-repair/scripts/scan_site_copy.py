@@ -37,9 +37,17 @@ CODE_PATTERNS = [
     ("file write from request", r"file_put_contents\s*\([^;]{0,120}\$_(?:POST|GET|REQUEST)"),
     ("hidden div", r"display\s*:\s*none[^>]{0,200}>\s*<a\s"),
     ("hacker text", r"hacked\s+by|>\s*hacker\s*<"),
+    ("obfuscated js (_0x names)", r"_0x[0-9a-f]{4,6}\s*[(=,]"),
+    ("xor char code builder", r"fromCharCode\s*\(\s*\.\.\.|\^\s*\d{3,5}\s*;\s*\}\s*\)"),
+    ("known bad domain", r"kutly\.|livedashboardkit"),
 ]
 CODE_RES = [(n, re.compile(p, re.I)) for n, p in CODE_PATTERNS]
 SCAN_EXT = {".php", ".phtml", ".php5", ".php7", ".inc", ".js", ".html", ".htm", ".ini", ".ico", ".txt", ".suspected"}
+
+
+def defang(s):
+    """Break up code in report snippets so antivirus does not quarantine the report."""
+    return s.replace("<", "[").replace(">", "]").replace("(", "{").replace(")", "}").replace("eval", "ev-al").replace("http", "hxxp")
 
 
 def rel(p, root):
@@ -222,12 +230,12 @@ def scan_files(root, out, summary):
                 hits.append((r, 0, "php code inside .ico file", ""))
             for i, line in enumerate(t.splitlines(), 1):
                 if ext in {".php", ".phtml", ".inc"} and len(line) > 3000 and re.search(r"[A-Za-z0-9+/=]{1000}", line):
-                    hits.append((r, i, "very long encoded line", line[:120]))
+                    hits.append((r, i, "very long encoded line", defang(line[:120])))
                 for n, rx in CODE_RES:
                     if rx.search(line):
-                        hits.append((r, i, n, line.strip()[:160]))
+                        hits.append((r, i, n, defang(line.strip()[:160])))
                 if ext in {".php", ".html", ".htm", ".js"} and SPAM_RE.search(line) and "lang" not in low and "/languages/" not in low:
-                    hits.append((r, i, "spam word", line.strip()[:160]))
+                    hits.append((r, i, "spam word", defang(line.strip()[:160])))
     out.append(f"\n## Suspicious file lines ({len(hits)})\n\nPatterns also match some normal plugin code; the list is for a human check.\n\n")
     by = Counter(h[2] for h in hits)
     out.append("Counts: " + ", ".join(f"{k} {v}" for k, v in by.most_common()) + "\n\n")
@@ -236,7 +244,8 @@ def scan_files(root, out, summary):
     for r, i, n, s in hits:
         if n == "server config line" and re.search(r"auto_(prepend|append)_file", s, re.I):
             summary.append(f"PREPEND SETTING: {r}:{i} {s}")
-        if n in ("prepend or append file", "php file in uploads", "php code inside .ico file", "eval of decoded data",
+        if n in ("obfuscated js (_0x names)", "xor char code builder", "known bad domain",
+                 "prepend or append file", "php file in uploads", "php code inside .ico file", "eval of decoded data",
                  "echo script tag", "hacker text", "long base64 string", "call from request input"):
             summary.append(f"{n.upper()}: {r}:{i}")
     newest.sort(reverse=True)
@@ -254,7 +263,8 @@ def scan_dump(path, out, summary):
     comments_total = comments_spam = 0
     spam_posts = Counter()
     finds = defaultdict(list)
-    needles = {"script tag": re.compile(r"<script", re.I), "php code": re.compile(r"<\?php|eval\(|base64_decode", re.I),
+    needles = {"obfuscated js": re.compile(r"_0x[0-9a-f]{4,6}|fromCharCode|kutly|livedashboardkit", re.I),
+               "script tag": re.compile(r"<script", re.I), "php code": re.compile(r"<\?php|eval\(|base64_decode", re.I),
                "private address": re.compile(r"192\.168\.\d+\.\d+"), "hidden block": re.compile(r"display:\s*none", re.I)}
     with op(path, "rt", encoding="utf-8", errors="replace") as f:
         for line in f:
@@ -288,7 +298,7 @@ def scan_dump(path, out, summary):
                     for hm in rx.finditer(line):
                         if len(finds[(table, label)]) < 8:
                             a = max(0, hm.start() - 80)
-                            finds[(table, label)].append(line[a:hm.end() + 80].replace("\n", " "))
+                            finds[(table, label)].append(defang(line[a:hm.end() + 80].replace("\n", " ")))
                         else:
                             finds[(table, label)].append("")
     for k in ("siteurl", "home", "template", "stylesheet", "active_plugins"):
@@ -301,6 +311,8 @@ def scan_dump(path, out, summary):
         out.append(f"\n{table}: {label}, {len(items)} matches. Examples:\n")
         for s in [x for x in items if x][:5]:
             out.append(f"- `{s.replace('`', '')}`\n")
+        if label == "obfuscated js":
+            summary.append(f"DB {name}: OBFUSCATED JS in {table} ({len(items)})")
         if label in ("script tag", "php code", "hidden block", "spam word") and table.endswith("_options"):
             summary.append(f"DB {name}: {label} in {table} ({len(items)})")
 
